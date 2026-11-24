@@ -54452,6 +54452,642 @@
           ]
         }
       }
+    },
+    {
+      "titulo": "Técnico/a en Mantención Industrial (Automatización) en…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico/a en Mantención Industrial (Automatización) en Pudahuel - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Técnico/a en Mantención Industrial (Automatización) en Pudahuel Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico/a en Mantención Industrial (Automatización) en Pudahuel ID 3938302 Buscado Confidencial Fecha 2026-11-24 18:33:05 Expira 2027-02-07 (en 75 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Salario acorde al mercado Duración plazo fijo Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 1 veces Interesados: 0 PUBLICIDAD Técnico/a en Mantención Industrial (Automatización) en Pudahuel Confidencial , Santiago 24 de Noviembre de 2026 Descripción oferta de trabajo hoy acorde al mercado Full-time Nos encontramos en búsqueda de un/a Técnico/a en Mantención Industrial para incorporarse a nuestra operación en Pudahuel. Buscamos a un profesional con sólido dominio en terreno, capaz de asegurar la continuidad operacional de nuestras líneas productivas y aportar en proyectos de mejora y automatización. ¿Qué necesitas para postular? • Título Técnico de Nivel Superior en Mantención Industrial, Electromecánica, Mecánica Industrial o carrera afín. • Al menos 5 años de experiencia como técnico de mantención en plantas industriales (idealmente rubro alimentos). • Conocimientos sólidos en mecánica, electricidad, neumática, hidráulica y lectura de planos. • Deseable: Conocimientos en automatización/instrumentación (PLC, SCADA, variadores) y certificación SEC. ¿Cuál será tu misión? • Ejecutar planes de mantenimiento preventivo y correctivo (mecánico, eléctrico, neumático e hidráulico) minimizando tiempos de detención. • Diagnosticar fallas en terreno, realizar ajustes, lubricación y cambios de componentes. • Apoyar puestas en marcha, cambios de formato y coordinar soporte con proveedores externos. • Registrar órdenes de trabajo y detenciones en bitácora/sistema, velando siempre por las normas de seguridad e inocuidad (LOTO / EPP). • Plus técnico: Intervenir y calibrar equipos de instrumentación y control (PLC, HMI, SCADA, sensores y variadores de frecuencia). Condiciones: • Renta acorde al mercado. • Tarjeta de alimentos mensual. • Contrato por proyecto. • Modalidad: Presencial en planta (Pudahuel). • Jornada: Completa. Si estas interesado y cumples con el perfil, ¡Postula ahora con nosotros! Profesionales y Técnicos Santiago técnico industrial mantención Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 1 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados FA MONITOR DE CALIDAD FABRICA ALIMENTOS Fabrica alimentos quilicura, Santiago 24 de Noviembre de 2026 Mision del puesto mantención de normas de higiene/inspección de procesos de producción y… Ver más Oferta cercana SE BUSCA PROCURADOR/A PARA ESTUDIO JURIDICO… Alfaro y madariaga ltda, Santiago 24 de Noviembre de 2026 Estudio jurídico busca incorporar procurador(a) judicial con experiencia y conocimientos en juicios ejecutivos… Ver más Oferta cercana MECANICO DE MANTENCIÓN (PRESENCIAL BUIN) Metalpren chile spa, Santiago 24 de Noviembre de 2026 En metalpren chile, empresa ubicada en buin, buscamos mecánicos de mantenimiento que quieran… Ver más Oferta cercana T Instalador/a de Cortinas de Cristal y… Trimat, Santiago 24 de Noviembre de 2026 En trimat fabricamos e instalamos cortinas de cristal plegables, cortinas de cristal deslizantes… Ver más Oferta cercana Técnico Especialista en Laptops - Ultrapc… Ultrapc dhc spa, Santiago 24 de Noviembre de 2026 Técnico en computación y atención comercial – ultrapc sobre nosotros ultrapc dhc es… Ver más Oferta cercana AE VENDEDORA CON CONOCIMIENTOS EN VENTAS ONLINE Area 51 equipos ltda, Santiago 24 de Noviembre de 2026 ¡buscamos vendedora comercial! con experiencia en ventas online, que aporte con sus conocimientos… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-a-en-mantencion-industrial-automatizacion-en-pudahuel-3938302",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-11-24T21:40:51.968644",
+      "terminos_tecnicos_detectados": 14,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "PLC",
+          "variadores de frecuencia",
+          "HMI",
+          "SCADA",
+          "instrumentación industrial",
+          "electromecánica",
+          "lectura de planos",
+          "sensores",
+          "neumática",
+          "hidráulica"
+        ],
+        "tecnologias_detectadas": [
+          "SCADA"
+        ],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 5.0,
+          "meses": 60.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico en automatización junior",
+          "técnico en automatización"
+        ],
+        "compatibilidad": {
+          "puntaje": 50,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo, PLC, variadores de frecuencia, HMI, lectura de planos",
+            "Se detectó requerimiento relacionado con PLC.",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 60 meses de experiencia y el perfil tiene 6 meses.",
+            "SCADA",
+            "instrumentación industrial",
+            "electromecánica",
+            "sensores",
+            "neumática",
+            "hidráulica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico en Instrumentación y Control",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico en Instrumentación y Control - Coquimbo | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Técnico en Instrumentación y Control Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico en Instrumentación y Control ID 3938055 Buscado Empresa de Ingenieria Fecha 2026-11-24 15:31:23 Expira 2027-02-07 (en 75 días) Ubicación Coquimbo CL Categoría Profesionales y Técnicos Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 17 veces Interesados: 0 PUBLICIDAD Técnico en Instrumentación y Control ED Empresa de Ingenieria , Coquimbo 24 de Noviembre de 2026 Descripción oferta de trabajo hoy Full-time En nuestra línea de negocios de tratamiento y reúso de agua, nos encontramos en búsqueda de un Técnico en Instrumentación y Control para integrarse a nuestro equipo en la ciudad de Coquimbo. PRINCIPALES FUNCIONES: Apoyo en instalación, configuración y puesta en marcha de equipos de instrumentación industrial. Revisión y mantenimiento de sistemas de control local y remoto de plantas. Diagnóstico básico de señales, sensores, transmisores y equipos de control. Soporte técnico en operación y automatización de plantas de tratamiento y reúso de agua. Coordinación de actividades técnicas en terreno. REQUISITOS: Técnico nivel superior en Instrumentación, Automatización, Electrónica Industrial, Control Industrial o carrera afín. Mínimo 2 años de experiencia en instrumentación y control industrial. Conocimientos en sensores, transmisores, variadores de frecuencia, PLC y comunicaciones industriales. Deseable experiencia en plantas de tratamiento de agua o procesos industriales. Licencia de conducir clase B (deseable). Profesionales y Técnicos Coquimbo control instrumentación técnico Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 17 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados EN Mecánico Industrial Empresa no minera, Coquimbo 24 de Noviembre de 2026 Si eres capaz de cumplir con planes de mantenimiento, realizar la gestión de… Ver más Oferta cercana CT Arqueologo Coquimbo Costa totoralillo, Coquimbo 23 de Noviembre de 2026 Arqueólogo/a para monitoreo arqueológico – totoralillo, coquimbo (media jornada por días) costa totoralillo… Ver más Oferta cercana ES Técnico en Climatización y Mantenimiento de… Esencial staff, Coquimbo 17 de Noviembre de 2026 En esencial staff nos encontramos en búsqueda de un multi técnico en mantención… Ver más Oferta cercana PV Técnico Eléctrico SAE Coquimbo / Salamanca Praderas verdes, Coquimbo 24 de Noviembre de 2026 Zona norte / base coquimbo y salamanca / apoyo gerencia eléctrica praderas verdes,… Ver más Oferta cercana CV Encargado de Aseguramiento de la Calidad Consultora vial, Coquimbo 24 de Noviembre de 2026 Se requiere por feriado legal de 5 días, encargado de aseguramiento de la… Ver más Oferta cercana A Ingeniero(a) de Procesos – Coquimbo Applus, Coquimbo 23 de Noviembre de 2026 Buscamos un(a) ingeniero(a) de procesos para un servicio de asesoría a la inspección… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Coquimbo Trabajos de Profesionales y Técnicos Full-time en Coquimbo Trabajos de Profesionales y Técnicos Full-time Trabajos en Coquimbo Trabajos Full-time en Coquimbo Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-en-instrumentacion-y-control-3938055",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-11-24T21:40:52.218927",
+      "terminos_tecnicos_detectados": 9,
+      "analisis": {
+        "competencias_detectadas": [
+          "PLC",
+          "control industrial",
+          "variadores de frecuencia",
+          "instrumentación industrial",
+          "sensores",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico de instrumentación junior"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: PLC, control industrial, variadores de frecuencia",
+            "Se detectó requerimiento relacionado con PLC.",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "instrumentación industrial",
+            "sensores",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Práctica Profesional / Técnica – Mantenimiento…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Práctica Profesional / Técnica – Mantenimiento Industrial Los Angeles - Los Ángeles | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Prácticas profesionales Práctica Profesional / Técnica – Mantenimiento Industrial Los Angeles Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Práctica Profesional / Técnica – Mantenimiento Industrial Los Angeles ID 3937616 Buscado Empresa Agrotop Fecha 2026-11-24 10:05:11 Expira 2027-02-07 (en 75 días) Ubicación Los Ángeles CL Categoría Prácticas profesionales Duración Tiempo de Práctica Tipo Part-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 55 veces Interesados: 0 PUBLICIDAD Práctica Profesional / Técnica – Mantenimiento Industrial Los Angeles Empresa Agrotop , Los Ángeles 24 de Noviembre de 2026 Descripción oferta de trabajo hoy Part-time ¿Buscas realizar tu práctica profesional o técnica en una empresa líder del sector agroindustrial? En Empresas Agrotop buscamos estudiantes de Ingeniería Mecánica, Ingeniería Eléctrica, Ingeniería en Automatización y Control Industrial, Técnico en Mecánica Industrial, Técnico en Electricidad Industrial o carreras afines, para integrarse al equipo de Mantenimiento de Oleotop SpA, participando en proyectos de planificación, documentación y optimización del mantenimiento industrial. La práctica se desarrollará de manera presencial en Planta Cohigue, brindando la oportunidad de participar en actividades relacionadas con las áreas mecánica, eléctrica, instrumentación, etc. Principales Funciones Apoyar en la elaboración y actualización de planes de mantenimiento preventivo para equipos e instalaciones industriales. Desarrollar hojas de ruta e instrucciones técnicas de mantenimiento para equipos mecánicos, eléctricos y de instrumentación y control. Realizar levantamientos de repuestos asociados a equipos críticos de las distintas plantas. Colaborar en la identificación y registro de equipos, componentes y sistemas que requieren mantenimiento preventivo. Apoyar en la organización y actualización de documentación técnica relacionada con los procesos de mantenimiento. Participar en levantamientos técnicos en terreno para contribuir a la planificación y mejora de las actividades de mantenimiento. Requisitos Formación Ingeniería Mecánica o Ingeniería en Mantenimiento Industrial. Ingeniería Eléctrica. Ingeniería en Automatización y Control Industrial. Técnico en Mecánica Industrial o Mantenimiento Industrial. Técnico en Electricidad Industrial. Técnico en Instrumentación y Control. Carreras afines. Conocimientos Conocimientos básicos de mantenimiento mecánico, eléctrico y/o instrumentación y control industrial. Conocimientos básicos de mantenimiento preventivo y funcionamiento de equipos industriales. Manejo de Microsoft Office, especialmente Excel. Deseable conocimiento de interpretación de planos mecánicos y/o eléctricos. Otros Requisitos Contar con seguro escolar vigente. Disponibilidad para realizar práctica presencial en Planta Coihue Disponibilidad para realizar prácticas de larga duración (deseable). Interés por desarrollarse en el área de mantenimiento industrial. ¿Qué ofrecemos? Práctica profesional o técnica remunerada. Acompañamiento y orientación de profesionales con experiencia en mantenimiento industrial. Desarrollo de competencias técnicas en las áreas mecánica, eléctrica, instrumentación y control. Bus de acercamiento desde Temuco, Freire, Gorbea y Pitrufquén. Ubicación Planta Coihue– Los Ángeles, Región de Biobío. Modalidad presencial. Si quieres desarrollar tu carrera adquiriendo experiencia en mantenimiento industrial, planificación preventiva y gestión de equipos en una empresa líder del sector agroindustrial, ¡te invitamos a postular con nosotros! ¡Te esperamos en Agrotop! Prácticas profesionales Los Ángeles mantenimiento industrial ingeniería Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 55 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Práctica Profesional / Técnica – Prevención… Empresas agrotop, Los Ángeles 10 de Noviembre de 2026 ¿estás buscando realizar tu práctica profesional o técnica en una empresa líder del… Ver más Oferta cercana C Práctica Profesional Ingeniero Mecánico Automotriz Los… Coseche, Los Ángeles 10 de Noviembre de 2026 ¡tu futuro está en marcha con grupo americar! ¿buscas una práctica profesional que… Ver más Oferta cercana Prácticas Profesionales y Técnicas 2027- Agrotop… Empresas agrotop, Los Ángeles 03 de Noviembre de 2026 ¿buscas realizar tu práctica profesional en una empresa líder del sector agroindustrial? en… Ver más Oferta cercana Alumno en práctica área comercial -… Autofin, Los Ángeles 02 de Noviembre de 2026 ¡práctica profesional - ejecutivo/a comercial los Ángeles! ¿buscas una experiencia desafiante, dinámica y… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Prácticas profesionales Trabajos de Prácticas profesionales en Los Ángeles Trabajos de Prácticas profesionales Part-time en Los Ángeles Trabajos de Prácticas profesionales Part-time Trabajos en Los Ángeles Trabajos Part-time en Los Ángeles Trabajos Part-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/practica-profesional-tecnica-mantenimiento-industrial-los-angeles-3937616",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-11-24T21:40:52.491465",
+      "terminos_tecnicos_detectados": 7,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "control industrial",
+          "instrumentación industrial",
+          "lectura de planos"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 40,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, mantenimiento industrial, mantenimiento preventivo, control industrial, lectura de planos",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "instrumentación industrial"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "TÉCNICO ELÉCTRICO SANTIAGO",
+      "empresa": "Postular Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "TÉCNICO ELÉCTRICO SANTIAGO - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros TÉCNICO ELÉCTRICO SANTIAGO Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada TÉCNICO ELÉCTRICO SANTIAGO ID 3405950 Buscado ANÓNIMO Fecha 2026-11-24 09:45:46 Expira 2027-02-07 (en 75 días) Ubicación Santiago CL Categoría Otros Duración indefinido Tipo Full-time Postular Guardar Compartir El anuncio ha sido visto: 13144 veces Interesados: 336 PUBLICIDAD TÉCNICO ELÉCTRICO SANTIAGO ANÓNIMO , Santiago 24 de Noviembre de 2026 Descripción oferta de trabajo hoy Full-time Importante empresa de servicios integrales de mantención, con más de diez años en el mercado, se encuentra en la búsqueda de técnicos electricistas para prestar servicios en las dependencias de sus clientes, cuyo objetivo es realizar trabajos de electricidad en locales comerciales realizando mantenciones preventivas, correctivas. Deberá detectar fallas eléctricas, analizar la situación y solucionarlo. Además, su ejecución como técnico eléctrico será desde trabajos del tipo domiciliario hasta industrial. • Al momento de postular deberás tener en cuenta los siguientes requisitos: • Acreditar estudios de técnico nivel medio o superior en electricidad [EXCLUYENTE] • Poseer experiencia y conocimiento laboral de tres años en ejecución de trabajos de mantenimiento y electricidad nivel domiciliario [COMPROBABLE]. • Estar acreditado por la Superintendencia de Electricidad y Combustibles (SEC) Clase D [EXCLUYENTE]. • Contar con licencia de conducir clase B vigente [EXCLUYENTE]. • Disponibilidad para viajar fuera de la región. • Salud compatible con trabajo en altura [EXCLUYENTE]. • Disponibilidad para trabajar por turnos, turnos de emergencia y disponibilidad para realizar horas extra ocasionalmente. [EXCLUYENTE] Beneficios Seguro de salud La empresa paga o copaga una cobertura de salud adicional. Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Seguro dental Paga o copaga un seguro dental. Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Uniforme La empresa provee el uniforme de trabajo Otros Santiago excluyente electricidad trabajos Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 13144 veces Interesados: 336 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Maestro eléctrico para obra - Lampa Ingeniería proyectos y montajes.., Colina 22 de Noviembre de 2026 ¡Únete a propamat! en propamat nos encontramos en búsqueda de un maestro eléctrico… Ver más 100% Similar Maestros Eléctricos / Ayudantes Eléctricos -… Ejehsa, Santiago 27 de Octubre de 2026 Para integrar equipo de cableado y canalizaciones en hospital sotero del rio requisitos:… Ver más 97% Similar SP Supervisor eléctrico Selección proyectos de ingenieria, Santiago 22 de Noviembre de 2026 Importante empresa del rubro de la ingeniería se encuentra en búsqueda de personas… Ver más 80% Similar MAESTRO ELECTRICO Ingenieria y construccion cr.., Santiago 05 de Noviembre de 2026 Se requiere contratar maestros eléctricos para obras en las comuna de puente alto,… Ver más 73% Similar W Técnico Eléctrico (TABLERISTA) Www.domme.cl, Santiago 11 de Noviembre de 2026 Solicitud de técnico eléctrico – integración de tableros eléctricos industriales se solicita técnico… Ver más 50% Similar S Técnico en Mantenimiento Sometec, Santiago 16 de Noviembre de 2026 Para santiago, estamos en búsqueda de un/a técnico/a de nivel superior en electricidad,… Ver más 47% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Santiago Trabajos de Otros Full-time en Santiago Trabajos de Otros Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electrico-santiago-3405950",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico electrico",
+      "fecha_recoleccion": "2026-11-24T21:40:53.826348",
+      "terminos_tecnicos_detectados": 2,
+      "analisis": {
+        "competencias_detectadas": [],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": []
+        }
+      }
+    },
+    {
+      "titulo": "Técnico(a) de Servicios (Técnico Eléctrico, Electrónico,…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico(a) de Servicios (Técnico Eléctrico, Electrónico, Electromecánico) - Iquique | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Técnico(a) de Servicios (Técnico Eléctrico, Electrónico, Electromecánico) Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico(a) de Servicios (Técnico Eléctrico, Electrónico, Electromecánico) ID 3938088 Buscado Fesanco SpA Fecha 2026-11-24 15:52:57 Expira 2027-02-07 (en 75 días) Ubicación Iquique CL Categoría Profesionales y Técnicos Duración Plazo fijo - indefinido Tipo Full-time Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 23 veces Interesados: 0 PUBLICIDAD Técnico(a) de Servicios (Técnico Eléctrico, Electrónico, Electromecánico) FS Fesanco SpA , Iquique 24 de Noviembre de 2026 Descripción oferta de trabajo hoy Full-time En Fesanco SpA. Empresa dedicada a la venta, armado y mantenimiento de grúas de alto tonelaje, nos encontramos en búsqueda de un Técnico(a) de Servicios para formar parte de nuestro equipo en Iquique. Misión del cargo: Brindar soporte técnico al cliente de Fesanco, mediante la ejecución de los servicios de mantenimiento preventivo y correctivo de aquellos equipos y maquinarias perteneciente al mandante y según las especificaciones técnicas del contrato de servicio. Principales responsabilidades del cargo: - Ejecutar el programa de mantenimiento del contrato de servicio, según los estándares de calidad del mandante e internos. - Ejecutar tareas de servicio de diagnóstico, identificación y solución de fallas supervisado por su jefatura directa. Informar irregularidades que encuentre durante la ejecución de los servicios - Realizar y entregar registro escrito de las mantenciones asignadas a jefatura directa (informes técnicos, órdenes de servicio, documentos de entrega de equipos, entre otros) - Solicitar al supervisor de contrato cualquier requerimiento de tipo administrativo. - Revisar los manuales técnicos de los equipos de mantenimiento: manuales de partes y manual de mantenimiento. - Informar irregularidades con las que se encuentre durante la ejecución de los servicios. Requisitos: - Técnico nivel medio especialidad eléctrico, electrónico, instrumentista, electromecánico y mecánico. - Conocimientos de equipos y maquinaria pesada de transferencia de carga - Interpretación de planos eléctricos, mecánicos e hidráulicos - Conocimiento del uso correcto de herramientas manuales tipo metalmecánico - Conocimiento uso correcto de instrumentos de medición - Conocimiento del trabajo en rubro portuario - Conocimiento de Computación Office - Conocimiento de Ingles técnico (para lectura de manuales) - Licencia de conducir clase B (deseable clase D) - Experiencia mínima de 2 años en cargos similares Beneficios: - Oportunidades de desarrollo profesional - Seguro complementario de salud (al pasar a indefinido) - Seguro de vida (al pasar a indefinido) - Bonos en marzo, septiembre y diciembre (al pasar a indefinido) - Ambiente de trabajo colaborativo Indicar pretensiones de renta Ubicación del cargo: IQUIQUE / ITI Si consideras que tu perfil se ajusta a lo que estamos buscando, no dudes en postular, ¡Te esperamos! Beneficios Seguro de salud La empresa paga o copaga una cobertura de salud adicional. Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Seguro dental Paga o copaga un seguro dental. Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Uniforme La empresa provee el uniforme de trabajo Profesionales y Técnicos Iquique técnico servicios mantenimiento Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 23 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados CC Técnico administrativo/a Customer chile spa, Iquique 17 de Noviembre de 2026 Empresa contable en iquique requiere contratar una persona para cubrir el cargo de… Ver más Oferta cercana ES Técnico en Climatización y Mantenimiento Iquique Esencial staff, Iquique 17 de Noviembre de 2026 En esencial staff nos encontramos en búsqueda de un multi técnico en mantención… Ver más Oferta cercana F ASESOR PREVENCION DE RIESGO Fullmaqui, Iquique 16 de Noviembre de 2026 Aviso de reclutamiento: ingeniero/a en prevenciÓn de riesgos faena huatacondo – región de… Ver más Oferta cercana MS Técnico en Prevención de Riesgos -… Minera s.a., Iquique 16 de Noviembre de 2026 Importante empresa del rubro industrial y minero requiere incorporar a su equipo de… Ver más Oferta cercana ADMINISTRADOR DE CONTRATO (Experiencia en Aeropuertos) Constructora maga, Iquique 10 de Noviembre de 2026 Empresa constructora requiere personal para el cargo de profesional residente de contrato para… Ver más Oferta cercana SS OPERADOR CAMIÓN PLUMA Servicios spot, Iquique 24 de Noviembre de 2026 Operador de camiÓn pluma - alto hospicio nos encontramos en búsqueda de un/a… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Iquique Trabajos de Profesionales y Técnicos Full-time en Iquique Trabajos de Profesionales y Técnicos Full-time Trabajos en Iquique Trabajos Full-time en Iquique Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-a-de-servicios-tecnico-electrico-electronico-electromecanico-3938088",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico electrico",
+      "fecha_recoleccion": "2026-11-24T21:40:54.082573",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento preventivo",
+          "instrumentación industrial",
+          "electromecánica",
+          "lectura de planos"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico"
+        ],
+        "compatibilidad": {
+          "puntaje": 30,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento preventivo, lectura de planos",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "instrumentación industrial",
+            "electromecánica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "TÉCNICO DE MEDICIÓN E INSTRUMENTACIÓN –…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "TÉCNICO DE MEDICIÓN E INSTRUMENTACIÓN – OSORNO - Osorno | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos TÉCNICO DE MEDICIÓN E INSTRUMENTACIÓN – OSORNO Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas TÉCNICO DE MEDICIÓN E INSTRUMENTACIÓN – OSORNO ID 3937965 Buscado CONFIDENCIAL Fecha 2026-11-24 13:59:06 Expira 2027-02-07 (en 75 días) Ubicación Osorno CL Categoría Profesionales y Técnicos Duración POR PROYECTO Tipo Full-time Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 28 veces Interesados: 0 PUBLICIDAD TÉCNICO DE MEDICIÓN E INSTRUMENTACIÓN – OSORNO C CONFIDENCIAL , Osorno 24 de Noviembre de 2026 Descripción oferta de trabajo hoy Full-time Se requiere incorporar 1 Técnico de Medición e Instrumentación para ejecutar mediciones y pruebas eléctricas, verificando la conformidad y las condiciones de las instalaciones intervenidas, de acuerdo con los protocolos y estándares técnicos del proyecto. PRINCIPALES FUNCIONES - Ejecutar mediciones y pruebas eléctricas en las instalaciones intervenidas. - Verificar los protocolos aplicables antes de realizar cada prueba. - Revisar que los instrumentos de medición sean los adecuados y cuenten con certificados de calibración vigentes. - Verificar las condiciones de seguridad, los puntos de prueba y la liberación previa del Supervisor y QA/QC. - Realizar pruebas de continuidad y aislación. - Ejecutar verificaciones de torque cuando corresponda. - Realizar pruebas funcionales, mediciones y pruebas SAT. - Registrar los valores obtenidos y las desviaciones detectadas, sin alterar los resultados. - Completar y firmar los protocolos de medición y pruebas. - Identificar en cada registro el instrumento utilizado, fecha, TAG o circuito, resultado y aceptación. - Repetir las pruebas después de las correcciones, cuando corresponda. - Consolidar el estado de los protocolos, pruebas pendientes, instrumentos, calibraciones y desviaciones. - Apoyar los reportes QA/QC y el cierre de pruebas SAT. REQUISITOS - Formación técnica o profesional en Electricidad, Electricidad Industrial, Instrumentación o carrera afín. - Experiencia comprobable en mediciones y pruebas eléctricas. - Experiencia realizando pruebas de continuidad, aislación y verificaciones eléctricas. - Conocimientos en pruebas funcionales y procesos SAT. - Manejo de instrumentos de medición eléctrica y control de certificados de calibración. - Capacidad para completar protocolos técnicos y elaborar registros de resultados. - Conocimiento de procedimientos de seguridad aplicables a trabajos eléctricos. - Capacidad de análisis, orden y rigurosidad en el registro de información. - Disponibilidad para trabajar presencialmente en Osorno. CONDICIONES DEL CARGO Vacantes: 1. Lugar de trabajo: Osorno, Región de Los Lagos. Modalidad: Presencial, trabajo en terreno. Jornada: Según planificación y requerimientos del proyecto. POSTULACIÓN Las personas interesadas deben enviar su currículum actualizado, indicando formación, experiencia en mediciones y pruebas eléctricas y pretensiones de renta. Asunto: Postulación Técnico de Medición e Instrumentación – Osorno Profesionales y Técnicos Osorno pruebas osorno eléctricas Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 28 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados C LÍDER DE DISCIPLINA ELÉCTRICA – OSORNO Confidencial, Osorno 24 de Noviembre de 2026 **director / lÍder de disciplina elÉctrica – osorno** se requiere director / líder… Ver más Oferta cercana C TÉCNICOS ELÉCTRICOS – OSORNO Confidencial, Osorno 24 de Noviembre de 2026 Se requieren 8 técnicos eléctricos para realizar trabajos de ejecución eléctrica en terreno,… Ver más Oferta cercana JEFE DE TOPOGRAFÍA- OSORNO Mpq ingenieros consultores, Osorno 24 de Noviembre de 2026 ¿eres un experto en obras viales y te gustaría formar parte de nuestro… Ver más Oferta cercana C RESPONSABLE DE DECLARACIÓN SEC / TE1… Confidencial, Osorno 24 de Noviembre de 2026 **responsable de declaraciÓn sec / te1 – osorno** se requiere profesional habilitado para… Ver más Oferta cercana C AYUDANTES ELÉCTRICOS – OSORNO Confidencial, Osorno 24 de Noviembre de 2026 Se requieren 2 ayudantes eléctricos para apoyar las actividades de ejecución eléctrica en… Ver más Oferta cercana C INGENIERO / ESPECIALISTA QA/QC – OSORNO Confidencial, Osorno 24 de Noviembre de 2026 **ingeniero / especialista qa/qc – osorno** se requiere ingeniero / especialista qa/qc para… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Osorno Trabajos de Profesionales y Técnicos Full-time en Osorno Trabajos de Profesionales y Técnicos Full-time Trabajos en Osorno Trabajos Full-time en Osorno Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-de-medicion-e-instrumentacion-osorno-3937965",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "instrumentacion industrial",
+      "fecha_recoleccion": "2026-11-24T21:40:55.856396",
+      "terminos_tecnicos_detectados": 3,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "instrumentación industrial"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico de instrumentación junior"
+        ],
+        "compatibilidad": {
+          "puntaje": 40,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "instrumentación industrial"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Electromecánico / Mecatrónico / Automatización (Reparación…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Electromecánico / Mecatrónico / Automatización (Reparación de Máquinas CNC) - Colina | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Electromecánico / Mecatrónico / Automatización (Reparación de Máquinas CNC) Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Electromecánico / Mecatrónico / Automatización (Reparación de Máquinas CNC) ID 3937832 Buscado Olivares hermanos SPA Fecha 2026-11-24 12:31:25 Expira 2027-02-07 (en 75 días) Ubicación Colina CL Categoría Otros Salario 1.300.000 Duración INDEFINIDO Tipo Full-time Email Inicia sesión para ver mail Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 32 veces Interesados: 0 PUBLICIDAD Electromecánico / Mecatrónico / Automatización (Reparación de Máquinas CNC) OH Olivares hermanos SPA , Colina 24 de Noviembre de 2026 Descripción oferta de trabajo hoy 1.300.000 Full-time SE BUSCA TÉCNICO O INGENIERO ELECTROMECÁNICO / MECATRÓNICO / AUTOMATIZACIÓN – REPARACIÓN DE MÁQUINAS CNC Empresa especializada en reparación y mantenimiento de maquinaria manufacturera busca Técnico o Ingeniero (Electromecánico, Mecatrónico o en Automatización) con experiencia práctica en diagnóstico y reparación de máquinas herramientas CNC y convencionales. Principales funciones: Diagnóstico y reparación integral de centros de mecanizado CNC, tornos CNC y máquinas convencionales. Ajustes mecánicos de precisión (husillos, guías lineales, torretas, cabezales, alineación). Intervención de sistemas hidráulicos, neumáticos, tableros eléctricos, servomotores, drivers y electrónica de control. Revisión de alarmas, señales y configuración de parámetros en PLC y controles CNC. Requisitos: Título Técnico Superior o Ingeniería en Electromecánica, Mecatrónica, Automatización o carrera afín. Experiencia comprobable reparando máquinas CNC y maquinaria manufacturera. Conocimientos sólidos en hidráulica, electricidad, electrónica, PLC y mecánica de precisión. Otros Colina cnc reparación máquinas Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 32 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados OH Tornero Fresador Senior (Alta Experiencia) Olivares hermanos spa, Colina 24 de Noviembre de 2026 Se busca tornero fresador senior (alta experiencia) empresa del rubro metalmecánico y mantenimiento… Ver más Oferta cercana L Lavanderia busca colaboradoras Lavanderia, Colina 23 de Noviembre de 2026 Buscamos mujeres con ganas de aprender. el trabajo implica lavado de prendas, colgado,… Ver más Oferta cercana SP Jefe de calidad - Ingeniero Eléctrica Selección proyectos de ingenieria, Colina 22 de Noviembre de 2026 Importante empresa de ingeniería se encuentra en busca de un jefe de departamento… Ver más Oferta cercana Gerentes y Subencargados de local (42… Dunkin&#039;, Colina 18 de Noviembre de 2026 ¡sÉ parte de dunkin ¡buscamos nuestros próximo/a gerentes, subgerentes y encargados de turno!… Ver más Oferta cercana Asistente Contable 1 año de experiencia Comercial chandia limitada, Colina 16 de Noviembre de 2026 En comercial chandia limitada, nos encontramos en búsqueda de un/a asistente contable residente… Ver más Oferta cercana IY CARPINTERO - SOLDADOR Y AYUDANTE Ingenieria y construcción ciclo, Colina 29 de Octubre de 2026 ️ ¡buscamos talentos para sumar a nuestro equipo de trabajo! en ciclo, nos… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Colina Trabajos de Otros Full-time en Colina Trabajos de Otros Full-time Trabajos en Colina Trabajos Full-time en Colina Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-mecatronico-automatizacion-reparacion-de-maquinas-cnc-3937832",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "PLC",
+      "fecha_recoleccion": "2026-11-24T21:40:56.439184",
+      "terminos_tecnicos_detectados": 6,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "tableros eléctricos",
+          "PLC",
+          "electromecánica",
+          "hidráulica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 50,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, tableros eléctricos, PLC",
+            "Se detectó requerimiento relacionado con PLC.",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica",
+            "hidráulica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico de Mantenimiento en Terreno",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico de Mantenimiento en Terreno - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Técnico de Mantenimiento en Terreno Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico de Mantenimiento en Terreno ID 3936505 Buscado Confidencial Fecha 2026-11-23 17:21:17 Expira 2027-02-06 (en 74 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Salario a convenir Duración Indefinido Tipo Full-time Email Inicia sesión para ver mail Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 204 veces Interesados: 2 PUBLICIDAD Técnico de Mantenimiento en Terreno C Confidencial , Santiago 23 de Noviembre de 2026 Descripción oferta de trabajo ayer a convenir Full-time ¡Estamos buscando Técnicos de Mantenimiento en Terreno para Santiago! Si te apasiona la mantención de equipos, la resolución de problemas en terreno y el trabajo técnico con autonomía, esta oportunidad puede ser para ti. Buscamos 2 Técnicos Electromecánicos o de Mantenimiento Industrial, entre 2 a 5 años de experiencia en mantención de equipos, para incorporarse al equipo de Servicio Técnico Operacional de una empresa especializada en el mantenimiento de equipos de lavado y aspirado de vehículos, presentes en importantes estaciones de servicio del país. Principales desafíos: Ejecutar mantenciones preventivas y correctivas. Diagnosticar y reparar fallas mecánicas, eléctricas y electrónicas. Instalar nuevos equipos en terreno. Atender requerimientos técnicos y emergencias de clientes. Gestionar registros de mantenimiento y reportes técnicos. Brindar un servicio profesional y orientado al cliente. Requisitos: -Técnico Electromecánico, Mantenimiento Industrial, Mecánica Automotriz o carrera afín. -Entre 2 y 5 años de experiencia en mantención de equipos. -Conocimientos en electricidad, electrónica y diagnóstico de fallas. -Licencia de conducir clase B vigente. -Disponibilidad para trabajar en terreno y realizar viajes dentro de Chile cuando sea requerido. Se valorará -Conocimientos en automatización, neumática y PLC básico. -Experiencia utilizando software de gestión de mantenimiento (idealmente Fracttal). -Certificaciones SEC o trabajo en altura. -Experiencia de atención a clientes en terreno. Que se ofrece: -Camioneta, herramientas, celular y EPP proporcionados por la empresa. -Viáticos cubiertos para viajes laborales. -Base en Providencia con trabajo principalmente en terreno dentro de la Región Metropolitana. Si cumples con el perfil y buscas desarrollar tu carrera en un entorno técnico dinámico, envíanos tu CV a seleccion@frismo.cl, indicando en el asunto nombre del cargo al cual postulas, especificando tu Pretensión de Renta Profesionales y Técnicos Santiago mantenimiento terreno técnico Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 204 veces Interesados: 2 Publicado: ayer Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados Ingeniero Ejecución Mecánico o Técnicos Mecánico, Sandiman s.a., Santiago 12 de Noviembre de 2026 Sandiman s.a. busca incorporar a su equipo ingenieros de ejecución mecánico o técnicos… Ver más 100% Similar CL Técnicos electrónicos/eléctricos/industriales/automatización o especialidad afín Cimap ltda., Calama 26 de Octubre de 2026 Empresa de servicios a la minería requiere para faena en codelco división chuquicamata:… Ver más 100% Similar S Técnico en Mantenimiento Sometec, Santiago 16 de Noviembre de 2026 Para santiago, estamos en búsqueda de un/a técnico/a de nivel superior en electricidad,… Ver más 100% Similar ED Electromecánico SEC A, B o C Empresa de minería, Santiago 16 de Noviembre de 2026 Buscamos un electromecánico titulado en ingeniería eléctrica o técnico en electricidad y electrónica… Ver más 100% Similar IN Electromecanico Industria nacional de rollos, Santiago 29 de Octubre de 2026 Descripción de empleo ¡estamos contratando! en engatel buscamos profesionales talentosos como tú. nos… Ver más 100% Similar MECANICOS MAQUINARIAS Quinta ingeniería y construcción.., Santiago 10 de Noviembre de 2026 Quinta ingeniería y construcción s.a., empresa con una amplia trayectoria en el servicio… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-de-mantenimiento-en-terreno-3936505",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "PLC",
+      "fecha_recoleccion": "2026-11-24T21:40:56.715984",
+      "terminos_tecnicos_detectados": 7,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "PLC",
+          "electromecánica",
+          "diagnóstico de fallas",
+          "neumática"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 5.0,
+          "meses": 60.0,
+          "tipo": "rango"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico de mantenimiento junior",
+          "técnico de mantenimiento"
+        ],
+        "compatibilidad": {
+          "puntaje": 30,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, PLC",
+            "Se detectó requerimiento relacionado con PLC.",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 60 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica",
+            "diagnóstico de fallas",
+            "neumática"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico en Mantención - Electromecánico",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico en Mantención - Electromecánico - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Logística / Distribución Técnico en Mantención - Electromecánico Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico en Mantención - Electromecánico ID 3937627 Buscado Logística Fecha 2026-11-24 10:12:20 Expira 2027-02-07 (en 75 días) Ubicación Santiago CL Categoría Logística / Distribución Salario 800000 Duración Plazo Fijo Tipo Full-time Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 49 veces Interesados: 1 PUBLICIDAD Técnico en Mantención - Electromecánico L Logística , Santiago 24 de Noviembre de 2026 Descripción oferta de trabajo hoy 800000 Full-time Importante empresa del rubro logístico, requiere contratar un Técnico en Mantención (Electromecánico) - Ejecutar trabajos de mantenimiento preventivo y correctivo en las instalaciones, equipos y maquinaria de la planta. - Diagnosticar y reparar fallas en sistemas de refrigeración, eléctricos, mecánicos y de infraestructura. - Realizar inspecciones periódicas para garantizar el correcto funcionamiento de equipos, instalaciones y cámaras frigoríficas. - Revisar y efectuar mantención de evaporadores, condensadores, tableros eléctricos y sistemas asociados. - Apoyar en reparaciones de equipos y maquinaria productiva para asegurar la continuidad operacional. - Ejecutar trabajos básicos de obras civiles, carpintería y reparaciones generales de infraestructura. - Realizar limpieza y mantención de rieles y otros elementos operativos del frigorífico. - Llevar control e inventario de herramientas, equipos y materiales asignados. - Completar registros, checklists y documentación asociada a las actividades de mantenimiento. - Elaborar informes técnicos relacionados con el estado de equipos, sistemas e instalaciones. - Reportar oportunamente al Jefe de Mantención cualquier anomalía, desperfecto o necesidad detectada en la planta. - Cumplir los procedimientos de seguridad y utilizar de forma permanente los elementos de protección personal (EPP). - Informar al área de Prevención de Riesgos sobre trabajos en altura u otras actividades que impliquen riesgos operacionales. - Apoyar durante turnos nocturnos entregando información relacionada con la seguridad operativa de las instalaciones y sus puntos críticos. Requisitos - Formación técnica en Electricidad, Refrigeración Industrial, Electromecánica, Mecánica Industrial o carrera afín. - Experiencia en mantenimiento industrial, preferentemente en frigoríficos, plantas de alimentos o centros de distribución refrigerados. - Conocimientos en refrigeración industrial, tableros eléctricos, mantención mecánica y obras menores. - Deseable experiencia en sistemas de frío industrial y cumplimiento de normas de seguridad. - Disponibilidad para trabajar en turnos según requerimiento operacional. Competencias - Orientación a la seguridad. - Proactividad y capacidad de resolución de problemas. - Trabajo en equipo. - Organización y planificación. - Compromiso con la calidad y continuidad operacional. - Responsabilidad y autonomía en la ejecución de tareas. Lugar de trabajo: Maipú Logística / Distribución Santiago mantención equipos industrial Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 49 veces Interesados: 1 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Ingeniero Ejecución Mecánico o Técnicos Mecánico, Sandiman s.a., Santiago 12 de Noviembre de 2026 Sandiman s.a. busca incorporar a su equipo ingenieros de ejecución mecánico o técnicos… Ver más 100% Similar S Técnico en Mantenimiento Sometec, Santiago 16 de Noviembre de 2026 Para santiago, estamos en búsqueda de un/a técnico/a de nivel superior en electricidad,… Ver más 100% Similar MECANICOS MAQUINARIAS Quinta ingeniería y construcción.., Santiago 10 de Noviembre de 2026 Quinta ingeniería y construcción s.a., empresa con una amplia trayectoria en el servicio… Ver más 100% Similar TECNICO REPARACION ASCENSORES Anglascensores limitada, Santiago 26 de Octubre de 2026 ¡Únete a nuestro equipo! buscamos técnico de reparación de ascensores en anglas ascensores… Ver más 100% Similar Electromecánico Industrial Tch, Santiago 03 de Noviembre de 2026 Resumen: • buscamos un electromecánico industrial altamente calificado para nuestro equipo de mantenimiento.… Ver más 100% Similar IC AYUDANTE DE MANTENCION Industrias celta, Santiago 09 de Noviembre de 2026 Empresa del retail, necesita contratar un ayudante de mantencion con experiencia en estructuras… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Logística / Distribución Trabajos de Logística / Distribución en Santiago Trabajos de Logística / Distribución Full-time en Santiago Trabajos de Logística / Distribución Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-en-mantencion-electromecanico-3937627",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "electricidad industrial",
+      "fecha_recoleccion": "2026-11-24T21:40:57.285660",
+      "terminos_tecnicos_detectados": 5,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "tableros eléctricos",
+          "electromecánica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico electromecánico junior",
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 50,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo, tableros eléctricos",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Tecnico en mantenimiento MAIPU",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Tecnico en mantenimiento MAIPU - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Operarios Tecnico en mantenimiento MAIPU Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Tecnico en mantenimiento MAIPU ID 3937759 Buscado Soluciones SIM Fecha 2026-11-24 11:44:16 Expira 2027-02-07 (en 75 días) Ubicación Santiago CL Categoría Operarios Salario 720000 Duración indefinido Tipo Full-time Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 31 veces Interesados: 1 PUBLICIDAD Tecnico en mantenimiento MAIPU SS Soluciones SIM , Santiago 24 de Noviembre de 2026 Descripción oferta de trabajo hoy 720000 Full-time Ubicación: Región Metropolitana – Maipú. Jornada: Completa, 42 horas semanales, turnos rotativos de mañana y tarde, de lunes a domingo. Sueldo: $720.000 líquidos mensuales. Descripción del cargo Importante empresa de servicios de ingeniería y mantenimiento para el sector retail busca Técnicos en Mantenimiento Multitécnico para desempeñarse en centros comerciales de la Región Metropolitana. Se requieren técnicos con conocimientos en distintas especialidades, preferentemente electricidad, electromecánica o gasfitería, con experiencia en mantenimiento preventivo y correctivo de instalaciones. Principales funciones • Ejecutar mantenimientos preventivos y correctivos de instalaciones. • Realizar trabajos de electricidad, gasfitería y reparaciones menores de infraestructura. • Revisar y apoyar en el mantenimiento de bombas, motores y equipos electromecánicos. • Detectar y atender oportunamente fallas y contingencias operacionales. • Registrar trabajos realizados en órdenes de trabajo y plataformas de mantenimiento. Perfil deseado Requisitos: • Formación técnico-profesional de enseñanza media, idealmente en electricidad, electromecánica, mantenimiento industrial o especialidades afines. • Experiencia mínima de 2 años en mantenimiento de instalaciones. • Conocimientos prácticos en distintas especialidades de mantenimiento. • Disponibilidad para trabajar en turnos rotativos y horarios de centro comercial. • Manejo computacional básico. Deseable: • Experiencia en mantenimiento de centros comerciales, retail, industrias, edificios o instalaciones similares. • Conocimientos en sistemas eléctricos, sanitarios y electromecánicos. Renta y beneficios • Sueldo líquido mensual: $720.000. • Tarjeta de alimentación de aproximadamente $72.000 mensuales. • Caja de compensación. • Aguinaldos de Fiestas Patrias y Fin de Año. Operarios Santiago mantenimiento instalaciones conocimientos Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 31 veces Interesados: 1 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Ingeniero Ejecución Mecánico o Técnicos Mecánico, Sandiman s.a., Santiago 12 de Noviembre de 2026 Sandiman s.a. busca incorporar a su equipo ingenieros de ejecución mecánico o técnicos… Ver más 100% Similar S Técnico en Mantenimiento Sometec, Santiago 16 de Noviembre de 2026 Para santiago, estamos en búsqueda de un/a técnico/a de nivel superior en electricidad,… Ver más 100% Similar MECANICOS MAQUINARIAS Quinta ingeniería y construcción.., Santiago 10 de Noviembre de 2026 Quinta ingeniería y construcción s.a., empresa con una amplia trayectoria en el servicio… Ver más 100% Similar TECNICO REPARACION ASCENSORES Anglascensores limitada, Santiago 26 de Octubre de 2026 ¡Únete a nuestro equipo! buscamos técnico de reparación de ascensores en anglas ascensores… Ver más 100% Similar Electromecánico Industrial Tch, Santiago 03 de Noviembre de 2026 Resumen: • buscamos un electromecánico industrial altamente calificado para nuestro equipo de mantenimiento.… Ver más 100% Similar IC AYUDANTE DE MANTENCION Industrias celta, Santiago 09 de Noviembre de 2026 Empresa del retail, necesita contratar un ayudante de mantencion con experiencia en estructuras… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Operarios Trabajos de Operarios en Santiago Trabajos de Operarios Full-time en Santiago Trabajos de Operarios Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-en-mantenimiento-maipu-3937759",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "electricidad industrial",
+      "fecha_recoleccion": "2026-11-24T21:40:57.563863",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "electromecánica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico de mantenimiento junior",
+          "técnico de mantenimiento"
+        ],
+        "compatibilidad": {
+          "puntaje": 30,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica"
+          ]
+        }
+      }
     }
   ],
   "tendencias": {
@@ -54521,32 +55157,32 @@
     }
   },
   "resumen_mercado": {
-    "ofertas_analizadas": 907,
+    "ofertas_analizadas": 917,
     "competencias_mas_solicitadas": {
-      "electromecánica": 457,
-      "mantenimiento preventivo": 408,
-      "mantenimiento industrial": 293,
-      "lectura de planos": 235,
-      "electricidad industrial": 210,
-      "instrumentación industrial": 181,
-      "tableros eléctricos": 163,
-      "PLC": 143,
-      "puesta en marcha": 133,
-      "sensores": 112,
-      "diagnóstico de fallas": 107,
+      "electromecánica": 463,
+      "mantenimiento preventivo": 413,
+      "mantenimiento industrial": 299,
+      "lectura de planos": 238,
+      "electricidad industrial": 212,
+      "instrumentación industrial": 186,
+      "tableros eléctricos": 165,
+      "PLC": 147,
+      "puesta en marcha": 134,
+      "sensores": 114,
+      "diagnóstico de fallas": 108,
       "automatización industrial": 101,
-      "variadores de frecuencia": 85,
-      "control industrial": 82,
+      "variadores de frecuencia": 87,
+      "control industrial": 84,
       "motores eléctricos": 64,
-      "neumática": 56,
-      "hidráulica": 50,
-      "SCADA": 44,
+      "neumática": 58,
+      "hidráulica": 52,
+      "SCADA": 45,
       "seguridad eléctrica": 43,
-      "HMI": 31,
+      "HMI": 32,
       "mantenimiento correctivo": 31
     },
     "tecnologias_especificas": {
-      "SCADA": 44,
+      "SCADA": 45,
       "AutoCAD": 32,
       "PLC Allen-Bradley": 23,
       "TIA Portal": 6,
@@ -54555,9 +55191,9 @@
       "FactoryTalk": 2,
       "EcoStruxure": 1,
       "EPLAN": 1,
-      "Studio 5000": 1,
       "Step 7": 1,
-      "PLC Schneider": 1
+      "PLC Schneider": 1,
+      "Studio 5000": 1
     },
     "plc_por_marca": {
       "Allen-Bradley": 19,
@@ -54565,9 +55201,9 @@
       "Schneider": 2
     },
     "analisis_PLC": {
-      "ofertas_con_PLC": 143,
+      "ofertas_con_PLC": 147,
       "ofertas_con_marca_PLC": 29,
-      "ofertas_PLC_sin_marca": 114,
+      "ofertas_PLC_sin_marca": 118,
       "marcas_PLC": {
         "Allen-Bradley": 19,
         "Siemens": 8,
@@ -54580,93 +55216,93 @@
         "WinCC": 3,
         "FactoryTalk": 2,
         "EcoStruxure": 1,
-        "Studio 5000": 1,
         "Step 7": 1,
-        "PLC Schneider": 1
+        "PLC Schneider": 1,
+        "Studio 5000": 1
       }
     },
     "electromecanica": {
-      "ofertas_electromecanica": 457,
+      "ofertas_electromecanica": 463,
       "competencias_dentro_electromecanica": {
         "mantenimiento preventivo": {
-          "ofertas": 253,
-          "porcentaje": 55.4
+          "ofertas": 257,
+          "porcentaje": 55.5
         },
         "mantenimiento industrial": {
-          "ofertas": 210,
-          "porcentaje": 46.0
+          "ofertas": 215,
+          "porcentaje": 46.4
         },
         "electricidad industrial": {
           "ofertas": 163,
-          "porcentaje": 35.7
+          "porcentaje": 35.2
         },
         "lectura de planos": {
-          "ofertas": 116,
-          "porcentaje": 25.4
+          "ofertas": 118,
+          "porcentaje": 25.5
         },
         "tableros eléctricos": {
-          "ofertas": 91,
-          "porcentaje": 19.9
+          "ofertas": 93,
+          "porcentaje": 20.1
         },
         "diagnóstico de fallas": {
-          "ofertas": 71,
-          "porcentaje": 15.5
+          "ofertas": 72,
+          "porcentaje": 15.6
         },
         "sensores": {
-          "ofertas": 62,
+          "ofertas": 63,
           "porcentaje": 13.6
         },
         "puesta en marcha": {
           "ofertas": 61,
-          "porcentaje": 13.3
+          "porcentaje": 13.2
+        },
+        "PLC": {
+          "ofertas": 57,
+          "porcentaje": 12.3
         },
         "motores eléctricos": {
           "ofertas": 57,
-          "porcentaje": 12.5
+          "porcentaje": 12.3
         },
         "variadores de frecuencia": {
-          "ofertas": 55,
-          "porcentaje": 12.0
+          "ofertas": 56,
+          "porcentaje": 12.1
         },
-        "PLC": {
-          "ofertas": 54,
-          "porcentaje": 11.8
+        "neumática": {
+          "ofertas": 44,
+          "porcentaje": 9.5
         },
         "automatización industrial": {
           "ofertas": 44,
-          "porcentaje": 9.6
-        },
-        "neumática": {
-          "ofertas": 42,
-          "porcentaje": 9.2
+          "porcentaje": 9.5
         },
         "hidráulica": {
-          "ofertas": 37,
-          "porcentaje": 8.1
+          "ofertas": 39,
+          "porcentaje": 8.4
         },
         "mantenimiento correctivo": {
           "ofertas": 16,
           "porcentaje": 3.5
         },
         "instrumentación industrial": {
-          "ofertas": 9,
-          "porcentaje": 2.0
+          "ofertas": 10,
+          "porcentaje": 2.2
         },
         "SCADA": {
-          "ofertas": 5,
-          "porcentaje": 1.1
+          "ofertas": 6,
+          "porcentaje": 1.3
         },
         "HMI": {
-          "ofertas": 4,
-          "porcentaje": 0.9
+          "ofertas": 5,
+          "porcentaje": 1.1
         }
       }
     },
     "experiencia_requerida": {
-      "no especificada": 364,
-      "2 años": 155,
+      "no especificada": 369,
+      "2 años": 158,
       "3 años": 154,
-      "más de 3 años": 150,
+      "más de 3 años": 152,
       "1 año": 71,
       "sin experiencia": 13
     },
@@ -54698,7 +55334,7 @@
       {
         "tipo": "competencia",
         "competencia": "instrumentación industrial",
-        "ofertas": 181,
+        "ofertas": 186,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -54706,7 +55342,7 @@
       {
         "tipo": "competencia",
         "competencia": "sensores",
-        "ofertas": 112,
+        "ofertas": 114,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -54714,7 +55350,7 @@
       {
         "tipo": "competencia",
         "competencia": "diagnóstico de fallas",
-        "ofertas": 107,
+        "ofertas": 108,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -54722,7 +55358,7 @@
       {
         "tipo": "competencia",
         "competencia": "neumática",
-        "ofertas": 56,
+        "ofertas": 58,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -54730,7 +55366,7 @@
       {
         "tipo": "competencia",
         "competencia": "hidráulica",
-        "ofertas": 50,
+        "ofertas": 52,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -54738,7 +55374,7 @@
       {
         "tipo": "competencia",
         "competencia": "SCADA",
-        "ofertas": 44,
+        "ofertas": 45,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 9
@@ -54762,7 +55398,7 @@
       {
         "tipo": "competencia",
         "competencia": "electromecánica",
-        "ofertas": 457,
+        "ofertas": 463,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -54770,7 +55406,7 @@
       {
         "tipo": "competencia",
         "competencia": "puesta en marcha",
-        "ofertas": 133,
+        "ofertas": 134,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -54826,7 +55462,7 @@
       {
         "tipo": "competencia",
         "competencia": "mantenimiento preventivo",
-        "ofertas": 408,
+        "ofertas": 413,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -54834,7 +55470,7 @@
       {
         "tipo": "competencia",
         "competencia": "mantenimiento industrial",
-        "ofertas": 293,
+        "ofertas": 299,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -54842,7 +55478,7 @@
       {
         "tipo": "competencia",
         "competencia": "lectura de planos",
-        "ofertas": 235,
+        "ofertas": 238,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -54850,7 +55486,7 @@
       {
         "tipo": "competencia",
         "competencia": "electricidad industrial",
-        "ofertas": 210,
+        "ofertas": 212,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -54858,7 +55494,7 @@
       {
         "tipo": "competencia",
         "competencia": "tableros eléctricos",
-        "ofertas": 163,
+        "ofertas": 165,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -54866,7 +55502,7 @@
       {
         "tipo": "competencia",
         "competencia": "PLC",
-        "ofertas": 143,
+        "ofertas": 147,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -54882,7 +55518,7 @@
       {
         "tipo": "competencia",
         "competencia": "variadores de frecuencia",
-        "ofertas": 85,
+        "ofertas": 87,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -54890,7 +55526,7 @@
       {
         "tipo": "competencia",
         "competencia": "control industrial",
-        "ofertas": 82,
+        "ofertas": 84,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -54906,7 +55542,7 @@
       {
         "tipo": "competencia",
         "competencia": "HMI",
-        "ofertas": 31,
+        "ofertas": 32,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 4
@@ -54914,8 +55550,8 @@
     ],
     "recomendaciones": [
       "Priorizar formación práctica en PLC. Las marcas detectadas con mayor frecuencia son: Allen-Bradley, Siemens, Schneider.",
-      "Hay 114 ofertas que solicitan PLC pero no especifican una marca; no deben descartarse por no identificar fabricante.",
-      "Considerar electromecánica como línea importante de búsqueda: 457 ofertas (50.4% del conjunto analizado).",
+      "Hay 118 ofertas que solicitan PLC pero no especifican una marca; no deben descartarse por no identificar fabricante.",
+      "Considerar electromecánica como línea importante de búsqueda: 463 ofertas (50.5% del conjunto analizado).",
       "Mantener como núcleo profesional: electromecánica, mantenimiento preventivo, mantenimiento industrial, lectura de planos, electricidad industrial.",
       "Buscar especialmente cargos que combinen mantenimiento industrial + electricidad industrial + PLC/automatización.",
       "No limitar la búsqueda a cargos que exijan experiencia: también seguir las ofertas que aceptan candidatos sin experiencia.",
