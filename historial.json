@@ -60305,6 +60305,59 @@
           ]
         }
       }
+    },
+    {
+      "titulo": "Técnico de mantenimiento en cortinas eléctricas…",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico de mantenimiento en cortinas eléctricas retail-RM - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Técnico de mantenimiento en cortinas eléctricas retail-RM Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada Técnico de mantenimiento en cortinas eléctricas retail-RM ID 3944366 Buscado Esencial Staff Fecha 2026-12-04 17:34:30 Expira 2027-02-17 (en 73 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Salario 900.000 Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 146 veces Interesados: 2 PUBLICIDAD Técnico de mantenimiento en cortinas eléctricas retail-RM ES Esencial Staff , Santiago 04 de Diciembre de 2026 Descripción oferta de trabajo ayer 900.000 Full-time En Esencial Staff nos encontramos en búsqueda de un Técnico de mantenimiento en cortinas eléctricas retail para uno de nuestros importantes clientes para la región metropolitana. Funciones Principales: - Realizar mantenimiento de cortinas metálicas. - Detección y reparación de fallas. - Asesoramiento técnico a los clientes sobre cómo mantener sus instalaciones seguras y eficientes. Requisitos: - Técnico Nivel Medio o superior - Conocimientos en electricidad básica, soldadura, estructuras metálicas. - Licencia Clase B ( Se le proporcionara un Vehículo)- (Excluyente) - Poseer experiencia y conocimiento laboral de dos años en ejecución de trabajos como cortinero. Condiciones laborales: Contrato directo con la empresa. horario de 8:00 a 18:00 renta $900.000 líquidos. Profesionales y Técnicos Santiago técnico mantenimiento cortinas Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 146 veces Interesados: 2 Publicado: ayer Expiración: En 73 días Compartir enlace Denunciar oferta Trabajos Relacionados Tecnico Electrico (Electricista) Laboratorios medicos santiago centro, Santiago 27 de Noviembre de 2026 Laboratorios médicos ubicado en santiago centro necesita contratar técnico eléctrico para desarrollar labores… Ver más 100% Similar Técnicos eléctrico de mantenimiento Telesystems, Santiago 23 de Noviembre de 2026 Empresa de ingeniería eléctrica se encuentra en la búsqueda de técnico eléctrico con… Ver más 100% Similar Técnico Electricista Felicity solar chile spa, Santiago 16 de Noviembre de 2026 Empresa: felicity solar ubicación: transversal 5455, cerrillos, región metropolitana horario: lunes a viernes… Ver más 100% Similar W Técnico Eléctrico (TABLERISTA) Www.domme.cl, Santiago 11 de Noviembre de 2026 Solicitud de técnico eléctrico – integración de tableros eléctricos industriales se solicita técnico… Ver más 100% Similar NS Técnico en Mantención e Instalación Equipos Nexus selección, Santiago 03 de Diciembre de 2026 Técnico en mantención e instalación — para voda chile buscamos una persona para… Ver más 100% Similar I Ayudante Electrico I, Santiago 03 de Diciembre de 2026 Objetivo del cargo: buscamos un ayudante eléctrico con alta motivación, orientación al aprendizaje… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-de-mantenimiento-en-cortinas-electricas-retail-rm-3944366",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento electrico",
+      "fecha_recoleccion": "2026-12-06T19:38:07.926414",
+      "terminos_tecnicos_detectados": 2,
+      "analisis": {
+        "competencias_detectadas": [],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico de mantenimiento junior",
+          "técnico de mantenimiento"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": []
+        }
+      }
     }
   ],
   "tendencias": {
@@ -60374,7 +60427,7 @@
     }
   },
   "resumen_mercado": {
-    "ofertas_analizadas": 1001,
+    "ofertas_analizadas": 1002,
     "competencias_mas_solicitadas": {
       "electromecánica": 499,
       "mantenimiento preventivo": 456,
@@ -60409,8 +60462,8 @@
       "Studio 5000": 2,
       "EcoStruxure": 1,
       "EPLAN": 1,
-      "PLC Schneider": 1,
-      "Step 7": 1
+      "Step 7": 1,
+      "PLC Schneider": 1
     },
     "plc_por_marca": {
       "Allen-Bradley": 27,
@@ -60434,8 +60487,8 @@
         "FactoryTalk": 3,
         "Studio 5000": 2,
         "EcoStruxure": 1,
-        "PLC Schneider": 1,
-        "Step 7": 1
+        "Step 7": 1,
+        "PLC Schneider": 1
       }
     },
     "electromecanica": {
@@ -60516,7 +60569,7 @@
       }
     },
     "experiencia_requerida": {
-      "no especificada": 411,
+      "no especificada": 412,
       "2 años": 183,
       "3 años": 162,
       "más de 3 años": 159,
@@ -60768,7 +60821,7 @@
     "recomendaciones": [
       "Priorizar formación práctica en PLC. Las marcas detectadas con mayor frecuencia son: Allen-Bradley, Siemens, Schneider.",
       "Hay 124 ofertas que solicitan PLC pero no especifican una marca; no deben descartarse por no identificar fabricante.",
-      "Considerar electromecánica como línea importante de búsqueda: 499 ofertas (49.9% del conjunto analizado).",
+      "Considerar electromecánica como línea importante de búsqueda: 499 ofertas (49.8% del conjunto analizado).",
       "Mantener como núcleo profesional: electromecánica, mantenimiento preventivo, mantenimiento industrial, lectura de planos, electricidad industrial.",
       "Buscar especialmente cargos que combinen mantenimiento industrial + electricidad industrial + PLC/automatización.",
       "No limitar la búsqueda a cargos que exijan experiencia: también seguir las ofertas que aceptan candidatos sin experiencia.",
