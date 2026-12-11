@@ -61528,6 +61528,967 @@
           ]
         }
       }
+    },
+    {
+      "titulo": "Tecnico en mantenimiento",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Tecnico en mantenimiento - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Tecnico en mantenimiento Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Tecnico en mantenimiento ID 3946568 Buscado elis Fecha 2026-12-10 10:56:12 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Salario 1.500.000 Duración indefinido Tipo Full-time Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 108 veces Interesados: 8 PUBLICIDAD Tecnico en mantenimiento E elis , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy 1.500.000 Full-time Técnico de Mantenimiento Buscamos Técnicos de Mantenimiento comprometidos con la seguridad, el trabajo en equipo y la mejora continua, para integrarse a una organización sólida y líder en su rubro. Principales funciones: • Ejecutar actividades de mantenimiento preventivo y correctivo en maquinaria, equipos e instalaciones de la planta. • Diagnosticar, identificar y solucionar fallas eléctricas, mecánicas, electromecánicas, neumáticas e hidráulicas. • Interpretar planos eléctricos y diagramas de control para realizar diagnósticos e intervenciones. • Realizar conexiones, mediciones y pruebas en motores eléctricos, incluyendo sistemas de arranque y variadores de frecuencia (VDF), entre otros. • Identificar y resolver fallas en sistemas de automatización, PLC y sensores industriales. • Ejecutar trabajos de soldadura, lubricación, ajustes mecánicos y reparación de componentes. • Inspeccionar equipos e instalaciones, identificando oportunamente anomalías, condiciones inseguras y necesidades de intervención. • Registrar las actividades e intervenciones realizadas en el sistema de gestión de mantenimiento corporativo. • Cumplir los procedimientos de seguridad, estándares de mantenimiento y buenas prácticas operacionales. Requisitos: • Ingeniero o Técnico de Nivel Superior en Electromecánica, Mecánica Industrial, Electricidad Industrial, Electrónica Industrial, Automatización y Control Industrial o carrera afín. • Experiencia mínima de 3 años en mantenimiento industrial. • Compromiso con la seguridad, responsabilidad, proactividad y capacidad para trabajar en equipo. • Orientación a la mejora continua y resolución de problemas. Condiciones laborales: • Jornada: Turnos rotativos AM-PM. • Renta: $1.500.000 líquidos, según experiencia. • Ubicación: Comuna de Recoleta. Beneficios: • Día libre por cumpleaños. • Día administrativo. • Reajuste de remuneraciones por IPC. • Programa de capacitación continua. • Estabilidad laboral. Profesionales y Técnicos Santiago mantenimiento industrial seguridad Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 108 veces Interesados: 8 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados Técnico/a en Mantención de Equipos Médicos… Rafmedical ltda, Santiago 19 de Noviembre de 2026 ¿eres técnico en electrónica, electricidad o biomedicina y buscas un trabajo donde cada… Ver más 100% Similar Técnico/a en Instrumentación Industrial Italchile ingeniría spa, Santiago 09 de Diciembre de 2026 Sobre el cargo buscamos un/a técnico/a en instrumentación industrial para apoyar trabajos de… Ver más 100% Similar T ELECTROMECANICO Treck, Santiago 09 de Diciembre de 2026 Somos una empresa líder en el rubro de seguridad industrial y estamos en… Ver más 100% Similar Técnico Mantenimiento Equipos PU Optime, Santiago 24 de Noviembre de 2026 Técnico en mantenimiento equipos quilicura ejecutar las labores de mantenimiento preventivas y correctivas… Ver más 67% Similar Mantenedor Electromecánico Integrity s.a, Santiago 08 de Diciembre de 2026 En ecointegrity, empresa con más de 32 años de trayectoria y presencia en… Ver más 67% Similar Técnico Mecánico Industrial para Mantenimiento Preventivo… Grupo trébol, Santiago 09 de Diciembre de 2026 Nuestro cliente, empresa líder en el rubro del acero, se encuentra en búsqueda… Ver más 67% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-en-mantenimiento-3946568",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-12-11T04:57:34.968061",
+      "terminos_tecnicos_detectados": 16,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "PLC",
+          "control industrial",
+          "variadores de frecuencia",
+          "motores eléctricos",
+          "electromecánica",
+          "lectura de planos",
+          "sensores"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 3.0,
+          "meses": 36.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico de mantenimiento junior",
+          "técnico de mantenimiento"
+        ],
+        "compatibilidad": {
+          "puntaje": 60,
+          "nivel": "MEDIA",
+          "prioridad": "MEDIA",
+          "recomendacion": "EVALUAR Y POSTULAR SI LOS REQUISITOS NO SON EXCLUYENTES",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, mantenimiento industrial, mantenimiento preventivo, PLC, control industrial, variadores de frecuencia, motores eléctricos, lectura de planos",
+            "Se detectó requerimiento relacionado con PLC.",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 36 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica",
+            "sensores"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "SubGerente de Ingeniería y Mantenimiento",
+      "empresa": "Postular Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "SubGerente de Ingeniería y Mantenimiento - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Operarios SubGerente de Ingeniería y Mantenimiento Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas SubGerente de Ingeniería y Mantenimiento ID 3946741 Buscado SCHGroup: Hunting & Fecha 2026-12-10 12:30:08 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Operarios Tipo Full-time Postular Guardar Compartir El anuncio ha sido visto: 204 veces Interesados: 12 PUBLICIDAD SubGerente de Ingeniería y Mantenimiento SCHGroup: Hunting & Solutions , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time DESCRIPCIÓN DEL PUESTO Importante Empresa Productiva de productos Químicos requiere Subgerente de Mantenimiento e Ingeniería para su Gerencia de Operaciones. Objetivo del Cargo Liderar la estrategia de ingeniería y mantenimiento de las plantas productivas de la compañía, asegurando la disponibilidad, confiabilidad e integridad de los activos industriales y el desarrollo de los proyectos de inversión y mejora, con estricto cumplimiento de la normativa de seguridad, medio ambiente y manejo de sustancias peligrosas, de modo de garantizar la continuidad operacional, la eficiencia en costos y la creación de valor para el negocio. Funciones y Responsabilidades Principales Gestión de Activos y Mantenimiento Definir e implementar la estrategia de gestión de activos y el Plan Maestro de Mantenimiento (preventivo, predictivo y correctivo), alineado con el plan de producción y los objetivos de la Gerencia de Operaciones. Asegurar la disponibilidad, confiabilidad e integridad mecánica de los equipos críticos de proceso (reactores, estanques y recipientes a presión, calderas, intercambiadores, bombas, sistemas de SO2, líneas de proceso, sistemas eléctricos y de control). Planificar, dirigir y controlar las paradas de planta mayores y menores, cumpliendo plazos, costos, calidad técnica y estándares de seguridad. Impulsar metodologías de confiabilidad y mejora continua (RCM, Análisis Causa Raíz, TPM, mantenimiento basado en condición) para reducir fallas y tiempos fuera de servicio. Administrar el sistema de gestión de mantenimiento (CMMS / ERP, ej. SAP PM), asegurando la trazabilidad de órdenes de trabajo, el historial de equipos y la generación de indicadores. Ingeniería, Proyectos e Inversiones (CAPEX) Liderar el portafolio de proyectos de ingeniería (ampliaciones de capacidad, mejoras tecnológicas, renovación de activos y nuevas instalaciones), desde la ingeniería conceptual, básica y de detalle hasta el montaje y la puesta en marcha. Formular y evaluar técnica y económicamente los proyectos de inversión (VAN, TIR, payback) y presentar los casos de negocio ante la Gerencia de Operaciones y la Gerencia General. Mantener actualizada la documentación técnica de las instalaciones: diagramas de proceso (PFD), P&ID, planos as-built, memorias de cálculo y fichas técnicas de equipos. Promover proyectos de automatización, instrumentación y control (PLC/SCADA), digitalización y eficiencia energética e hídrica. Gestionar ingenierías externas y empresas contratistas: elaboración de bases técnicas, evaluación de ofertas junto a Abastecimiento y supervisión de la calidad y seguridad en terreno. Seguridad de Procesos, Medio Ambiente y Normativa Asegurar que instalaciones, equipos y modificaciones cumplan la normativa vigente: D.S. 43 (almacenamiento de sustancias peligrosas), D.S. 594, D.S. 10 (calderas y autoclaves), normativa SEC y las Resoluciones de Calificación Ambiental (RCA) y permisos sectoriales aplicables. Liderar o participar en los análisis de riesgos de procesos (HAZOP, What-If, LOPA) y administrar la gestión del cambio (MOC) ante modificaciones de equipos, procesos o formulaciones. Garantizar, en conjunto con la Jefatura de Prevención de Riesgos, la aplicación de los estándares de trabajo seguro: permisos de trabajo, bloqueo y etiquetado (LOTO), trabajos en caliente, en altura y en espacios confinados, y manipulación de sustancias corrosivas y tóxicas. Colaborar con la Gerencia de Sistemas de Gestión y Sustentabilidad y con Aseguramiento de la Calidad en el cumplimiento de los sistemas de gestión y las metas de sustentabilidad de la compañía. Gestión Presupuestaria y de Recursos Elaborar, administrar y controlar el presupuesto anual de mantenimiento (OPEX) y de inversiones de ingeniería (CAPEX), analizando desviaciones junto a Control de Gestión y proponiendo planes de acción. Definir la política de repuestos críticos junto a Abastecimiento y Supply Chain, evitando quiebres de stock en equipos vitales y sobrestock inmovilizado. Negociar y administrar contratos de servicios de mantenimiento y proveedores estratégicos, resguardando condiciones técnicas y económicas. Liderazgo y Coordinación Dirigir, desarrollar y evaluar a las jefaturas de Mantenimiento Eléctrico, Mantenimiento Mecánico e Ingeniería y Mantenimiento, promoviendo una cultura de seguridad, confiabilidad y mejora continua. Definir el plan de capacitación técnica y de sucesión del área, incorporando nuevas tecnologías de mantenimiento, automatización y seguridad química. Coordinar con Producción, Planificación y Logística, Aseguramiento de la Calidad y Prevención de Riesgos las intervenciones de equipos, minimizando el impacto en la continuidad productiva. Entregar soporte técnico y estándares de ingeniería y mantenimiento a las plantas de Santiago y 3 Regiones, en coordinación con su Gerencia de Planta. Reportar periódicamente a la Gerencia de Operaciones los indicadores del área, el avance de proyectos y los principales riesgos técnicos. REQUISITOS Requisitos del Cargo Formación académica Título profesional de Ingeniero Civil Mecánico, Ingeniero Civil Eléctrico, Ingeniero Civil Químico o Ingeniero Civil Industrial. Se evaluará Ingeniería de Ejecución en dichas especialidades con trayectoria equivalente. Deseable postítulo, diplomado o magíster en Gestión de Activos, Confiabilidad, Gestión de Proyectos o Dirección de Operaciones / MBA. Deseable certificación en confiabilidad o gestión de activos (CMRP, ISO 55000) y/o en gestión de proyectos (PMP). Experiencia Mínimo 10 años de experiencia en mantenimiento e ingeniería en plantas industriales de procesos (química, petroquímica, minería hidrometalúrgica, celulosa, alimentos o farmacéutica). Al menos 5 años en cargos de jefatura o subgerencia, liderando equipos multidisciplinarios (mecánico, eléctrico, instrumentación y proyectos). Experiencia comprobada en la dirección de paradas de planta, ejecución de proyectos CAPEX y gestión de contratistas. Experiencia en administración de presupuestos OPEX y CAPEX. Conocimientos técnicos Gestión de mantenimiento y confiabilidad: RCM, RCA, TPM y técnicas predictivas (análisis de vibraciones, termografía, ultrasonido, análisis de aceites). Equipos de proceso químico: reactores, recipientes a presión, calderas, intercambiadores, bombas, sistemas de manejo de gases y líquidos corrosivos. Sistemas eléctricos de media y baja tensión, instrumentación industrial y automatización (PLC/SCADA). Seguridad de procesos (PSM, HAZOP, MOC) y clasificación de áreas peligrosas (ATEX/NFPA). Normativa chilena aplicable: D.S. 43, D.S. 594, D.S. 10, normativa SEC y ambiental. Gestión y evaluación de proyectos (PMI/PMBOK, VAN, TIR) y software de ingeniería (AutoCAD, MS Project). Manejo avanzado de ERP/CMMS (SAP PM/PS o similar), Excel avanzado y deseable herramientas de BI. Deseable conocimiento en eficiencia energética y gestión de energía (Ley 21.305). Inglés técnico intermedio (lectura de manuales y relación con proveedores extranjeros). Disponibilidad para atender emergencias operacionales y paradas de planta fuera del horario habitual. Experiencia en plantas químicas con almacenamiento y manejo de sustancias peligrosas altamente valorada; deseable experiencia en procesos con SO2 o compuestos de cobre. Indicadores de Desempeño del Cargo Disponibilidad física de equipos críticos (%). Confiabilidad de activos: MTBF (tiempo medio entre fallas) y MTTR (tiempo medio de reparación). Horas de detención no programada atribuibles a mantenimiento. Cumplimiento del plan de mantenimiento preventivo (%) y nivel de backlog (semanas). Costo de mantenimiento versus presupuesto (OPEX) y costo de mantenimiento por tonelada producida. Cumplimiento de plazo y presupuesto de proyectos CAPEX y paradas de planta (% de desviación). Índices de accidentabilidad (frecuencia y gravedad) del personal propio y contratistas del área. Cierre oportuno de acciones derivadas de HAZOP, gestión del cambio (MOC) y fiscalizaciones o auditorías. Ahorros obtenidos por proyectos de eficiencia energética, hídrica o de reducción de mermas. Nivel de servicio del stock de repuestos críticos. Operarios Santiago mantenimiento gestión ingeniería Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 204 veces Interesados: 12 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados II Gerente de Operaciones Importante imprenta en san.., Santiago 06 de Diciembre de 2026 Buscamos un ingeniero civil industrial con visión 360° para liderar la rentabilidad y… Ver más 100% Similar Subgerente de Operaciones - Quilicura Icestar, Santiago 24 de Noviembre de 2026 ¡en icestar estamos buscando un/a subgerente de operaciones! buscamos un/a profesional que se… Ver más 100% Similar Administrador de Contratos Sigpro gestión de proyectos, Santiago 26 de Noviembre de 2026 Sigpro busca un/a ingeniero/a civil o profesional universitario equivalente para asumir el cargo… Ver más 80% Similar YC Administrador de Contratos / Minería Yura chile, Santiago 07 de Diciembre de 2026 Yura chile, empresa dedicada a la producción y comercialización de cemento, cal y… Ver más 80% Similar MC SubGerente de Operaciones-Logística Mqo consulting spa, Santiago 07 de Diciembre de 2026 Importante empresa del rubro de comercialización y distribución de alimentos, busca incorporar a… Ver más 80% Similar TR Sub Gerente Operaciones Trc recruitme, Santiago 13 de Noviembre de 2026 Importante empresa del rubro automotriz busca incorporar un sub gerente de operaciones, responsable… Ver más 60% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Operarios Trabajos de Operarios en Santiago Trabajos de Operarios Full-time en Santiago Trabajos de Operarios Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/subgerente-de-ingenieria-y-mantenimiento-3946741",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-12-11T04:57:35.282370",
+      "terminos_tecnicos_detectados": 7,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento preventivo",
+          "PLC",
+          "SCADA",
+          "instrumentación industrial",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [
+          "AutoCAD",
+          "SCADA"
+        ],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 10.0,
+          "meses": 120.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 10,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento preventivo, PLC",
+            "Se detectó requerimiento relacionado con PLC.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 120 meses de experiencia y el perfil tiene 6 meses.",
+            "SCADA",
+            "instrumentación industrial",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "TECNICO ELECTROMECANICO",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "TECNICO ELECTROMECANICO - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos TECNICO ELECTROMECANICO Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada TECNICO ELECTROMECANICO ID 3946757 Buscado MARIENBERG Fecha 2026-12-10 12:42:54 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Duración 3 meses plazo fijo luego indefinido Tipo Full-time Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 150 veces Interesados: 4 PUBLICIDAD TECNICO ELECTROMECANICO MARIENBERG , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time ¡Buscamos Técnico Electromecánico de Mantenimiento! Marienberg busca un Técnico Electromecánico para integrarse a su equipo de mantenimiento en la Fábrica de Recuperado, donde contamos con procesos de lavado, extrusión, peletizado, molienda y tratamiento de agua. ¿Cuál será tu desafío? Diagnosticar y reparar fallas eléctricas y mecánicas de manera autónoma. Ejecutar mantenimiento preventivo de equipos y maquinaria industrial. Intervenir motores, tableros eléctricos, calefactores y variadores de frecuencia. Reparar transportadores, rodamientos, cadenas, correas, sistemas hidráulicos y sopladores. Registrar las órdenes de trabajo, identificar causas raíz y proponer mejoras para evitar fallas recurrentes. Cumplir los procedimientos de seguridad y administrar los repuestos críticos del área. ¿Qué buscamos Título técnico de nivel medio o superior en Electromecánica, Electricidad Industrial, Mantenimiento Industrial o carrera afín. Mínimo 3 años de experiencia en mantenimiento electromecánico en plantas productivas de operación continua. Experiencia comprobable en mantenimiento eléctrico y mecánico industrial. Conocimientos prácticos en motores, tableros, variadores de frecuencia, rodamientos, transportadores e hidráulica. Manejo de instrumentos de medición eléctrica. Disponibilidad para trabajar en turnos y atender emergencias. ¡Si tienes experiencia en mantenimiento industrial y quieres aportar con tus conocimientos, te invitamos a postular y ser parte de Marienberg! Profesionales y Técnicos Santiago mantenimiento industrial electromecánico Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 150 veces Interesados: 4 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados RN ELECTROMECÁNICO MAQUINARIA INDUSTRIAL Reclutamiento norte, Santiago 23 de Noviembre de 2026 Empresa líder en la gestión de residuos industriales, requiere contratar electro mecanico con… Ver más 100% Similar Técnico Eléctrico de Mantención - Maipú Acmanet s.a., Santiago 30 de Noviembre de 2026 Importante empresa del rubro metalmecánico ubicada en maipú se encuentra en la búsqueda… Ver más 100% Similar E Tecnico en mantenimiento Elis, Santiago 10 de Diciembre de 2026 Técnico de mantenimiento buscamos técnicos de mantenimiento comprometidos con la seguridad, el trabajo… Ver más 100% Similar CT MECANICO EN MAQUINARIA PESADA Constructora tricam spa, Santiago 18 de Noviembre de 2026 Constructora de obras viales requiere contratar de manera urgente dos ayudantes mecÁnicos. Ver más 50% Similar PD Ejecutivos de Ventas Parque del recuerdo, Santiago 10 de Diciembre de 2026 Parque del recuerdo, empresa líder en el mercado parque cementerio necesita contratar vendedores… Ver más 50% Similar TE TÉCNICO EN DIAGNÓSTICO Y MANTENIMIENTO –… TÉcnico en diagnÓstico y.., Santiago 09 de Diciembre de 2026 sabes de computadores pero sientes que estás estancado? quizás trabajas en un lugar… Ver más 50% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electromecanico-3946757",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento industrial",
+      "fecha_recoleccion": "2026-12-11T04:57:36.087604",
+      "terminos_tecnicos_detectados": 9,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "tableros eléctricos",
+          "variadores de frecuencia",
+          "electromecánica",
+          "hidráulica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 3.0,
+          "meses": 36.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico electromecánico junior",
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 45,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, mantenimiento industrial, mantenimiento preventivo, tableros eléctricos, variadores de frecuencia",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 36 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica",
+            "hidráulica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Practica Técnico en Mantenimiento Industrial",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Practica Técnico en Mantenimiento Industrial - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Practica Técnico en Mantenimiento Industrial Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Practica Técnico en Mantenimiento Industrial ID 3946943 Buscado Casa de Moneda de Chile Fecha 2026-12-10 15:08:24 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Duración Práctica Tipo Full-time Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 34 veces Interesados: 0 PUBLICIDAD Practica Técnico en Mantenimiento Industrial Casa de Moneda de Chile , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Somos Casa de Moneda de Chile, empresa con 282 años de historia cuya labor es la elaboración de monedas, placas patentes, medallas, billetes, documentos de fe pública, entre otros productos y servicios valorados. Te invitamos a postular y participar del proceso de selección para la vacante de Practica Técnico en Mantenimiento Industrial. Buscamos incorporar 2 estudiantes de la carrera de Técnico en Mantenimiento Industrial para realizar su práctica profesional en el área de Mantenimiento. Las principales funciones de esta práctica serán: -Apoyar en la revisión de maquinaria industrial, contribuyendo a la detección de fallas y oportunidades de mejora. -Colaborar en el análisis de causas raíz de fallas, participando en la identificación de acciones correctivas. -Participar en labores de mantenimiento correctivo y preventivo, bajo la supervisión del equipo técnico del área. -Apoyar la reparación y puesta en marcha de equipos y maquinarias, siguiendo los procedimientos establecidos. -Elaborar y mantener actualizados informes diarios de actividades, registrando observaciones y avances del área. Se requiere: -Ser estudiante de Técnico en Mantenimiento Industrial. -Conocimientos básicos en lectura e interpretación de planos. Beneficios: - Casino. - Pago bono práctica. ¡Te invitamos a formar parte de Casa de Moneda de Chile! Beneficios Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Profesionales y Técnicos Santiago mantenimiento industrial técnico Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 34 veces Interesados: 0 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados TECNICO ELECTROMECANICO Marienberg, Santiago 10 de Diciembre de 2026 ¡buscamos técnico electromecánico de mantenimiento! marienberg busca un técnico electromecánico para integrarse a… Ver más Oferta cercana AR TÉCNICO/A EN CLIMATIZACIÓN TURNO AM (REEMPLAZO)… Asi retail ltda, Santiago 10 de Diciembre de 2026 En asi – administradora de servicios integrales llevamos más de 15 años en… Ver más Oferta cercana Asesor técnico prevención de Riesgos Also, Santiago 10 de Diciembre de 2026 Se requiere técnico en prevención de riesgos , para realizar trabajo part time… Ver más Oferta cercana IA Monitores de calidad Industria alimentos, Santiago 10 de Diciembre de 2026 Se buscan monitores de calidad para nuestros procesos productives de alimentos. nuestra planta… Ver más Oferta cercana C Mecánico Industrial Confidencial, Santiago 10 de Diciembre de 2026 Empresa del rubro industrial se encuentra en búsqueda de un técnico mecánico industrial… Ver más Oferta cercana VI PREVENCIONISTA DE RIESGOS Vyc ingeniería sa, Santiago 10 de Diciembre de 2026 Prevencionista de riesgos ¡Únete a nuestro equipo! empresa de ingeniería y construcción especializada… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/practica-tecnico-en-mantenimiento-industrial-3946943",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento industrial",
+      "fecha_recoleccion": "2026-12-11T04:57:37.029734",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento correctivo",
+          "lectura de planos",
+          "diagnóstico de fallas",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico de mantenimiento junior",
+          "técnico de mantenimiento"
+        ],
+        "compatibilidad": {
+          "puntaje": 45,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, lectura de planos",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "mantenimiento correctivo",
+            "diagnóstico de fallas",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Electromecánico/a",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Electromecánico/a - Copiapó | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Operarios Electromecánico/a Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Electromecánico/a ID 3946620 Buscado Buses JM Fecha 2026-12-10 11:19:31 Expira 2027-02-23 (en 74 días) Ubicación Copiapó CL Categoría Operarios Salario $1.200.000 Duración fijo Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 44 veces Interesados: 1 PUBLICIDAD Electromecánico/a BJ Buses JM , Copiapó 10 de Diciembre de 2026 Descripción oferta de trabajo hoy $1.200.000 Full-time En Buses JM nos encontramos en búsqueda de Electromecánico/a para integrarse a nuestro equipo de Mantención, en el rubro de transporte de pasajeros y minería. Requisitos: -Título Técnico de Nivel Medio, idealmente Técnico de Nivel Superior en Mecánica, Electromecánica o carrera afín. -Experiencia comprobable de 2 años, idealmente en flotas de transporte o mantenimiento industrial. -Experiencia en mantenimiento preventivo y correctivo de sistemas eléctricos. -Conocimientos en sistemas eléctricos y electromecánicos de buses y furgones. Principales funciones: -Ejecutar mantenimiento preventivo, correctivo y predictivo de los sistemas eléctricos y electrónicos de los vehículos. -Realizar diagnósticos, testeos, calibraciones y reparaciones de componentes eléctricos y electromecánicos. -Otras funciones asociadas al cargo. Condiciones laborales: -Residencia: Copiapó (no excluyente) -Renta líquida: $1.200.000. ️-Turno: 10x10. ¿Cumples con el perfil y te interesa ser parte de Buses JM? Envía tu currículum actualizado a: -paola.cisternas@busesjm.com o al WhatsApp +56988275489 Esta oferta laboral se enmarca en la Ley N.º 21.015 de Inclusión Laboral Operarios Copiapó eléctricos mantenimiento electromecánico Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 44 veces Interesados: 1 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados Mecanico Mantenedor Palas P&H / BUCYRUS Prevetec, Antofagasta 25 de Noviembre de 2026 En empresa prevetec eirl, nos dedicamos al rubro de minería en la 2da… Ver más 100% Similar Técnico Mecánico 14x14 Iquique ., Iquique 02 de Diciembre de 2026 Importante empresa del rubro de la logística y transportes se encuentra en la… Ver más 100% Similar M Mecánico - Perforadoras - Faena minera Minería, Antofagasta 10 de Diciembre de 2026 Importante empresa de servicios para la minería busca mecánico de perforadoras en faena… Ver más 100% Similar Técnico/a Mecánico/a SPCI (Antofagasta, Calama y… Fluitek, Antofagasta 07 de Diciembre de 2026 En fluitek nos especializamos en el suministro, instalación y mantención de productos de… Ver más 100% Similar MS CONDUCTOR(A) A4 - SALAMANCA Minera s.a., Coquimbo 20 de Noviembre de 2026 Importante empresa del rubro minero busca conductores a4 para minera ubicada en la… Ver más 100% Similar Mecánico Mantenedor EEAA y CAEX Prevetec, Antofagasta 25 de Noviembre de 2026 En empresa prevetec eirl, nos dedicamos al rubro de minería en la 2da… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Operarios Trabajos de Operarios en Copiapó Trabajos de Operarios Full-time en Copiapó Trabajos de Operarios Full-time Trabajos en Copiapó Trabajos Full-time en Copiapó Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-a-3946620",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento industrial",
+      "fecha_recoleccion": "2026-12-11T04:57:37.319158",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "electromecánica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 30,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "TÉCNICO ELÉCTRICO SEC CLASE B",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "TÉCNICO ELÉCTRICO SEC CLASE B - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos TÉCNICO ELÉCTRICO SEC CLASE B Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas TÉCNICO ELÉCTRICO SEC CLASE B ID 3946965 Buscado Confidencial Fecha 2026-12-10 15:28:32 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Duración Plazo fijo, luego indefinido según desempeño Tipo Full-time Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 32 veces Interesados: 0 PUBLICIDAD TÉCNICO ELÉCTRICO SEC CLASE B C Confidencial , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Importante empresa del rubro energético requiere contratar Técnico Eléctrico con certificación SEC CLASE B con experiencia comprobable en levantamientos eléctricos en terreno, para integrarse a su equipo de trabajo. Principales funciones -Realizar levantamientos eléctricos en terreno en instalaciones comerciales, industriales y/o habitacionales. -Mantención preventiva y correctiva de equipos. -Identificar, verificar y registrar instalaciones, circuitos, tableros eléctricos y canalizaciones. -Recopilar información técnica y realizar mediciones necesarias para el desarrollo de proyectos eléctricos. -Elaborar y actualizar planos eléctricos utilizando AutoCAD. -Preparar informes técnicos y documentación asociada a los levantamientos realizados. -Apoyar al equipo de ingeniería en la preparación y desarrollo de proyectos eléctricos. Requisitos Título de Técnico de Nivel Superior en Electricidad. Certificación SEC Clase B vigente. Experiencia mínima de 3 años comprobables en levantamientos eléctricos en terreno. Conocimientos de instalaciones eléctricas y lectura e interpretación de planos. Residencia en Santiago. Disponibilidad y disposición para realizar trabajos nocturnos, cuando los requerimientos de los proyectos lo ameriten. Responsabilidad, autonomía y capacidad de trabajo en terreno. Jornada laboral Lunes a jueves: 08:30 a 18:00 horas. Viernes: 08:30 a 17:30 horas. Beneficios Seguro de salud La empresa paga o copaga una cobertura de salud adicional. Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Día de cumpleaños libre El día de tu cumpleaños es canjeable por un día completo de vacaciones. Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Uniforme La empresa provee el uniforme de trabajo Profesionales y Técnicos Santiago eléctricos levantamientos clase Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 32 veces Interesados: 0 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados TECNICO ELECTROMECANICO Marienberg, Santiago 10 de Diciembre de 2026 ¡buscamos técnico electromecánico de mantenimiento! marienberg busca un técnico electromecánico para integrarse a… Ver más Oferta cercana AR TÉCNICO/A EN CLIMATIZACIÓN TURNO AM (REEMPLAZO)… Asi retail ltda, Santiago 10 de Diciembre de 2026 En asi – administradora de servicios integrales llevamos más de 15 años en… Ver más Oferta cercana Asesor técnico prevención de Riesgos Also, Santiago 10 de Diciembre de 2026 Se requiere técnico en prevención de riesgos , para realizar trabajo part time… Ver más Oferta cercana IA Monitores de calidad Industria alimentos, Santiago 10 de Diciembre de 2026 Se buscan monitores de calidad para nuestros procesos productives de alimentos. nuestra planta… Ver más Oferta cercana C Mecánico Industrial Confidencial, Santiago 10 de Diciembre de 2026 Empresa del rubro industrial se encuentra en búsqueda de un técnico mecánico industrial… Ver más Oferta cercana VI PREVENCIONISTA DE RIESGOS Vyc ingeniería sa, Santiago 10 de Diciembre de 2026 Prevencionista de riesgos ¡Únete a nuestro equipo! empresa de ingeniería y construcción especializada… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electrico-sec-clase-b-3946965",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico electrico",
+      "fecha_recoleccion": "2026-12-11T04:57:38.210428",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento preventivo",
+          "tableros eléctricos",
+          "lectura de planos"
+        ],
+        "tecnologias_detectadas": [
+          "AutoCAD"
+        ],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 3.0,
+          "meses": 36.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento preventivo, tableros eléctricos, lectura de planos",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 36 meses de experiencia y el perfil tiene 6 meses."
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "TÉCNICO ELÉCTRICO – LICENCIA SEC CLASE…",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "TÉCNICO ELÉCTRICO – LICENCIA SEC CLASE D - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos TÉCNICO ELÉCTRICO – LICENCIA SEC CLASE D Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas TÉCNICO ELÉCTRICO – LICENCIA SEC CLASE D ID 3946842 Buscado farenhouse Fecha 2026-12-10 13:29:19 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Duración Plazo fijo o Proyecto Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 63 veces Interesados: 2 PUBLICIDAD TÉCNICO ELÉCTRICO – LICENCIA SEC CLASE D F farenhouse , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time ¡OPORTUNIDAD LABORAL! TÉCNICO ELÉCTRICO – LICENCIA SEC CLASE D En Farenhouse Energy Group nos encontramos en búsqueda de un Técnico Eléctrico con licencia SEC Clase D vigente, para incorporarse a nuestro equipo de trabajo y desempeñarse en labores de operación y mantención de sistemas de climatización en dependencias de Casa Matriz de Codelco, ubicada en calle Huérfanos, Santiago Centro. Requisitos del cargo: Licencia SEC Clase D vigente (excluyente). Experiencia laboral mínima de 2 años en trabajos eléctricos y mantención de equipos. Conocimientos en diagnóstico de fallas eléctricas y electrónicas. Experiencia en mantenimiento preventivo y correctivo. Conocimientos en componentes eléctricos, tales como sensores, contactores, placas electrónicas, termostatos y conexiones. Manejo de instrumentos de medición eléctrica (multímetro y pinza amperimétrica). Conocimientos de procedimientos de bloqueo y etiquetado de energías (LOTO). Responsabilidad, compromiso y capacidad para trabajar en equipo. Principales funciones: Ejecutar labores de mantención preventiva y correctiva de equipos de climatización. Realizar diagnósticos y detección de fallas eléctricas y electrónicas. Revisar y reemplazar componentes eléctricos y de control. Realizar inspecciones, mediciones y verificaciones eléctricas. Ejecutar trabajos bajo procedimientos de bloqueo, etiquetado y verificación de energía cero. Cumplir con los procedimientos de trabajo seguro y estándares de seguridad establecidos por la empresa y el mandante. Lugar de trabajo: Casa Matriz Codelco, calle Huérfanos, Santiago Centro. Postulación: Enviar CV actualizado, indicando experiencia laboral y adjuntando o acreditando licencia SEC Clase D vigente. Profesionales y Técnicos Santiago clase licencia sec Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 63 veces Interesados: 2 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados ED Electromecánico SEC A, B o C Empresa de minería, Santiago 26 de Noviembre de 2026 Buscamos un electromecánico titulado en ingeniería eléctrica o técnico en electricidad y electrónica… Ver más 100% Similar Técnico Mantenimiento Equipos PU Optime, Santiago 24 de Noviembre de 2026 Técnico en mantenimiento equipos quilicura ejecutar las labores de mantenimiento preventivas y correctivas… Ver más 100% Similar OPERADOR INDUSTRIAL - PLANTA CCU -RENCA Grupo rh, Santiago 16 de Noviembre de 2026 Para planta industrial ccu buscamos profesional del área industrial para cargo operador industrial… Ver más 100% Similar CP Técnico en Mantención Clínica privada, Puerto montt 24 de Noviembre de 2026 Clínica ubicado en puerto montt, se encuentra en búsqueda de técnico de mantención… Ver más 100% Similar Técnicos/as Electromecánicos/as Antofagasta Fluitek, Antofagasta 09 de Diciembre de 2026 En fluitek nos especializamos en el suministro, instalación y mantención de productos de… Ver más 100% Similar ED Electro-Vulcanizador (Calama) Empresa de correas transportadoras, Calama 08 de Diciembre de 2026 Importante empresa del rubro industrial–minero se encuentra en búsqueda de un eléctrico mantenedor… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electrico-licencia-sec-clase-d-3946842",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico electrico",
+      "fecha_recoleccion": "2026-12-11T04:57:38.519140",
+      "terminos_tecnicos_detectados": 7,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento preventivo",
+          "diagnóstico de fallas",
+          "sensores"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico"
+        ],
+        "compatibilidad": {
+          "puntaje": 25,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento preventivo",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "diagnóstico de fallas",
+            "sensores"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico Electrónico / Automatización",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico Electrónico / Automatización - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Técnico Electrónico / Automatización Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico Electrónico / Automatización ID 3946630 Buscado Pesamatic Fecha 2026-12-10 11:25:51 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Duración Plazo fijo 3 meses, luego indefinido de acuerdo con el desempeño. Tipo Full-time Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 46 veces Interesados: 1 PUBLICIDAD Técnico Electrónico / Automatización Pesamatic , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Pesamatic S.A., empresa con trayectoria en soluciones y equipos para la industria, busca incorporar a su equipo un/a Técnico/a de Servicio Técnico, quien será responsable de ejecutar trabajos de reparación, instalación y mantención de equipos y sistemas, tanto en taller como en terreno, asegurando su correcto funcionamiento y puesta en marcha. ¿Cuál será tu principal desafío? Ejecutar servicios técnicos de manera eficiente y segura, realizando diagnóstico, reparación, instalación y mantención de los equipos, entregando una atención de calidad a clientes internos y externos. Principales funciones -Realizar reparación, instalación y mantención de equipos y sistemas, dejándolos completamente operativos. -Diagnosticar fallas y determinar las acciones necesarias para la reparación de los equipos. -Ejecutar trabajos técnicos tanto en el taller como en terreno, según los requerimientos del servicio. -Determinar, junto con la jefatura, los materiales y herramientas necesarios para cada servicio. -Realizar visitas a clientes y completar las respectivas órdenes de trabajo, registrando la información correspondiente y entregándolas oportunamente a la jefatura. -Mantener una adecuada atención y orientación hacia clientes internos y externos. -Participar activamente en las capacitaciones y adquirir los conocimientos técnicos necesarios para el adecuado desarrollo de sus funciones. - Requisitos: - Al menos 1 año en cargos similares. -Formación técnica de nivel medio y/o profesional en electrónica y/o automatización o carrera a fin. -Licencia de conducir clase B (Requerida para operaciones en terreno). -Salud Compatible. - Ofrecemos: -Contrato directo con estabilidad laboral de largo plazo. -Desarrollo profesional continuo en una industria de alta demanda. -Capacitación especializada aplicadas al sector productivo. Si cuentas con formación técnica y te interesa desarrollarte en el área de servicio técnico, ¡te invitamos a postular! Beneficios Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Día de cumpleaños libre El día de tu cumpleaños es canjeable por un día completo de vacaciones. Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Profesionales y Técnicos Santiago equipos técnico servicio Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 46 veces Interesados: 1 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados C Ingeniero/a Informático — IA & Transformación… Confidencial, Santiago 09 de Diciembre de 2026 Holding retail & ecommerce las condes, santiago presencial somos un holding chileno con… Ver más 100% Similar TG Técnico de Soporte TI Track group chile spa, Santiago 17 de Noviembre de 2026 ¡estamos buscando un técnico de soporte ti! ubicación: providencia, santiago modalidad: presencial jornada:… Ver más 100% Similar Soporte Informático Tecnologia y seguridad sbs.., Santiago 19 de Noviembre de 2026 Profesional responsable de brindar atención y soporte técnico a clientes en las plataformas… Ver más 100% Similar GS Consultor de Proyectos TI Junior Grafton s.a.c, Santiago 20 de Noviembre de 2026 DescripciÓn del puesto objetivo del cargo apoyar la implementación y gestión de proyectos… Ver más 100% Similar Analista de TI Junior Providencia ., Santiago 20 de Noviembre de 2026 Importante empresa ubicada en la comuna de providencia se encuentra en búsqueda de… Ver más 100% Similar Desarrollador Backend con Full Stack Modalidad… Valor Único, Santiago 20 de Noviembre de 2026 Importante empresa solicita desarrollador backend con capacidades full stack (80% backend / 20%… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electronico-automatizacion-3946630",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico automatizacion",
+      "fecha_recoleccion": "2026-12-11T04:57:39.148707",
+      "terminos_tecnicos_detectados": 2,
+      "analisis": {
+        "competencias_detectadas": [
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico en automatización junior",
+          "técnico en automatización"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico electromecánico de camiones y maquinaria",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico electromecánico de camiones y maquinaria - Coquimbo | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Técnico electromecánico de camiones y maquinaria Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada Técnico electromecánico de camiones y maquinaria ID 3946576 Buscado Rio Claro Integral Solution Fecha 2026-12-10 11:04:56 Expira 2027-02-23 (en 74 días) Ubicación Coquimbo CL Categoría Profesionales y Técnicos Duración Plazo Indefinido Tipo Part-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 81 veces Interesados: 0 PUBLICIDAD Técnico electromecánico de camiones y maquinaria Rio Claro Integral Solution SpA , Coquimbo 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Part-time Buscamos un técnico especializado en diagnóstico y reparación de fallas eléctricas y electrónicas en camiones y maquinaria pesada. Si tienes experiencia en este campo y cumples con los requisitos, queremos conocerte. Responsabilidades: - Realizar diagnóstico de sistemas eléctricos de 12 y 24 V, incluyendo circuitos de arranque y carga, cableado, sensores y comunicación entre módulos. - Utilizar herramientas como escáner, multímetro, diagramas eléctricos y punta lógica, según el circuito a revisar. - Interpretar códigos de falla y datos del escáner, verificando el origen de la falla mediante mediciones precisas. Descripción de la empresa: Nuestra empresa se destaca por su compromiso con la calidad y la innovación en el sector de la maquinaria pesada. Fomentamos un ambiente de trabajo colaborativo y valoramos la integridad, el respeto y el desarrollo continuo de nuestros colaboradores. Requisitos específicos: - Formación técnica en Electricidad, Electrónica o áreas afines. Se valorará experiencia previa en el diagnóstico y reparación de sistemas eléctricos en vehículos pesados. Oportunidades de desarrollo profesional: Ofrecemos un entorno que promueve el crecimiento y el desarrollo profesional, con posibilidades de ascenso dentro de la empresa y acceso a capacitaciones continuas. Detalles sobre el salario: Ofrecemos un salario competitivo, con oportunidades de bonificaciones o comisiones basadas en el rendimiento y logros individuales. Proceso de selección: El proceso de selección incluirá entrevistas presenciales y virtuales, donde evaluaremos tus habilidades técnicas y tu ajuste a nuestra cultura organizacional. Si estás interesado en formar parte de nuestro equipo, envía tu CV y carta de presentación a la dirección de correo electrónico proporcionada. ¡Esperamos contar contigo! Beneficios Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Uniforme La empresa provee el uniforme de trabajo Profesionales y Técnicos Coquimbo maquinaria empresa diagnóstico Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 81 veces Interesados: 0 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados Mecanico Diesel Camiones y Maquinaria Rio claro integral solution.., Coquimbo 10 de Diciembre de 2026 Buscamos un mecánico diésel de camiones y maquinaria con experiencia comprobable en mantención,… Ver más Oferta cercana Ayudante mecánico junior Rio claro integral solution.., Coquimbo 10 de Diciembre de 2026 Buscamos una persona interesada en aprender el oficio y apoyar al equipo en… Ver más Oferta cercana SD Mecánico Automotriz. Servicio de transporte s.r, Coquimbo 02 de Diciembre de 2026 Empresa dedicada al transporte de pasajeros con presencia en la zona norte del… Ver más Oferta cercana ES Técnico en Climatización Terreno La Serena… Esencial staff, Coquimbo 01 de Diciembre de 2026 En esencial staff nos encontramos en búsqueda de un técnico en climatización para… Ver más Oferta cercana SC ID 1466 SERPAJ LOS VILOS BUSCA… Serpaj chile, Coquimbo 10 de Diciembre de 2026 IdentificaciÓn de la oferta laboral: nombre centro de trabajo: pie mahatma gahandi lugar:… Ver más Oferta cercana Jefe(a) de Especialidades y Seguimiento BIM… Dfv ingeniería y gestión, Coquimbo 10 de Diciembre de 2026 En dfv ingeniería y gestión nos encontramos en búsqueda de un(a) jefe(a) de… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Coquimbo Trabajos de Profesionales y Técnicos Part-time en Coquimbo Trabajos de Profesionales y Técnicos Part-time Trabajos en Coquimbo Trabajos Part-time en Coquimbo Trabajos Part-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electromecanico-de-camiones-y-maquinaria-3946576",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "electromecanico",
+      "fecha_recoleccion": "2026-12-11T04:57:39.803770",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "electromecánica",
+          "sensores"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico electromecánico junior",
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica",
+            "sensores"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Mecánico o Electromecánico Mantención de Grupos…",
+      "empresa": "Postular Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Mecánico o Electromecánico Mantención de Grupos Electrógenos - Puente Alto | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Mecánico o Electromecánico Mantención de Grupos Electrógenos Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada Mecánico o Electromecánico Mantención de Grupos Electrógenos ID 3889144 Buscado Calexpro IS SpA Fecha 2026-12-10 20:39:20 Expira 2027-02-23 (en 74 días) Ubicación Puente Alto CL Categoría Otros Duración PLazo fijo 2 meses y luego indefinido Tipo Full-time Ley inclusión Postular Guardar Compartir El anuncio ha sido visto: 1067 veces Interesados: 13 PUBLICIDAD Mecánico o Electromecánico Mantención de Grupos Electrógenos CI Calexpro IS SpA , Puente Alto 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time En CALEXPRO IS SpA buscamos una persona con experiencia práctica en mecánica, electromecánica o un área afín para realizar mantenciones de grupos electrógenos, mantención de estanques y filtrado de combustible diésel en instalaciones de clientes en Santiago. Es un trabajo en terreno que incluye la manipulación directa de combustible y aceites. Nos interesan tanto personas que hayan apoyado mantenciones y quieran seguir aprendiendo como quienes ya puedan realizar estos trabajos de forma autónoma. Principales funciones • Realizar mantenciones preventivas de grupos electrógenos: cambio de aceite y filtros, revisión de baterías, niveles y sistemas de refrigeración y combustible. • Participar en la mantención de estanques y el filtrado de combustible diésel. • Realizar pruebas de funcionamiento, registrar los trabajos y apoyar la atención de fallas y emergencias ocasionales en terreno. Requisitos • Experiencia práctica en mantención de grupos electrógenos, ya sea apoyando o ejecutando los trabajos. • Disposición para realizar directamente labores de mantención de estanques y filtrado de combustible. • Licencia de conducir clase B vigente y disponibilidad para trabajar en terreno en Santiago. Se valorará la experiencia en mantención de estanques, filtrado de diésel, diagnóstico eléctrico o tableros de transferencia automática. Estos conocimientos no son excluyentes. Condiciones: contrato de trabajo y jornada completa. Para postular, adjunta tu CV y responde las preguntas del formulario. Otros Puente Alto mantención combustible realizar Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 1067 veces Interesados: 13 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados ELECTROMECÁNICO - Cartagena Migrin, San antonio 01 de Diciembre de 2026 Migrin, empresa dedicada a la explotación y comercialización de cuarzo y sílice, con… Ver más 100% Similar Ingeniero Ejecución Mecánico o Técnicos Mecánico, Sandiman s.a., Santiago 12 de Noviembre de 2026 Sandiman s.a. busca incorporar a su equipo ingenieros de ejecución mecánico o técnicos… Ver más 100% Similar S Técnico en Mantenimiento Sometec, Santiago 30 de Noviembre de 2026 Para santiago, estamos en búsqueda de un/a técnico/a de nivel superior en electricidad,… Ver más 100% Similar Técnico de Mantenimiento – Calderas, Bombas… Gradoclima spa, Santiago 30 de Noviembre de 2026 En gradoclima buscamos técnicos en mantención que quieran sumarse a nuestro equipo y… Ver más 100% Similar SS CHOFER REPARTO (COMUNA DE QUILICURA) Socomarca spa, Santiago 06 de Diciembre de 2026 Empresa distribuidora mayorista con entrega punto a punto, requiere chofer con experiencia, para… Ver más 50% Similar EMPRESA AGRICOLA BUSCA YUDANTE PARA JEFE… Reclutador rrhh, Santiago 09 de Diciembre de 2026 Ayudante de jefe de terreno para predio agrícola lugar de trabajo: maría pinto,… Ver más 50% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Puente Alto Trabajos de Otros Full-time en Puente Alto Trabajos de Otros Full-time Trabajos en Puente Alto Trabajos Full-time en Puente Alto Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/mecanico-o-electromecanico-mantencion-de-grupos-electrogenos-3889144",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "electromecanico",
+      "fecha_recoleccion": "2026-12-11T04:57:40.083297",
+      "terminos_tecnicos_detectados": 2,
+      "analisis": {
+        "competencias_detectadas": [
+          "electromecánica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Mantenedor/a Eléctrico/a Instrumentista",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Mantenedor/a Eléctrico/a Instrumentista - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Mantenedor/a Eléctrico/a Instrumentista Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Mantenedor/a Eléctrico/a Instrumentista ID 3946978 Buscado Aguas Andinas Fecha 2026-12-10 15:38:03 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Tipo Full-time Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 34 veces Interesados: 0 PUBLICIDAD Mantenedor/a Eléctrico/a Instrumentista Aguas Andinas , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Somos una empresa medioambiental que gestiona el ciclo integral del agua. Suministramos un servicio básico y esencial para la vida y su desarrollo, lo que nos obliga y compromete a entregarlo continuamente con seguridad y calidad. Líderes en el sector sanitario, tanto en Chile como en América Latina, contamos con una avanzada tecnología y una gestión integrada. Misión del cargo: Ejecutar y liderar el mantenimiento eléctrico, de instrumentación y control para asegurar la continuidad y confiabilidad de los activos. Descripción Funciones del Cargo: 1. Ejecutar y apoyar actividades de mantenimiento preventivo, correctivo y diagnóstico en sistemas eléctricos, de instrumentación y control, incluyendo mejoras, capacitaciones, brigadas y retornos de experiencia. 2. Identificar y reportar oportunamente fallas, desperfectos y anomalías en equipos e instalaciones que comprometan la seguridad, continuidad del servicio, calidad del proceso o desempeño energético. 3. Gestionar tareas, herramientas, materiales y repuestos, asegurando la ejecución y el cierre oportuno de órdenes de trabajo en el sistema de gestión de mantenimiento. 4. Registrar en las órdenes de trabajo las actividades realizadas, observaciones y antecedentes técnicos, adjuntando documentación confiable y completa. 5. Ejecutar labores conforme a procedimientos, especificaciones y plazos establecidos, resguardando la seguridad de las personas y el cuidado del medioambiente. 6. Coordinar con las áreas correspondientes la entrega y puesta en servicio de equipos y sistemas, según pautas de trabajo y especificaciones del fabricante. 7. Participar en el mantenimiento de equipos críticos, favoreciendo su disponibilidad, confiabilidad, funcionamiento y continuidad operacional. 8. Cumplir y contribuir a los sistemas integrados de gestión de activos, calidad, seguridad, salud ocupacional, medioambiente y eficiencia energética. 9. Proponer iniciativas de mejora continua para optimizar el mantenimiento, la gestión operacional, los costos, la productividad y el desempeño energético. 10. Informar y coordinar con la jefatura los avances, resultados y cumplimiento de tareas, colaborando con equipos internos y empresas colaboradoras. 11. Contribuir al cumplimiento de compromisos con clientes y promover las políticas, estándares y valores corporativos de transparencia, probidad y respeto. 12. Conducir vehículos asignados conforme a la normativa vigente y realizar otras funciones propias del cargo encomendadas por la jefatura. Nuestro Candidato Ideal: * TÉC. NIVEL MEDIO Y/O SUP. EN ESP.: ELÉCTRICA, ELECTRÓNICA, AUTOMATIZACIÓN, INSTRUMENTACIÓN O MANT. * DESDE 5 AÑOS EN EXP. EN LABORES DE MANTENIMIENTO ELECTRÓNICO E INSTRUMENTACIÓN INDUSTRIAL * ING. EJECUCIÓN O ING. EN ELECTRICIDAD, ELECTRÓNICA, AUTOMATIZACIÓN, INSTRUMENTACIÓN O MANTENIMIENTO * DESDE 2 AÑOS EN EXP. EN LABORES DE MANTENIMIENTO ELÉCTRICO E INSTRUMENTACIÓN INDUSTRIAL * SALUD COMPATIBLE PARA: TRABAJO EN ALTURA FÍSICA, ESPACIO CONFINADO, Y FUNCIONES DEL CARGO * LICENCIA CLASE B (EXCLUYENTE) * DISPONIBILIDAD PARA TRABAJAR: POR TURNOS: 5X5 El proceso de selección se realiza a través de Aira - plataforma de reclutamiento diseñado para mejorar tu experiencia de postulación. Para postular solo necesitas: 1. Postular a la oferta 2. Revisar tu email 3. Ingresar a Aira y contestar las preguntas y/o pruebas solicitadas Luego, si vemos que tu perfil se ajusta a lo que estamos buscando, te contactaremos por email (a través de Aira) para seguir a la etapa presencial. Profesionales y Técnicos Santiago mantenimiento gestión instrumentaciÓn Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 34 veces Interesados: 0 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados TECNICO ELECTROMECANICO Marienberg, Santiago 10 de Diciembre de 2026 ¡buscamos técnico electromecánico de mantenimiento! marienberg busca un técnico electromecánico para integrarse a… Ver más Oferta cercana AR TÉCNICO/A EN CLIMATIZACIÓN TURNO AM (REEMPLAZO)… Asi retail ltda, Santiago 10 de Diciembre de 2026 En asi – administradora de servicios integrales llevamos más de 15 años en… Ver más Oferta cercana Asesor técnico prevención de Riesgos Also, Santiago 10 de Diciembre de 2026 Se requiere técnico en prevención de riesgos , para realizar trabajo part time… Ver más Oferta cercana IA Monitores de calidad Industria alimentos, Santiago 10 de Diciembre de 2026 Se buscan monitores de calidad para nuestros procesos productives de alimentos. nuestra planta… Ver más Oferta cercana C Mecánico Industrial Confidencial, Santiago 10 de Diciembre de 2026 Empresa del rubro industrial se encuentra en búsqueda de un técnico mecánico industrial… Ver más Oferta cercana VI PREVENCIONISTA DE RIESGOS Vyc ingeniería sa, Santiago 10 de Diciembre de 2026 Prevencionista de riesgos ¡Únete a nuestro equipo! empresa de ingeniería y construcción especializada… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/mantenedor-a-electrico-a-instrumentista-3946978",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "instrumentacion industrial",
+      "fecha_recoleccion": "2026-12-11T04:57:41.172508",
+      "terminos_tecnicos_detectados": 5,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento preventivo",
+          "instrumentación industrial",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "instrumentista"
+        ],
+        "compatibilidad": {
+          "puntaje": 40,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento preventivo",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "instrumentación industrial",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Electromecanico",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Electromecanico - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Operarios Electromecanico Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Electromecanico ID 3946451 Buscado Robocon Fecha 2026-12-10 09:29:58 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Operarios Duración Indefinido Tipo Full-time Email Inicia sesión para ver mail Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 61 veces Interesados: 3 PUBLICIDAD Electromecanico R Robocon , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Importante empresa del sector industrial se encuentra en la búsqueda de un Electromecánico con experiencia en mantenimiento preventivo y correctivo de maquinaria industrial. El objetivo principal del cargo es asegurar el correcto funcionamiento de los equipos eléctricos y mecánicos dentro de la planta, contribuyendo a la continuidad operativa. Responsabilidades: • Ejecutar mantenimiento preventivo y correctivo en maquinaria electromecánica. • Diagnosticar fallas eléctricas y mecánicas en equipos industriales. • Apoyar en la instalación y puesta en marcha de equipos. • Interpretar planos eléctricos y mecánicos. • Registrar las actividades de mantenimiento realizadas. • Cumplir estrictamente con las normas de seguridad industrial. Requisitos: • Enseñanza Media Completa (4° Medio) con formación técnica en Electromecánica. • Experiencia mínima de 2 años en cargos similares. • Conocimientos en motores eléctricos, sensores, PLC básico, hidráulica y neumática. • Manejo de herramientas de medición. • Proactividad, responsabilidad y capacidad de trabajo en equipo. Se ofrece: • Estabilidad laboral. • Renta acorde al mercado. • Oportunidades de desarrollo y aprendizaje. Beneficios Día de cumpleaños libre El día de tu cumpleaños es canjeable por un día completo de vacaciones. Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Casino La empresa incluye casino para la alimentación Operarios Santiago industrial mantenimiento eléctricos Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 61 veces Interesados: 3 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados Mantenedor Electromecánico Integrity s.a, Santiago 08 de Diciembre de 2026 En ecointegrity, empresa con más de 32 años de trayectoria y presencia en… Ver más 100% Similar R Electromecánico grupo gastronómico Restaurante, Santiago 25 de Noviembre de 2026 Empresas del rubro gastronómico, ubicada en la comuna de providencia, busca electromecánico para… Ver más 100% Similar A Electromecanico Anonima, Santiago 16 de Noviembre de 2026 ¡buscamos electromecánico! importante empresa de logística y transporte se encuentra en búsqueda de… Ver más 100% Similar Técnico/a en Mantención exp en FLOW… Confidencial, Santiago 09 de Diciembre de 2026 Nos encontramos en búsqueda de un/a técnico/a en mantención industrial para incorporarse a… Ver más 100% Similar E Tecnico en mantenimiento Elis, Santiago 10 de Diciembre de 2026 Técnico de mantenimiento buscamos técnicos de mantenimiento comprometidos con la seguridad, el trabajo… Ver más 100% Similar S Técnico en Mantenimiento Sometec, Santiago 30 de Noviembre de 2026 Para santiago, estamos en búsqueda de un/a técnico/a de nivel superior en electricidad,… Ver más 50% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Operarios Trabajos de Operarios en Santiago Trabajos de Operarios Full-time en Santiago Trabajos de Operarios Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-3946451",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "PLC",
+      "fecha_recoleccion": "2026-12-11T04:57:41.801549",
+      "terminos_tecnicos_detectados": 11,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento preventivo",
+          "PLC",
+          "motores eléctricos",
+          "electromecánica",
+          "lectura de planos",
+          "sensores",
+          "neumática",
+          "hidráulica",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 40,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento preventivo, PLC, motores eléctricos, lectura de planos",
+            "Se detectó requerimiento relacionado con PLC.",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica",
+            "sensores",
+            "neumática",
+            "hidráulica",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Electromecánicos Colina",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Electromecánicos Colina - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Electromecánicos Colina Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Electromecánicos Colina ID 3946927 Buscado Empresa Zona Norte Fecha 2026-12-10 14:56:27 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Otros Salario 1200000 Duración Indefinido Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 28 veces Interesados: 1 PUBLICIDAD Electromecánicos Colina EZ Empresa Zona Norte , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy 1200000 Full-time ¡BUSCAMOS TÉCNICOS ELECTROMECÁNICOS! para la comuna de Colina Importante empresa del sector industrial busca incorporar a su equipo a Técnicos Electromecánicos con experiencia. Requisitos: * Título de Técnico Electromecánico, Industrial o carrera afín. * Experiencia en plantas de fabricación de alimentos o manejo de granos * Conocimientos en sistema de trasporte de granos, (elevadores de cangilones, roscos o tornillos) molinos de granos. * Conocimientos en electricidad y control. * Fortalezas en el área mecánica (idealmente con conocimientos y/o habilidades en soldadura). Funciones principales: * Mantención preventiva y correctiva de instalaciones y equipos eléctricos e industriales. * Ejecutar las funciones encomendadas manteniendo un buen estado de las herramientas. * Dar cumplimiento a las políticas de calidad y procedimientos de la empresa. Conocimientos técnicos: * PLC (Siemens, Allen Bradley u otros), nivel diagnóstico de fallas. * Variadores de frecuencia (VDF) y partidores suaves. * Tableros de fuerza y control: contactores, relés térmicos y guardamotores. * Motores trifásicos y motorreductores. * Sensores de nivel, de giro, inductivos y de desalineamiento. * Lectura de planos y diagramas eléctricos. * Neumática (válvulas y cilindros). * Rodamientos, transmisiones por correa y cadena, alineamiento y lubricación. * Cintas transportadoras, redlers, esclusas rotativas y sistemas de aspiración de polvo. Condiciones de Turnos: Semana 1: Lunes a Sábado. ​ Semana 2: Se trabajan 5 días (tiene 2 días libres aleatorios) Semana 3: Lunes a Sábado. ​ Semana 4: Se trabajan 5 días, (tiene 2 días libres aleatorios) Beneficios y Renta: * Renta líquida: $1.200.000 aproximado (incluye bonos). * Bus de acercamiento IDA y VUELTA (desde Metro Los Libertadores hacia sector Colina). * Bus de acercamiento RUTA COLINA Y LAMPA Beneficios Bus acercamiento La empresa provee un bus de acercamiento Otros Santiago colina días semana Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 28 veces Interesados: 1 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados Técnicos eléctrico de mantenimiento Telesystems, Santiago 23 de Noviembre de 2026 Empresa de ingeniería eléctrica se encuentra en la búsqueda de técnico eléctrico con… Ver más 100% Similar IE Tecnico Mecánico Importante empresa requiere, Santiago 29 de Noviembre de 2026 Técnico mecánico con excelentes recomendaciones, se requiere para su departamento de diseño, fabricación… Ver más 100% Similar RN ELECTROMECÁNICO MAQUINARIA INDUSTRIAL Reclutamiento norte, Santiago 23 de Noviembre de 2026 Empresa líder en la gestión de residuos industriales, requiere contratar electro mecanico con… Ver más 100% Similar Técnico/a en Mantención exp en FLOW… Confidencial, Santiago 09 de Diciembre de 2026 Nos encontramos en búsqueda de un/a técnico/a en mantención industrial para incorporarse a… Ver más 100% Similar TÉCNICO ELECTROMECÁNICO Empresa productiva san joaquín, Santiago 26 de Noviembre de 2026 Empresa en san joaquín, dedicada a la producción, necesita contratar a técnico electromecánico… Ver más 100% Similar Técnico Eléctrico de Mantención - Maipú Acmanet s.a., Santiago 30 de Noviembre de 2026 Importante empresa del rubro metalmecánico ubicada en maipú se encuentra en la búsqueda… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Santiago Trabajos de Otros Full-time en Santiago Trabajos de Otros Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanicos-colina-3946927",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "PLC",
+      "fecha_recoleccion": "2026-12-11T04:57:42.115586",
+      "terminos_tecnicos_detectados": 12,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento preventivo",
+          "PLC",
+          "variadores de frecuencia",
+          "electromecánica",
+          "lectura de planos",
+          "diagnóstico de fallas",
+          "sensores",
+          "neumática"
+        ],
+        "tecnologias_detectadas": [
+          "PLC Allen-Bradley"
+        ],
+        "tecnologias_plc_detectadas": [
+          "PLC Allen-Bradley"
+        ],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": [
+            "allen bradley"
+          ]
+        },
+        "plc_marcas_detectadas": [
+          "Allen-Bradley"
+        ],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento preventivo, PLC, variadores de frecuencia, lectura de planos",
+            "PLC detectado: Allen-Bradley",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica",
+            "diagnóstico de fallas",
+            "sensores",
+            "neumática"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Electromecánico Senior",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Electromecánico Senior - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Electromecánico Senior Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Electromecánico Senior ID 3946960 Buscado Aramark Fecha 2026-12-10 15:24:56 Expira 2027-02-23 (en 74 días) Ubicación Antofagasta CL Categoría Otros Duración Plazo fijo indefinido Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 37 veces Interesados: 0 PUBLICIDAD Electromecánico Senior A Aramark , Antofagasta 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Aramark Multinacional líder en servicios requiere incorporar TÉCNICO ELECTROMECÁNICO SENIOR para faena minera en la Región de Antofagasta, en sistema de turnos rotativos con campamento. Personal a postular desde Iquique a II región. FUNCIONES PRINCIPALES: • Liderar y ejecutar mantenimiento preventivo, predictivo y correctivo complejo en equipos electromecánicos, sistemas de bombeo, motores, tableros eléctricos y maquinarias de infraestructura/campamento. • Diagnosticar fallas críticas de alta complejidad, interpretando planos eléctricos y mecánicos para asegurar la continuidad operacional. • Supervisar técnicamente las intervenciones en terreno, gestionar reportes técnicos y velar por el estricto cumplimiento de los estándares de seguridad en faena. REQUISITOS: • Título Técnico Nivel Superior o Ingeniería en Ejecución en Electromecánica, Electricidad Industrial, Mecánica o carrera afín. • Experiencia comprobable como Electromecánico en minería o gran industria. • Sólidos conocimientos en control eléctrico, automatización básica, hidráulica y mecánica industrial (deseable certificación SEC). • Salud compatible con altura geográfica y disponibilidad para trabajar en turnos rotativos con campamento. BENEFICIOS: • Alojamiento en campamento, alimentación y traslados cubiertos, uniforme, además de estabilidad laboral y beneficios corporativos. Beneficios Bus acercamiento La empresa provee un bus de acercamiento Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Otros Antofagasta campamento electromecánico senior Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 37 veces Interesados: 0 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados ED Supervisor/a de Operaciones Empresa de servicio a.., Antofagasta 10 de Diciembre de 2026 Objetivo general del cargo: supervisar y controlar las operaciones del contrato asignado, incluyendo… Ver más Oferta cercana OPERADOR/A SCOOP Profile consulting, Antofagasta 10 de Diciembre de 2026 ¡buscamos a los mejores talentos! **operador/a scoop** importante compañía minera de la región… Ver más Oferta cercana S Analista Terreno (Minería) Sourcing, Antofagasta 09 de Diciembre de 2026 ¡buscamos analista de terreno de productividad! en sourcing spa buscamos un/a profesional para… Ver más Oferta cercana ST ASESOR PREVENCION DE RIESGOS Specialist tech services spa, Antofagasta 09 de Diciembre de 2026 Importante empresa del rubro industrial/minero se encuentra en la búsqueda de un(a) asesor(a)… Ver más Oferta cercana TG SUPERVISOR OOCC T-solutions group ltda, Antofagasta 09 de Diciembre de 2026 Importante empresa se encuentra en búsqueda de un supervisor de obras civiles para… Ver más Oferta cercana Ayudante de Maestro Especialista en Torno… Prevetec, Antofagasta 08 de Diciembre de 2026 Empresa de servicios a la minería se encuentra en búsqueda de ayudante de… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Antofagasta Trabajos de Otros Full-time en Antofagasta Trabajos de Otros Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-senior-3946960",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "electricidad industrial",
+      "fecha_recoleccion": "2026-12-11T04:57:42.759165",
+      "terminos_tecnicos_detectados": 8,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "mantenimiento preventivo",
+          "tableros eléctricos",
+          "electromecánica",
+          "lectura de planos",
+          "hidráulica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 55,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, mantenimiento preventivo, tableros eléctricos, lectura de planos",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica",
+            "hidráulica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Maestro Electromecánico SEC B / Servicio…",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Maestro Electromecánico SEC B / Servicio Dewatering AngloAmerican – Lo Barnechea - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Operarios Maestro Electromecánico SEC B / Servicio Dewatering AngloAmerican – Lo Barnechea Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Maestro Electromecánico SEC B / Servicio Dewatering AngloAmerican – Lo Barnechea ID 3932462 Buscado Almar Water Servicios Fecha 2026-12-10 07:28:36 Expira 2027-02-23 (en 74 días) Ubicación Santiago CL Categoría Operarios Duración plazo fijo, indefinido Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 260 veces Interesados: 5 PUBLICIDAD Maestro Electromecánico SEC B / Servicio Dewatering AngloAmerican – Lo Barnechea Almar Water Servicios , Santiago 10 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Almar Water Servicios Latam es una empresa con presencia nacional e internacional que se dedica a proveer soluciones integrales en la gestión sustentable del agua, asegurando altos estándares de calidad en nuestros servicios y para nuestros clientes. Estamos en búsqueda de 10 Maestros Electromecánicos SEC B para ser parte del servicio de Operación, Construcción y Mantención de sistema Dewatering, Los Bronces, para nuestro cliente Anglo American. Su propósito será ejecutar actividades de mantenimiento preventivo, correctivo y trabajos de montaje electromecánico asociados a los sistemas de Dewatering Mina, asegurando la disponibilidad y continuidad operacional de los equipos e instalaciones de bombeo, sistemas eléctricos y de impulsión, motores u otros, de acuerdo con los procedimientos, estándares de seguridad y requerimientos operacionales establecidos por la compañía. Requisitos excluyentes para postular: -Técnico nivel superior en Electricidad -Certificación SEC B vigente. -4 años de experiencia en el área industrial o minera. -2 años de experiencia en mantenimiento preventivo y correctivo de plantas y sistemas de bombeo. -Experiencia en mantenimiento de bombas, motores eléctricos, variadores de frecuencia, tableros y equipos electromecánicos. -Experiencia en instrumentación de campo, incluyendo flujómetros, presostatos, sensores de nivel y otros instrumentos de medición. -Experiencia en revisión y mantenimiento de sistemas de comunicación. -Licencia de conducir clase B vigente, con una antigüedad mínima de 5 años. -Residencia: Lo Barnechea o sectores aledaños. Beneficios -Bus de acercamiento. -Aguinaldos. -Alimentación. -Aporte por actividad física (GYM). -Campamento. -Seguro complementario de salud y de vida. Se ofrece contrato a 2 plazos fijos y posteriormente indefinido acorde a desempeño. ¿Por qué trabajar con nosotros? En Almar Water Servicios Latam estamos comprometidos con la gestión sustentable del agua y con entregar servicios de excelencia a nuestros clientes. Buscamos personas responsables, comprometidas y orientadas a la seguridad y continuidad operacional, que quieran desarrollarse y ser parte de nuestros desafíos. ¡Únete a Almar Water Servicios Latam y sé parte de los desafíos que tenemos para ti! Operarios Santiago servicios nuestros mantenimiento Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 260 veces Interesados: 5 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados Maestro Eléctrico SEC B / Servicio… Almar water servicios, Santiago 16 de Noviembre de 2026 Almar water servicios latam es una empresa con presencia nacional e internacional que… Ver más 100% Similar EL OPERADOR B (Faena Chuquicamata-sin campamento) Empresa líder mundial en.., Calama 30 de Noviembre de 2026 Empresa líder mundial en servicios de inspección, verificación, testeo y certificación requiere para… Ver más 33% Similar EI Supervisor de Mantenimiento Industrial Empresa industrial, Santiago 16 de Noviembre de 2026 Importante empresa de instalaciones eléctricas, montaje, mantenimiento e ingeniería, con 30 años en… Ver más 33% Similar ED Supervisor Vulcanizador/Mantenimiento Correas Transportadoras 7x7 Empresa de correas transportadoras, Calama 08 de Diciembre de 2026 Importante empresa del rubro industrial–minero se encuentra en búsqueda de un supervisor de… Ver más 33% Similar SP Supervisor eléctrico Selección proyectos de ingenieria, Santiago 24 de Noviembre de 2026 Importante empresa del rubro de la ingeniería se encuentra en búsqueda de personas… Ver más 33% Similar Supervisor de Mantención de Ascensores y… 76684954-7, Santiago 16 de Noviembre de 2026 Aviso de trabajo supervisor de mantención de ascensores y montacargas – faena los… Ver más 33% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Operarios Trabajos de Operarios en Santiago Trabajos de Operarios Full-time en Santiago Trabajos de Operarios Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/maestro-electromecanico-sec-b-servicio-dewatering-angloamerican-lo-barnechea-3932462",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento electrico",
+      "fecha_recoleccion": "2026-12-11T04:57:43.989531",
+      "terminos_tecnicos_detectados": 9,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento preventivo",
+          "variadores de frecuencia",
+          "motores eléctricos",
+          "instrumentación industrial",
+          "electromecánica",
+          "sensores"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 4.0,
+          "meses": 48.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento preventivo, variadores de frecuencia, motores eléctricos",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 48 meses de experiencia y el perfil tiene 6 meses.",
+            "instrumentación industrial",
+            "electromecánica",
+            "sensores"
+          ]
+        }
+      }
     }
   ],
   "tendencias": {
@@ -61597,34 +62558,34 @@
     }
   },
   "resumen_mercado": {
-    "ofertas_analizadas": 1021,
+    "ofertas_analizadas": 1036,
     "competencias_mas_solicitadas": {
-      "electromecánica": 509,
-      "mantenimiento preventivo": 463,
-      "mantenimiento industrial": 330,
-      "lectura de planos": 266,
-      "electricidad industrial": 235,
-      "instrumentación industrial": 215,
-      "tableros eléctricos": 178,
-      "PLC": 164,
-      "puesta en marcha": 163,
-      "sensores": 129,
-      "diagnóstico de fallas": 124,
+      "electromecánica": 518,
+      "mantenimiento preventivo": 474,
+      "mantenimiento industrial": 334,
+      "lectura de planos": 272,
+      "electricidad industrial": 238,
+      "instrumentación industrial": 218,
+      "tableros eléctricos": 181,
+      "PLC": 168,
+      "puesta en marcha": 168,
+      "sensores": 135,
+      "diagnóstico de fallas": 127,
       "automatización industrial": 112,
-      "control industrial": 102,
-      "variadores de frecuencia": 94,
-      "motores eléctricos": 72,
-      "neumática": 66,
-      "SCADA": 57,
-      "hidráulica": 53,
+      "control industrial": 103,
+      "variadores de frecuencia": 98,
+      "motores eléctricos": 75,
+      "neumática": 68,
+      "SCADA": 58,
+      "hidráulica": 56,
       "seguridad eléctrica": 48,
-      "HMI": 35,
-      "mantenimiento correctivo": 35
+      "mantenimiento correctivo": 36,
+      "HMI": 35
     },
     "tecnologias_especificas": {
-      "SCADA": 57,
-      "AutoCAD": 35,
-      "PLC Allen-Bradley": 33,
+      "SCADA": 58,
+      "AutoCAD": 37,
+      "PLC Allen-Bradley": 34,
       "TIA Portal": 6,
       "PLC Siemens": 4,
       "WinCC": 3,
@@ -61632,93 +62593,93 @@
       "Studio 5000": 2,
       "EcoStruxure": 1,
       "EPLAN": 1,
-      "Step 7": 1,
-      "PLC Schneider": 1
+      "PLC Schneider": 1,
+      "Step 7": 1
     },
     "plc_por_marca": {
-      "Allen-Bradley": 29,
+      "Allen-Bradley": 30,
       "Siemens": 8,
       "Schneider": 2
     },
     "analisis_PLC": {
-      "ofertas_con_PLC": 164,
-      "ofertas_con_marca_PLC": 39,
-      "ofertas_PLC_sin_marca": 125,
+      "ofertas_con_PLC": 168,
+      "ofertas_con_marca_PLC": 40,
+      "ofertas_PLC_sin_marca": 128,
       "marcas_PLC": {
-        "Allen-Bradley": 29,
+        "Allen-Bradley": 30,
         "Siemens": 8,
         "Schneider": 2
       },
       "tecnologias_PLC": {
-        "PLC Allen-Bradley": 33,
+        "PLC Allen-Bradley": 34,
         "TIA Portal": 6,
         "PLC Siemens": 4,
         "WinCC": 3,
         "FactoryTalk": 3,
         "Studio 5000": 2,
         "EcoStruxure": 1,
-        "Step 7": 1,
-        "PLC Schneider": 1
+        "PLC Schneider": 1,
+        "Step 7": 1
       }
     },
     "electromecanica": {
-      "ofertas_electromecanica": 509,
+      "ofertas_electromecanica": 518,
       "competencias_dentro_electromecanica": {
         "mantenimiento preventivo": {
-          "ofertas": 287,
-          "porcentaje": 56.4
+          "ofertas": 294,
+          "porcentaje": 56.8
         },
         "mantenimiento industrial": {
-          "ofertas": 235,
-          "porcentaje": 46.2
+          "ofertas": 238,
+          "porcentaje": 45.9
         },
         "electricidad industrial": {
-          "ofertas": 177,
-          "porcentaje": 34.8
+          "ofertas": 180,
+          "porcentaje": 34.7
         },
         "lectura de planos": {
-          "ofertas": 129,
-          "porcentaje": 25.3
+          "ofertas": 133,
+          "porcentaje": 25.7
         },
         "tableros eléctricos": {
-          "ofertas": 100,
-          "porcentaje": 19.6
+          "ofertas": 102,
+          "porcentaje": 19.7
         },
         "diagnóstico de fallas": {
-          "ofertas": 80,
-          "porcentaje": 15.7
+          "ofertas": 81,
+          "porcentaje": 15.6
         },
         "sensores": {
-          "ofertas": 70,
-          "porcentaje": 13.8
+          "ofertas": 75,
+          "porcentaje": 14.5
         },
         "puesta en marcha": {
-          "ofertas": 70,
-          "porcentaje": 13.8
+          "ofertas": 71,
+          "porcentaje": 13.7
         },
         "motores eléctricos": {
-          "ofertas": 62,
+          "ofertas": 65,
+          "porcentaje": 12.5
+        },
+        "variadores de frecuencia": {
+          "ofertas": 63,
           "porcentaje": 12.2
         },
         "PLC": {
-          "ofertas": 60,
-          "porcentaje": 11.8
-        },
-        "variadores de frecuencia": {
-          "ofertas": 59,
-          "porcentaje": 11.6
+          "ofertas": 63,
+          "porcentaje": 12.2
         },
         "neumática": {
-          "ofertas": 49,
-          "porcentaje": 9.6
+          "ofertas": 51,
+          "porcentaje": 9.8
         },
         "automatización industrial": {
           "ofertas": 45,
-          "porcentaje": 8.8
+          "porcentaje": 8.7
         },
         "hidráulica": {
-          "ofertas": 40,
-          "porcentaje": 7.9
+          "ofertas": 43,
+          "porcentaje": 8.3
         },
         "mantenimiento correctivo": {
           "ofertas": 20,
@@ -61726,7 +62687,7 @@
         },
         "instrumentación industrial": {
           "ofertas": 13,
-          "porcentaje": 2.6
+          "porcentaje": 2.5
         },
         "SCADA": {
           "ofertas": 7,
@@ -61739,10 +62700,10 @@
       }
     },
     "experiencia_requerida": {
-      "no especificada": 422,
-      "2 años": 190,
-      "3 años": 164,
-      "más de 3 años": 159,
+      "no especificada": 429,
+      "2 años": 193,
+      "3 años": 167,
+      "más de 3 años": 161,
       "1 año": 72,
       "sin experiencia": 14
     },
@@ -61757,10 +62718,10 @@
       "Electromecánico": 25,
       "Técnico Eléctrico": 23,
       "Técnico/a Eléctrico/a en Automatización Industrial": 18,
-      "Electromecanico": 12,
+      "Electromecanico": 13,
+      "Mantenedor/a Eléctrico/a Instrumentista": 10,
       "Técnico eléctrico": 9,
       "Tecnico Electrico": 9,
-      "Mantenedor/a Eléctrico/a Instrumentista": 9,
       "Técnico Electromecánico": 7,
       "Especialista Senior de Automatización y Control…": 7,
       "Técnico electrico": 7,
@@ -61774,7 +62735,7 @@
       {
         "tipo": "competencia",
         "competencia": "instrumentación industrial",
-        "ofertas": 215,
+        "ofertas": 218,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -61782,7 +62743,7 @@
       {
         "tipo": "competencia",
         "competencia": "sensores",
-        "ofertas": 129,
+        "ofertas": 135,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -61790,7 +62751,7 @@
       {
         "tipo": "competencia",
         "competencia": "diagnóstico de fallas",
-        "ofertas": 124,
+        "ofertas": 127,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -61798,7 +62759,7 @@
       {
         "tipo": "competencia",
         "competencia": "neumática",
-        "ofertas": 66,
+        "ofertas": 68,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -61806,7 +62767,7 @@
       {
         "tipo": "competencia",
         "competencia": "SCADA",
-        "ofertas": 57,
+        "ofertas": 58,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -61814,7 +62775,7 @@
       {
         "tipo": "competencia",
         "competencia": "hidráulica",
-        "ofertas": 53,
+        "ofertas": 56,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -61822,7 +62783,7 @@
       {
         "tipo": "tecnologia",
         "competencia": "AutoCAD",
-        "ofertas": 35,
+        "ofertas": 37,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 9
@@ -61830,7 +62791,7 @@
       {
         "tipo": "tecnologia",
         "competencia": "PLC Allen-Bradley",
-        "ofertas": 33,
+        "ofertas": 34,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 9
@@ -61838,7 +62799,7 @@
       {
         "tipo": "competencia",
         "competencia": "electromecánica",
-        "ofertas": 509,
+        "ofertas": 518,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -61846,7 +62807,7 @@
       {
         "tipo": "competencia",
         "competencia": "puesta en marcha",
-        "ofertas": 163,
+        "ofertas": 168,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -61862,7 +62823,7 @@
       {
         "tipo": "competencia",
         "competencia": "mantenimiento correctivo",
-        "ofertas": 35,
+        "ofertas": 36,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 6
@@ -61902,7 +62863,7 @@
       {
         "tipo": "competencia",
         "competencia": "mantenimiento preventivo",
-        "ofertas": 463,
+        "ofertas": 474,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -61910,7 +62871,7 @@
       {
         "tipo": "competencia",
         "competencia": "mantenimiento industrial",
-        "ofertas": 330,
+        "ofertas": 334,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -61918,7 +62879,7 @@
       {
         "tipo": "competencia",
         "competencia": "lectura de planos",
-        "ofertas": 266,
+        "ofertas": 272,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -61926,7 +62887,7 @@
       {
         "tipo": "competencia",
         "competencia": "electricidad industrial",
-        "ofertas": 235,
+        "ofertas": 238,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -61934,7 +62895,7 @@
       {
         "tipo": "competencia",
         "competencia": "tableros eléctricos",
-        "ofertas": 178,
+        "ofertas": 181,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -61942,7 +62903,7 @@
       {
         "tipo": "competencia",
         "competencia": "PLC",
-        "ofertas": 164,
+        "ofertas": 168,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -61958,7 +62919,7 @@
       {
         "tipo": "competencia",
         "competencia": "control industrial",
-        "ofertas": 102,
+        "ofertas": 103,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -61966,7 +62927,7 @@
       {
         "tipo": "competencia",
         "competencia": "variadores de frecuencia",
-        "ofertas": 94,
+        "ofertas": 98,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -61974,7 +62935,7 @@
       {
         "tipo": "competencia",
         "competencia": "motores eléctricos",
-        "ofertas": 72,
+        "ofertas": 75,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -61990,8 +62951,8 @@
     ],
     "recomendaciones": [
       "Priorizar formación práctica en PLC. Las marcas detectadas con mayor frecuencia son: Allen-Bradley, Siemens, Schneider.",
-      "Hay 125 ofertas que solicitan PLC pero no especifican una marca; no deben descartarse por no identificar fabricante.",
-      "Considerar electromecánica como línea importante de búsqueda: 509 ofertas (49.9% del conjunto analizado).",
+      "Hay 128 ofertas que solicitan PLC pero no especifican una marca; no deben descartarse por no identificar fabricante.",
+      "Considerar electromecánica como línea importante de búsqueda: 518 ofertas (50.0% del conjunto analizado).",
       "Mantener como núcleo profesional: electromecánica, mantenimiento preventivo, mantenimiento industrial, lectura de planos, electricidad industrial.",
       "Buscar especialmente cargos que combinen mantenimiento industrial + electricidad industrial + PLC/automatización.",
       "No limitar la búsqueda a cargos que exijan experiencia: también seguir las ofertas que aceptan candidatos sin experiencia.",
