@@ -66020,6 +66020,996 @@
           ]
         }
       }
+    },
+    {
+      "titulo": "Oferta Laboral_ TECNICO ELECTRICO/INSTRUMENTISTA",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Oferta Laboral_ TECNICO ELECTRICO/INSTRUMENTISTA - Copiapó | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Oferta Laboral_ TECNICO ELECTRICO/INSTRUMENTISTA Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada Oferta Laboral_ TECNICO ELECTRICO/INSTRUMENTISTA ID 3951413 Buscado ULTRAPOLY SA Fecha 2026-12-17 16:36:39 Expira 2027-03-02 (en 74 días) Ubicación Copiapó CL Categoría Otros Duración X OBRA Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 243 veces Interesados: 8 PUBLICIDAD Oferta Laboral_ TECNICO ELECTRICO/INSTRUMENTISTA US ULTRAPOLY SA , Copiapó 17 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time En ULTRAPOLY, buscamos incorporar a nuestro equipo de mantenimiento a un/a Técnico Eléctrico / Instrumentista para ejecutar labores de mantenimiento preventivo, correctivo y comisionamiento de sistemas eléctricos e instrumentación industrial en Caserones (Copiapó) Principales funciones: • Ejecutar mantenciones preventivas y correctivas en equipos eléctricos (motores, tableros, protecciones, variadores de frecuencia) e instrumentos de medición y control (presión, temperatura, flujo, nivel). • Realizar pruebas de lazo (Loop Check), megado, pruebas punto a punto, calibración y contrastación de instrumentos en terreno y laboratorio. • Diagnosticar y reparar fallas en sistemas de control automático, PLC y redes industriales. • Interpretar planos eléctricos, diagramas unilineales y diagramas de tuberías e instrumentación (P&ID). • Cumplir estrictamente con los protocolos de seguridad, bloqueo de equipos (LOTO) y normativas vigentes. Requisitos: • Formación: Título Técnico de Nivel Medio o Superior en Electricidad, Electrónica, Automatización y Control Industrial, o carrera afín. • Experiencia: Mínimo 5 años de experiencia comprobable en mantenimiento industrial, plantas de proceso o minería. • Conocimientos técnicos: Calibración de instrumentos HART/Fieldbus, lectura de planos P&ID y uso de equipos de medición (multímetro, megóhmetro, calibrador de procesos). Otros Copiapó equipos instrumentos control Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 243 veces Interesados: 8 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados TÉCNICO ELÉCTRICO INSTRUMENTISTA PARADA DE PLANTA… Ckf soluciones, Copiapó 25 de Noviembre de 2026 Empresa de la iv región, dedicada a la ingeniería multidisciplinaria para proyectos mineros… Ver más 100% Similar TECNICO ELECTRICO FOTOVOLTAICO Dll ingenieria, Coquimbo 23 de Noviembre de 2026 Oferta de empleo – tÉcnico elÉctrico estamos en búsqueda de un técnico eléctrico… Ver más 100% Similar Electricista de Mantenimiento en Minerìa Métrika ltda, Copiapó 19 de Noviembre de 2026 Oferta laboral – electricista faena caserones en metrika nos encontramos en búsqueda de… Ver más 100% Similar TECNICO ELECTRICO INSTRUMENTISTA 7X7 IQUIQUE Stn grupo saesa, Iquique 30 de Noviembre de 2026 En stn grupo saesa nos encontramos en búsqueda de un técnico eléctrico instrumentista… Ver más 100% Similar Maestros Eléctricos, Mayor y M1 Jobin consultores, Antofagasta 21 de Noviembre de 2026 Maestros eléctricos mayor y primera (m1) – proyecto industrial turno 14x14 ubicación: región… Ver más 75% Similar DL Maestro Primera Eléctrico Spence De la fuente y.., Antofagasta 01 de Diciembre de 2026 Maestro primera elÉctrico – faena spence** empresa requiere contratar maestro primera eléctrico para… Ver más 75% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Copiapó Trabajos de Otros Full-time en Copiapó Trabajos de Otros Full-time Trabajos en Copiapó Trabajos Full-time en Copiapó Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-tecnico-electrico-instrumentista-3951413",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-12-18T17:03:08.709286",
+      "terminos_tecnicos_detectados": 13,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "PLC",
+          "control industrial",
+          "variadores de frecuencia",
+          "instrumentación industrial",
+          "lectura de planos",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 5.0,
+          "meses": 60.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico",
+          "instrumentista",
+          "técnico instrumentista"
+        ],
+        "compatibilidad": {
+          "puntaje": 50,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo, PLC, control industrial, variadores de frecuencia, lectura de planos",
+            "Se detectó requerimiento relacionado con PLC.",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 60 meses de experiencia y el perfil tiene 6 meses.",
+            "instrumentación industrial",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Tecnico Eléctrico Instrumentista Puerto Patillo Iquique",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Tecnico Eléctrico Instrumentista Puerto Patillo Iquique - Iquique | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Tecnico Eléctrico Instrumentista Puerto Patillo Iquique Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Tecnico Eléctrico Instrumentista Puerto Patillo Iquique ID 3951511 Buscado Peoplego Fecha 2026-12-17 19:19:49 Expira 2027-03-02 (en 74 días) Ubicación Iquique CL Categoría Profesionales y Técnicos Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 76 veces Interesados: 1 PUBLICIDAD Tecnico Eléctrico Instrumentista Puerto Patillo Iquique P Peoplego , Iquique 17 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time ón del cargo Únete a nuestro equipo en Puerto Patillo, Iquique, como Técnico Eléctrico Instrumentista. Buscamos un profesional semi-senior con vocación técnica y compromiso con la seguridad, para ser parte clave de la continuidad operacional de nuestras instalaciones industriales. Si te apasiona el diagnóstico preciso, el mantenimiento preventivo y el trabajo en terreno bajo estándares de excelencia, esta es tu oportunidad. En el día a día, serás responsable de ejecutar procedimientos críticos de bloqueo, desbloqueo y aislación eléctrica (LOTO), garantizando siempre el cumplimiento estricto de los protocolos de seguridad. Tu labor se centrará en el mantenimiento integral (preventivo, correctivo, predictivo y sintomático) de equipos eléctricos de media y baja tensión, incluyendo motores, bombas, tableros de control, transformadores, variadores de frecuencia y generadores. Asimismo, realizarás la revisión, calibración y diagnóstico de instrumentos de medición y control, monitoreando sistemas de automatización industrial para identificar desviaciones que afecten la operación. Interpretarás planos y documentación técnica para resolver fallas emergentes, gestionarás registros de seguridad y elaborarás informes detallados para asegurar una entrega de turno transparente y eficiente. Trabajarás coordinadamente con operadores, otras especialidades y proveedores externos, participando activamente en las charlas diarias de seguridad y manteniendo tus herramientas y equipos de medición en óptimas condiciones. Buscamos alguien con formación de Técnico de Nivel Superior en Electricidad, Electricidad Industrial, Instrumentación, Electromecánica o carreras afines. Es indispensable contar con al menos 3 años de experiencia comprobable en mantenimiento eléctrico industrial de media y baja tensión, así como dominio sólido en procedimientos LOTO. Debes poseer licencia de conducir clase B vigente y disponibilidad total para trabajar en sistema de turnos 7x7 diurnos en Puerto Patillo. Valoraremos positivamente si tienes conocimientos en alta tensión (110/220 kV), manejo básico de SAP (módulos PM/MM), experiencia en gestión de permisos de trabajo y capacitaciones en informática industrial o automatización. Ofrecemos un entorno laboral estable y profesional en una ubicación estratégica, con la posibilidad de desarrollarte en un equipo técnico de alto nivel. Brindamos capacitación continua enfocada en seguridad y nuevas tecnologías, además de beneficios competitivos asociados a la industria. Te invitamos a postular si buscas un desafío donde tu experiencia técnica marque la diferencia en la eficiencia operativa. Conocimientos y habilidades obligatorias • Formación de Técnico de Nivel Superior en Electricidad, Electricidad Industrial, Instrumentación Industrial, Electromecánica o carrera afín, con sólidos conocimientos en mantenimiento eléctrico industrial. • Contar con al menos 3 años de experiencia en mantenimiento eléctrico de instalaciones industriales de media y baja tensión. • Experiencia comprobable y conocimientos sólidos en la ejecución de procedimientos de bloqueo, desbloqueo y aislación eléctrica de equipos e instalaciones industriales (LOTO). • Experiencia en mantenimiento preventivo, correctivo, predictivo y diagnóstico de equipos eléctricos industriales. • Licencia de conducir clase B vigente. • Disponibilidad para trabajar en sistema de turnos 7x7 diurnos en Puerto Patillo. Tareas principales del cargo • Ejecutar procedimientos de bloqueo, desbloqueo y aislación eléctrica de equipos e instalaciones industriales, resguardando el cumplimiento de los protocolos de seguridad establecidos. • Dar cumplimiento al plan de mantenimiento programado, realizando inspecciones, mediciones y diagnósticos en equipos y sistemas eléctricos, con el propósito de prevenir fallas y prolongar su vida útil. • Ejecutar actividades de mantenimiento preventivo, correctivo, predictivo y sintomático en instalaciones eléctricas de media y baja tensión. • Diagnosticar y atender fallas y emergencias en motores eléctricos, bombas, tableros de control, transformadores, variadores de frecuencia, partidores suaves, generadores y otros equipos asociados a los procesos productivos. • Realizar actividades de mantenimiento, revisión, diagnóstico y calibración de instrumentos asociados a los sistemas de medición y control de la planta. • Monitorear y verificar el funcionamiento de los sistemas de automatización y control industrial, identificando desviaciones que puedan afectar la continuidad operacional. • Interpretar planos eléctricos, diagramas y documentación técnica para la correcta ejecución de las actividades de mantenimiento. • Identificar y reportar oportunamente fallas, anomalías y desperfectos detectados en los equipos y sistemas de los distintos procesos de producción. • Participar diariamente en las charlas de seguridad, coordinando las actividades de la jornada y resguardando el cumplimiento de los procedimientos de trabajo seguro. • Gestionar los registros y documentación de seguridad asociados a las intervenciones y actividades de mantenimiento. • Trabajar coordinadamente con operadores de terreno, personal de mantenimiento y otras especialidades, contribuyendo al correcto funcionamiento de los procesos de la planta. • Elaborar informes semanales dirigidos a la jefatura directa y al personal de contraturno, detallando los trabajos ejecutados, incidencias, novedades operacionales y actividades pendientes. • Realizar una adecuada entrega de turno, asegurando la continuidad y trazabilidad de las actividades de mantenimiento. • Mantener en óptimas condiciones las herramientas manuales, eléctricas y equipos de medición asignados para el desarrollo de sus funciones. • Colaborar con empresas externas de servicios y proveedores, resguardando el cumplimiento de los estándares de calidad y tiempos de ejecución de los trabajos. • Cumplir con las políticas, procedimientos y normativas de seguridad, prevención de riesgos, higiene, calidad y medio ambiente, así como con los compromisos del Sistema de Gestión Integrado de la compañía. Profesionales y Técnicos Iquique mantenimiento seguridad equipos Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 76 veces Interesados: 1 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados P Asistente veterinario Provet, Iquique 15 de Diciembre de 2026 Buscamos incorporar a nuestro equipo asistente veterinario, comprometido y con disposición para desempeñarse… Ver más Oferta cercana MULTIOPERADOR (HORQ.ALZAHOMBRE, CAMIÓN PLUMA) ALTO HOSPICIO Gruas byc, Iquique 14 de Diciembre de 2026 Empresa líder en izajes requiere multioperador(a) con experiencia comprobable en grúa horquilla, alza… Ver más Oferta cercana ASISTENTE ADMINISTRATIVA/O - SPOT TECK QUEBRADA… Empresa minera, Iquique 12 de Diciembre de 2026 Empresa prestadora de servicios a la minería, busca incorporar a su equipo de… Ver más Oferta cercana MECANICO - SPOT TECK QUEBRADA BLANCA… Empresa minera, Iquique 12 de Diciembre de 2026 Importante empresa del rubro minero busca mecánico de maquinarias y/o equipos para servicio… Ver más Oferta cercana MS PREVENCIONISTA DE RIESGOS - PARADA DE… Mineria s.a, Iquique 12 de Diciembre de 2026 Importante empresa dedicada a la minería, requiere incorporar por parada de planta spot… Ver más Oferta cercana MS SUPERVISOR/A - PARADA DE PLANTA TECK… Mineria s.a, Iquique 12 de Diciembre de 2026 Importante empresa dedicada a la minería, requiere incorporar por parada de planta spot… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Iquique Trabajos de Profesionales y Técnicos Full-time en Iquique Trabajos de Profesionales y Técnicos Full-time Trabajos en Iquique Trabajos Full-time en Iquique Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electrico-instrumentista-puerto-patillo-iquique-3951511",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-12-18T17:03:09.038336",
+      "terminos_tecnicos_detectados": 10,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "mantenimiento preventivo",
+          "automatización industrial",
+          "control industrial",
+          "variadores de frecuencia",
+          "motores eléctricos",
+          "instrumentación industrial",
+          "electromecánica",
+          "lectura de planos"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 3.0,
+          "meses": 36.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico",
+          "instrumentista",
+          "técnico instrumentista"
+        ],
+        "compatibilidad": {
+          "puntaje": 55,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, mantenimiento preventivo, automatización industrial, control industrial, variadores de frecuencia, motores eléctricos, lectura de planos",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 36 meses de experiencia y el perfil tiene 6 meses.",
+            "instrumentación industrial",
+            "electromecánica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Supervisor/Planificador de Mantenimiento Industrial",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Supervisor/Planificador de Mantenimiento Industrial - Puerto Montt | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Supervisor/Planificador de Mantenimiento Industrial Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Supervisor/Planificador de Mantenimiento Industrial ID 3951856 Buscado KEISO SPA Fecha 2026-12-18 13:07:33 Expira 2027-03-03 (en 75 días) Ubicación Puerto Montt CL Categoría Otros Duración Plazo Fijo Tipo Full-time Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 28 veces Interesados: 3 PUBLICIDAD Supervisor/Planificador de Mantenimiento Industrial KS KEISO SPA , Puerto Montt 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Descripción del cargo KEISO SpA busca dos Supervisores/Planificadores de Mantenimiento para liderar y coordinar la ejecución de servicios de mantenimiento industrial en planta de procesos ubicada en el sector Panitao, Puerto Montt. Buscamos profesionales con capacidad de liderazgo, planificación y gestión de equipos multidisciplinarios, orientados al cumplimiento de objetivos operacionales, seguridad y calidad. Principales funciones: - Planificar, programar y supervisar trabajos de mantenimiento preventivo y correctivo. - Coordinar equipos de mantenimiento mecánico, eléctrico e instrumentación. - Gestionar órdenes de mantenimiento, recursos, materiales y repuestos. - Controlar asistencia, horas hombre y cumplimiento de actividades programadas. - Coordinar intervenciones y contingencias con el mandante. - Elaborar informes de avance, indicadores de mantenimiento y reportes de gestión. - Supervisar el cumplimiento de estándares de seguridad y calidad. Requisitos: - Título de Ingeniero Mecánico, Ingeniero Industrial o Técnico de Nivel Superior de especialidad afín. - Al menos 3 años de experiencia en supervisión y/o planificación de mantenimiento industrial. - Experiencia coordinando equipos técnicos. - Manejo de herramientas de planificación y control de mantenimiento. - Deseable conocimiento de sistemas ERP, QAD, Microsoft Excel y Microsoft Project. - Deseable experiencia en plantas de producción continua. - Residencia en Puerto Montt. - Disponibilidad para trabajar en turnos rotativos. Condiciones laborales: - Proyecto de 90 días. - Jornada de 42 horas semanales. - Inicio durante la primera o segunda semana de enero de 2027. - Transporte proporcionado por la empresa. - Alimentación en planta. - Lugar de trabajo: Panitao, Puerto Montt. Postulación: enviar CV actualizado, certificados de experiencia disponibles, pretensiones de renta y disponibilidad a administracion@keiso.cl, indicando en el asunto: Supervisor/Planificador de Mantenimiento – Puerto Montt. Beneficios Bus acercamiento La empresa provee un bus de acercamiento Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Otros Puerto Montt mantenimiento puerto industrial Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 28 veces Interesados: 3 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Electromecánico - Puerto varas Singulares spa, Puerto montt 10 de Diciembre de 2026 En singulares estamos en búsqueda de un/a electromecánico para integrarse al equipo de… Ver más Oferta cercana EC CONDUCTOR A4-PUERTO MONTT Empresa confidencial, Puerto montt 09 de Diciembre de 2026 Importante y destacada empresa del área industrial busca conductor a4 para empresa ubicada… Ver más Oferta cercana EA Operario de Sala Smolt Empresa acuícola, Puerto montt 18 de Diciembre de 2026 Buscamos operario de sala para integrarse a una piscicultura ras, ubicada en el… Ver más Oferta cercana KS Técnico Electricista Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa busca un técnico electricista industrial para incorporarse a… Ver más Oferta cercana KS Técnico Instrumentista Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa se encuentra en búsqueda de un técnico instrumentista… Ver más Oferta cercana KS Ayudante de Mantenimiento Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa busca un ayudante de mantenimiento industrial para apoyar… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Puerto Montt Trabajos de Otros Full-time en Puerto Montt Trabajos de Otros Full-time Trabajos en Puerto Montt Trabajos Full-time en Puerto Montt Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-planificador-de-mantenimiento-industrial-3951856",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento industrial",
+      "fecha_recoleccion": "2026-12-18T17:03:10.424149",
+      "terminos_tecnicos_detectados": 5,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "instrumentación industrial"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 3.0,
+          "meses": 36.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 10,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 36 meses de experiencia y el perfil tiene 6 meses.",
+            "instrumentación industrial"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Ayudante de Mantenimiento Industrial",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Ayudante de Mantenimiento Industrial - Puerto Montt | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Ayudante de Mantenimiento Industrial Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Ayudante de Mantenimiento Industrial ID 3951857 Buscado KEISO SPA Fecha 2026-12-18 13:08:46 Expira 2027-03-03 (en 75 días) Ubicación Puerto Montt CL Categoría Otros Duración Plazo Fijo Tipo Full-time Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 16 veces Interesados: 1 PUBLICIDAD Ayudante de Mantenimiento Industrial KS KEISO SPA , Puerto Montt 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Descripción del cargo KEISO SpA busca un Ayudante de Mantenimiento Industrial para apoyar a su equipo técnico en la ejecución de servicios de mantenimiento preventivo y correctivo en planta de procesos ubicada en el sector Panitao, Puerto Montt. Buscamos una persona responsable, proactiva, con disposición para aprender y trabajar en equipo. Principales funciones: - Apoyar trabajos de mantenimiento mecánico, eléctrico e instrumentación bajo supervisión técnica. - Preparar herramientas, equipos y materiales para las intervenciones. - Apoyar actividades de montaje y desmontaje de componentes industriales. - Realizar limpieza técnica y acondicionamiento de áreas de trabajo. - Colaborar en el traslado y organización de materiales y repuestos. - Mantener el orden y limpieza de las áreas intervenidas. - Cumplir los procedimientos de seguridad industrial. Requisitos: - Formación técnica de nivel medio o experiencia como auxiliar de mantenimiento. - Al menos 1 año de experiencia en mantenimiento, montaje o trabajos industriales. - Conocimientos básicos en el uso de herramientas manuales y eléctricas. - Deseable formación en mecánica, electricidad o mantenimiento industrial. - Residencia en Puerto Montt. - Disponibilidad para trabajar en turnos rotativos. - Condiciones laborales: - Proyecto de 90 días. - Jornada de 42 horas semanales. - Inicio durante la primera o segunda semana de enero de 2027. - Transporte proporcionado por la empresa. - Alimentación en planta. -Lugar de trabajo: Panitao, Puerto Montt. Postulación: enviar CV actualizado, pretensiones de renta y disponibilidad a administracion@keiso.cl, indicando en el asunto: Ayudante de Mantenimiento – Puerto Montt. Beneficios Bus acercamiento La empresa provee un bus de acercamiento Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Otros Puerto Montt mantenimiento montt puerto Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 16 veces Interesados: 1 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Electromecánico - Puerto varas Singulares spa, Puerto montt 10 de Diciembre de 2026 En singulares estamos en búsqueda de un/a electromecánico para integrarse al equipo de… Ver más Oferta cercana EC CONDUCTOR A4-PUERTO MONTT Empresa confidencial, Puerto montt 09 de Diciembre de 2026 Importante y destacada empresa del área industrial busca conductor a4 para empresa ubicada… Ver más Oferta cercana EA Operario de Sala Smolt Empresa acuícola, Puerto montt 18 de Diciembre de 2026 Buscamos operario de sala para integrarse a una piscicultura ras, ubicada en el… Ver más Oferta cercana KS Técnico Electricista Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa busca un técnico electricista industrial para incorporarse a… Ver más Oferta cercana KS Técnico Instrumentista Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa se encuentra en búsqueda de un técnico instrumentista… Ver más Oferta cercana KS Supervisor/Planificador de Mantenimiento Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa busca dos supervisores/planificadores de mantenimiento para liderar y… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Puerto Montt Trabajos de Otros Full-time en Puerto Montt Trabajos de Otros Full-time Trabajos en Puerto Montt Trabajos Full-time en Puerto Montt Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/ayudante-de-mantenimiento-industrial-3951857",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento industrial",
+      "fecha_recoleccion": "2026-12-18T17:03:10.701974",
+      "terminos_tecnicos_detectados": 5,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "instrumentación industrial"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 1.0,
+          "meses": 12.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_pequena",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "ayudante de mantenimiento"
+        ],
+        "compatibilidad": {
+          "puntaje": 40,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 12 meses de experiencia y el perfil tiene 6 meses.",
+            "instrumentación industrial"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico eléctrico (pleno) - TALCA",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico eléctrico (pleno) - TALCA - Talca | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Servicios Domésticos Técnico eléctrico (pleno) - TALCA Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico eléctrico (pleno) - TALCA ID 3951665 Buscado PF Alimentos Fecha 2026-12-18 10:20:07 Expira 2027-03-03 (en 75 días) Ubicación Talca CL Categoría Servicios Domésticos Tipo Full-time Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 36 veces Interesados: 0 PUBLICIDAD Técnico eléctrico (pleno) - TALCA PA PF Alimentos , Talca 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time En PFalimentos nos encontramos en búsqueda de un/a TÉCNICO ELÉCTRICO DE MANTENIMIENTO INDUSTRIAL para integrarse a nuestro equipo. OBJETIVO DEL CARGO:Ejecutar labores de mantenimiento preventivo, correctivo y mejoras en equipos e instalaciones industriales, asegurando la continuidad operacional, la disponibilidad de los activos y el cumplimiento de los estándares de seguridad de la compañía. PRINCIPALES FUNCIONES: * Realizar mantenimiento preventivo y correctivo de equipos e instalaciones eléctricas industriales. * Diagnosticar y solucionar fallas eléctricas, de instrumentación y control. * Ejecutar mejoras orientadas a optimizar el funcionamiento de los equipos. * Generar reportes y análisis de fallas para evitar su reincidencia. * Técnico Nivel Superior o Ingeniero en Electricidad, Automatización, Instrumentación o carrera afín. * Entre 2 y 4 años de experiencia en mantenimiento industrial. * Conocimientos en sistemas eléctricos industriales. * Conocimientos en instrumentación y control (excluyente). Servicios Domésticos Talca mantenimiento instrumentación equipos Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 36 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Asistente de Servicios Geneales Galilea s.a., Talca 26 de Noviembre de 2026 ¡atención talca! nos encontramos en búsqueda de una persona para desempeñarse como asistente… Ver más Oferta cercana PA Técnico en Mantenimiento Eléctrico SENIOR -… Pf alimentos, Talca 20 de Noviembre de 2026 En pfalimentos nos encontramos en búsqueda de un/a tÉcnico de mantenimiento elÉctrico senior… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Servicios Domésticos Trabajos de Servicios Domésticos en Talca Trabajos de Servicios Domésticos Full-time en Talca Trabajos de Servicios Domésticos Full-time Trabajos en Talca Trabajos Full-time en Talca Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electrico-pleno-talca-3951665",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento industrial",
+      "fecha_recoleccion": "2026-12-18T17:03:10.998412",
+      "terminos_tecnicos_detectados": 5,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "instrumentación industrial"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 4.0,
+          "meses": 48.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico"
+        ],
+        "compatibilidad": {
+          "puntaje": 30,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 48 meses de experiencia y el perfil tiene 6 meses.",
+            "instrumentación industrial"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico Instrumentista Industrial",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico Instrumentista Industrial - Puerto Montt | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Técnico Instrumentista Industrial Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico Instrumentista Industrial ID 3951852 Buscado KEISO SPA Fecha 2026-12-18 13:05:28 Expira 2027-03-03 (en 75 días) Ubicación Puerto Montt CL Categoría Otros Duración Plazo Fijo Tipo Full-time Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 9 veces Interesados: 0 PUBLICIDAD Técnico Instrumentista Industrial KS KEISO SPA , Puerto Montt 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Descripción del cargo KEISO SpA se encuentra en búsqueda de un Técnico Instrumentista para integrar su equipo de mantenimiento industrial en planta de procesos ubicada en el sector Panitao, Puerto Montt. Buscamos una persona con capacidad de diagnóstico técnico y conocimientos en instrumentación, automatización y sistemas de control industrial. Principales funciones: - Ejecutar mantenimiento preventivo y correctivo de instrumentos de campo. - Realizar diagnóstico, calibración y verificación de transmisores de presión, temperatura, nivel y caudal. - Efectuar pruebas de lazo y verificación de señales analógicas y digitales. - Revisar válvulas de control, actuadores, posicionadores y sistemas neumáticos. - Apoyar el diagnóstico de fallas relacionadas con PLC, HMI y SCADA. - Interpretar diagramas de instrumentación, planos de control y P&ID. - Registrar resultados de calibraciones e intervenciones técnicas. Requisitos: - Título de Técnico en Instrumentación y Control. - Experiencia de 1 a 2 años en instrumentación industrial. - Conocimientos en señales de 4-20 mA, sensores y transmisores. - Deseable conocimiento de protocolos HART y Modbus. - Deseable experiencia en plantas de producción continua. - Residencia en Puerto Montt. - Disponibilidad para trabajar en turnos rotativos. Condiciones laborales: - Proyecto de 90 días. - Jornada de 42 horas semanales. - Inicio durante la primera o segunda semana de enero de 2027. - Transporte proporcionado por la empresa. - Alimentación en planta. - Lugar de trabajo: Panitao, Puerto Montt. Postulación: enviar CV actualizado, certificados de experiencia disponibles, pretensiones de renta y disponibilidad a administracion@keiso.cl, indicando en el asunto: Técnico Instrumentista Industrial – Puerto Montt. Beneficios Bus acercamiento La empresa provee un bus de acercamiento Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Otros Puerto Montt técnico industrial puerto Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 9 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Electromecánico - Puerto varas Singulares spa, Puerto montt 10 de Diciembre de 2026 En singulares estamos en búsqueda de un/a electromecánico para integrarse al equipo de… Ver más Oferta cercana EC CONDUCTOR A4-PUERTO MONTT Empresa confidencial, Puerto montt 09 de Diciembre de 2026 Importante y destacada empresa del área industrial busca conductor a4 para empresa ubicada… Ver más Oferta cercana EA Operario de Sala Smolt Empresa acuícola, Puerto montt 18 de Diciembre de 2026 Buscamos operario de sala para integrarse a una piscicultura ras, ubicada en el… Ver más Oferta cercana KS Técnico Electricista Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa busca un técnico electricista industrial para incorporarse a… Ver más Oferta cercana KS Supervisor/Planificador de Mantenimiento Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa busca dos supervisores/planificadores de mantenimiento para liderar y… Ver más Oferta cercana KS Ayudante de Mantenimiento Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa busca un ayudante de mantenimiento industrial para apoyar… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Puerto Montt Trabajos de Otros Full-time en Puerto Montt Trabajos de Otros Full-time Trabajos en Puerto Montt Trabajos Full-time en Puerto Montt Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-instrumentista-industrial-3951852",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento industrial",
+      "fecha_recoleccion": "2026-12-18T17:03:11.268255",
+      "terminos_tecnicos_detectados": 11,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "PLC",
+          "control industrial",
+          "HMI",
+          "SCADA",
+          "instrumentación industrial",
+          "diagnóstico de fallas",
+          "sensores"
+        ],
+        "tecnologias_detectadas": [
+          "SCADA"
+        ],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "rango"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "instrumentista",
+          "técnico instrumentista"
+        ],
+        "compatibilidad": {
+          "puntaje": 45,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo, PLC, control industrial, HMI",
+            "Se detectó requerimiento relacionado con PLC.",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "SCADA",
+            "instrumentación industrial",
+            "diagnóstico de fallas",
+            "sensores"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Tecnico Electrico SEC clase C",
+      "empresa": "Postular Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Tecnico Electrico SEC clase C - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Tecnico Electrico SEC clase C Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada Tecnico Electrico SEC clase C ID 3710393 Buscado EMPRESA DE SERVICIO A LA Fecha 2026-12-18 12:57:24 Expira 2027-03-03 (en 75 días) Ubicación Antofagasta CL Categoría Otros Duración Plazo Fijo luego Indefinido Tipo Full-time Ley inclusión Postular Guardar Compartir El anuncio ha sido visto: 1542 veces Interesados: 11 PUBLICIDAD Tecnico Electrico SEC clase C ED EMPRESA DE SERVICIO A LA MINERIA , Antofagasta 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Técnico Eléctrico con Certificación SEC Clase C – Empresa de Construcción Importante empresa del rubro de la construcción se encuentra en búsqueda de un Técnico Eléctrico con Certificación SEC Clase C Responsabilidades principales: . Estandarizar tableros eléctricos e instalaciones, instalación de logos de precaución, logos de peligros, etc. · Ejecutar las mantenciones preventivas y correctivas de los equipos e instalaciones eléctricas de las plantas en forma eficaz y eficiente. · Emitir protocolos eléctricos de calidad. · Realizar informe técnico de inspección de los componentes eléctricos, en caso de que se solicite. · Medir voltajes, corrientes, temperaturas y resistencia de puesta a tierra. · Instalación de luminarias en oficinas, o donde se asigne la instalación. · Instalación de equipo de iluminación y cambio de tubos fluorescentes. · Revisión Enchufe y Circuito. · Identificación de las fases de los cables de alimentación de tableros. · Verificar siempre la desernergización antes de intervenir los tableros o realizar trabajos eléctricos. · Mejora de Enchufe Monofásico. · Cambio de enchufes industrial mediante canalización metálica EMT. · Reparación de fallas eléctricas en enchufes. · Mantención general de tableros de baja tensión TEBT, tablero general de distribución TED, tablero general de fuerza TEF. · Mantención a la estructura de tableros eléctricos. · Mantención funcionamiento de termos eléctricos. · Atender las solicitudes de órdenes de trabajo de reparación de los equipos eléctricos en forma oportuna y efectiva con el objetivo de mantener la disponibilidad. Requisitos: - Certificación SEC Clase C vigente - Mínimo 5 años de experiencia comprobable en el rubro - Residencia en Antofagasta (excluyente). - Disponibilidad para jornada 5x2 de Lunes a viernes. Beneficios Bus acercamiento La empresa provee un bus de acercamiento Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Otros Antofagasta eléctricos tableros clase Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 1542 veces Interesados: 11 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados TECNICO ELECTRICO, RESIDENCIA ANTOFAGASTA Telmin ingenieria, Antofagasta 19 de Noviembre de 2026 Empresa del rubro eléctrico, requiere contratar técnicos en electricidad s, para desempeñarse en… Ver más 100% Similar TÉCNICO ELÉCTRICO INSTRUMENTISTA PARADA DE PLANTA… Ckf soluciones, Copiapó 25 de Noviembre de 2026 Empresa de la iv región, dedicada a la ingeniería multidisciplinaria para proyectos mineros… Ver más 50% Similar ED Electro-Vulcanizador (Calama) Empresa de correas transportadoras, Calama 17 de Diciembre de 2026 Importante empresa del rubro industrial–minero se encuentra en búsqueda de un eléctrico mantenedor… Ver más 50% Similar Eléctrico Brago spa, Antofagasta 14 de Diciembre de 2026 Eléctrico sec clase d mínimo con al menos 3 años de experiencia titulo… Ver más 33% Similar Técnicos/as Electromecánicos/as (Antofagasta) Fluitek, Antofagasta 17 de Diciembre de 2026 En fluitek nos especializamos en el suministro, instalación y mantención de productos de… Ver más 17% Similar SP Supervisor eléctrico Selección proyectos de ingenieria, Santiago 17 de Diciembre de 2026 Importante empresa del rubro de la ingeniería se encuentra en búsqueda de personas… Ver más 17% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Antofagasta Trabajos de Otros Full-time en Antofagasta Trabajos de Otros Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electrico-sec-clase-c-3710393",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico electrico",
+      "fecha_recoleccion": "2026-12-18T17:03:11.957782",
+      "terminos_tecnicos_detectados": 3,
+      "analisis": {
+        "competencias_detectadas": [
+          "tableros eléctricos"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 5.0,
+          "meses": 60.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico"
+        ],
+        "compatibilidad": {
+          "puntaje": 25,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: tableros eléctricos",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 60 meses de experiencia y el perfil tiene 6 meses."
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico de Mantenimiento Eléctrico – Licencia…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico de Mantenimiento Eléctrico – Licencia Clase B/Calama - Calama | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Técnico de Mantenimiento Eléctrico – Licencia Clase B/Calama Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico de Mantenimiento Eléctrico – Licencia Clase B/Calama ID 3951823 Buscado ECRGROUP Fecha 2026-12-18 12:36:21 Expira 2027-03-03 (en 75 días) Ubicación Calama CL Categoría Otros Duración Plazo Fijo Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 18 veces Interesados: 0 PUBLICIDAD Técnico de Mantenimiento Eléctrico – Licencia Clase B/Calama E ECRGROUP , Calama 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Técnico/a de Mantenimiento Calama ECRGROUP, empresa líder en servicios de Recursos Humanos, se encuentra en búsqueda de un/a Técnico de Mantenimiento Eléctrico con Licencia Clase B para desempeñarse en una importante empresa, realizando labores de mantenimiento de infraestructura pública en Calama Funciones principales Realizar recorridos preventivos e inspecciones de infraestructura pública, como semáforos, cámaras CCTV y luminarias. Ejecutar labores de mantenimiento preventivo y correctivo según los requerimientos detectados en terreno. Conducir vehículos de la empresa para realizar rutas de inspección y mantenimiento en los sectores asignados. Atender las necesidades de mantenimiento de acuerdo con la planificación y los requerimientos operacionales. Desempeñarse en rutas de inspección o sectores específicos, según la planificación del servicio. Participar en una capacitación inicial sobre los sistemas y equipos que deberá mantener. Requisitos Formación en Electricidad o Electrónica, ya sea de enseñanza media técnico-profesional o técnico de nivel superior. Licencia de conducir Clase B vigente (excluyente). Disponibilidad para trabajar en turnos rotativos de mañana, tarde y noche. Responsabilidad, compromiso y disposición para realizar labores de mantenimiento en terreno. Condiciones laborales Lugar de trabajo: Calama Jornada laboral:Lunes a Domingos (1 día Libre) TURNO 1: 06:30 A 14:30 / TURNO 2: 14:30 A 22:30 / TURNO 3: 22:00 A 06:30 Renta líquida mensual: $950.000. Colación Si tienes formación en Electricidad o Electrónica, cuentas con licencia Clase B y buscas una oportunidad para desarrollarte en mantenimiento de infraestructura pública, ¡te invitamos a postular! Otros Calama mantenimiento técnico calama Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 18 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Maestro Primera Vulcanizador– Mantenimiento de Correas… Fourthane, Calama 09 de Diciembre de 2026 En fourthane estamos en búsqueda de un maestro primera para integrarse a nuestro… Ver más Oferta cercana SI CALAMA, Supervisor de Operaciones Transporte Servicios integrales, Calama 18 de Diciembre de 2026 Objetivos del cargo el candidato seleccionado será responsable de coordinar y supervisar los… Ver más Oferta cercana C SUPERVISOR DE TURNO STARBUCKS - CALAMA Cafeteria, Calama 17 de Diciembre de 2026 Supervisor de turno starbucks - calama ¡estamos buscando un líder apasionado para unirse… Ver más Oferta cercana SB Operador de Sondaje Interior mina Soletanche bachy chile, Calama 16 de Diciembre de 2026 ¡soletanche bachy se encuentra en bÚsqueda de operador de sondaje interior mina! en… Ver más Oferta cercana AG MANTENDOR ELÉCTRICO Anakena group, Calama 16 de Diciembre de 2026 Objetivo del cargo: turno 7x7 ejecutar labores de mantención, reparación básica y apoyo… Ver más Oferta cercana Chofer Operador Camión Pluma – Faena… Empresa de correas transportadoras, Calama 16 de Diciembre de 2026 Empresa colaboradora de la minería, especializada en servicios de mantenimiento y reparación de… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Calama Trabajos de Otros Full-time en Calama Trabajos de Otros Full-time Trabajos en Calama Trabajos Full-time en Calama Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-de-mantenimiento-electrico-licencia-clase-b-calama-3951823",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico electrico",
+      "fecha_recoleccion": "2026-12-18T17:03:12.211214",
+      "terminos_tecnicos_detectados": 2,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento preventivo"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico de mantenimiento junior",
+          "técnico eléctrico",
+          "técnico de mantenimiento"
+        ],
+        "compatibilidad": {
+          "puntaje": 40,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento preventivo",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": []
+        }
+      }
+    },
+    {
+      "titulo": "Supervisor de Instrumentación y Control",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Supervisor de Instrumentación y Control - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Supervisor de Instrumentación y Control Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Supervisor de Instrumentación y Control ID 3951646 Buscado PS Grupo Fecha 2026-12-18 09:53:32 Expira 2027-03-03 (en 75 días) Ubicación Antofagasta CL Categoría Profesionales y Técnicos Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 29 veces Interesados: 2 PUBLICIDAD Supervisor de Instrumentación y Control PS Grupo , Antofagasta 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Supervisor de Instrumentación y Control En PS Grupo Hunting buscamos un/a Supervisor/a de Instrumentación y Control, con experiencia en automatización o instrumentación y foco en asegurar calidad, seguridad y cumplimiento del programa de trabajo. Buscamos un/a profesional senior, con experiencia supervisando cuadrillas, coordinando frentes de trabajo, revisando calidad y coordinando pruebas de señales. Valoramos especialmente el liderazgo en terreno, la autonomía, la rigurosidad técnica y el compromiso con la seguridad operacional. Objetivo del cargo Asegurar calidad, seguridad y cumplimiento del programa de trabajo. Principales funciones Supervisar cuadrillas Coordinar frentes de trabajo Revisar calidad Coordinar pruebas de señales Requisitos Título de Ingeniero o Técnico Superior en Automatización o Instrumentación. Experiencia comprobable supervisando cuadrillas y coordinando frentes de trabajo en terreno Experiencia práctica en revisión de calidad y coordinación de pruebas de señales Capacidad de liderazgo, organización y apego a los estándares de seguridad y programa Se valorará Trayectoria previa en proyectos industriales, mineros, eléctricos o de instrumentación y control Experiencia trabajando en régimen de turno en terreno y coordinando con equipos de ingeniería, comisionamiento o contratistas Manejo riguroso del seguimiento de avance en frentes operativos y cierre de observaciones en terreno Postulantes que vivan fuera de la Región de Antofagasta (abierto a regiones en régimen 14x14) Condiciones laborales Renta líquida referencial: $1.900.000 CLP mensuales Tipo de contrato: jornada completa Jornada: 14x14 (abierto a postulantes fuera de la Región de Antofagasta) Modalidad: presencial Ubicación: Proyecto ubicado en la Región Antofagasta Fecha estimada de ingreso: 1 de marzo Profesionales y Técnicos Antofagasta instrumentación trabajo calidad Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 29 veces Interesados: 2 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Especialista en sistemas de control y… Tunning ing, Santiago 22 de Noviembre de 2026 Buscamos especialistas en sistemas de control y eléctricos con al menos 1 año… Ver más 100% Similar FS Técnico Instrumentista Fesanco spa, Valparaíso 23 de Noviembre de 2026 Nos encontramos en búsqueda de un técnico instrumentista en valparaíso requisitos: - técnico… Ver más 100% Similar SP Proyectista eléctrico Selección proyectos de ingenieria, Santiago 16 de Diciembre de 2026 Importante empresa de ingenieria se encuentra en busqueda de una persona motivada para… Ver más 100% Similar IT Ingeniero(a) de Proyectos – Automatización y… Ingenieros team, Santiago 03 de Diciembre de 2026 Ingeniero(a) de proyectos – automatización y control industrial nos encontramos en la búsqueda… Ver más 100% Similar IE Coordinador de Proyectos de Automatización Importante empresa industrial, Santiago 03 de Diciembre de 2026 Nuestro cliente, importante empresa del rubro industrial, se encuentra en búsqueda de un… Ver más 100% Similar IT Ingeniero(a) de Proyectos – Seguridad de… Ingenieros team, Santiago 10 de Diciembre de 2026 \"buscamos un ingeniero/a en automatización, o bien en electrónica, mecatrónica y/o electromecánica. (egresado).… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Antofagasta Trabajos de Profesionales y Técnicos Full-time en Antofagasta Trabajos de Profesionales y Técnicos Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-de-instrumentacion-y-control-3951646",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico automatizacion",
+      "fecha_recoleccion": "2026-12-18T17:03:12.840733",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "instrumentación industrial",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 15,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "instrumentación industrial",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "ELECTROMECÁNICO EQUIPOS MÓVILES",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "ELECTROMECÁNICO EQUIPOS MÓVILES - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos ELECTROMECÁNICO EQUIPOS MÓVILES Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada ELECTROMECÁNICO EQUIPOS MÓVILES ID 3951583 Buscado ACCIO CONSULTORES Fecha 2026-12-18 08:56:54 Expira 2027-03-03 (en 75 días) Ubicación Antofagasta CL Categoría Profesionales y Técnicos Salario 900.000 - 1.200.000 Duración 2 Plazos fijos. 3 mes indefinido Tipo Full-time Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 135 veces Interesados: 3 PUBLICIDAD ELECTROMECÁNICO EQUIPOS MÓVILES AC ACCIO CONSULTORES , Antofagasta 18 de Diciembre de 2026 Descripción oferta de trabajo hoy 900.000 - 1.200.000 Full-time EXCLUYENTE VIVIR EN ANTOFAGASTA- TRABAJO EN CIUDAD. Objetivo del cargo Diagnosticar y reparar los sistemas eléctricos y electrónicos de camiones de mediano tonelaje, vehículos y equipos móviles, como especialista eléctrico del equipo de mantenimiento. Para ello aplica troubleshooting y las lógicas de diagnóstico del manual del fabricante, con tester, osciloscopio y escáner (Mercedes-Benz, Volvo, Scania y Jaltest), y apoya la mantención mecánica de motores diésel, frenos e hidráulica, para asegurar la disponibilidad y confiabilidad de la flota con seguridad y calidad. El cargo es fundamentalmente eléctrico y electrónico; la mecánica es un conocimiento complementario. Funciones y responsabilidades Sistemas eléctricos y electrónicos (función principal) 1. Diagnosticar y reparar fallas eléctricas y electrónicas en camiones, vehículos y equipos móviles. 2. Medir y analizar señales con multímetro (tester) y osciloscopio: sensores, actuadores, inyectores, redes CAN/J1939 y circuitos de carga y arranque. 3. Realizar diagnóstico computarizado con escáner y software de fabricante para Mercedes-Benz, Volvo y Scania: lectura e interpretación de códigos, parámetros en vivo, pruebas de actuadores y calibraciones. También con equipos multimarca como Jaltest Diagnostics CV: calibraciones, modificación de parámetros, chequeos del sistema, actuación de componentes, visualización en tiempo real (System Display) y grabador de datos en ruta. 4. Reparar y reemplazar arneses, conectores, módulos electrónicos (ECU), alternadores, motores de arranque, baterías y sistemas de iluminación. Sistemas mecánicos (función complementaria) 5. Mantener y reparar motores diésel: inyección, admisión, escape, refrigeración y lubricación. 6. Mantener y reparar sistemas de frenos (neumáticos, hidráulicos, ABS/EBS y retardadores). 7. Diagnosticar y reparar sistemas hidráulicos: bombas, válvulas, cilindros, mangueras y control de presiones. 8. Apoyar en reparaciones de transmisión, suspensión y dirección. Profesionales y Técnicos Antofagasta sistemas reparar equipos Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 135 veces Interesados: 3 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados SS MAESTRO SEGUNDA ELECTRICO Soc. serv. ing. y.., Antofagasta 11 de Diciembre de 2026 Importante empresa prestadora de servicios a la minería busca incorporar a su equipo… Ver más 100% Similar EL OPERADOR B (Faena Chuquicamata-sin campamento) Empresa líder mundial en.., Calama 13 de Diciembre de 2026 Empresa líder mundial en servicios de inspección, verificación, testeo y certificación requiere para… Ver más 50% Similar ED Electro-Vulcanizador (Calama) Empresa de correas transportadoras, Calama 17 de Diciembre de 2026 Importante empresa del rubro industrial–minero se encuentra en búsqueda de un eléctrico mantenedor… Ver más 50% Similar ED Técnico Electromecánico 7x7 Empresa de servicio a.., Antofagasta 16 de Diciembre de 2026 ¡estamos en búsqueda de electromecánico! jornada: turno 7x7 descripción del cargo nos encontramos… Ver más 50% Similar Electromecánico Equipos de Alto Tonelaje –… Manex empresa servicios transitorios, Antofagasta 14 de Diciembre de 2026 Manex servicios transitorios busca electromecánicos para el taller de mantenimiento de equipos mineros… Ver más 50% Similar TECNICO ELECTRICO INSTRUMENTISTA 7X7 IQUIQUE Stn grupo saesa, Iquique 30 de Noviembre de 2026 En stn grupo saesa nos encontramos en búsqueda de un técnico eléctrico instrumentista… Ver más 50% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Antofagasta Trabajos de Profesionales y Técnicos Full-time en Antofagasta Trabajos de Profesionales y Técnicos Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-equipos-moviles-3951583",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "electromecanico",
+      "fecha_recoleccion": "2026-12-18T17:03:13.486779",
+      "terminos_tecnicos_detectados": 5,
+      "analisis": {
+        "competencias_detectadas": [
+          "electromecánica",
+          "diagnóstico de fallas",
+          "sensores",
+          "hidráulica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica",
+            "diagnóstico de fallas",
+            "sensores",
+            "hidráulica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Electromecánico / Zaldivar",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Electromecánico / Zaldivar - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Electromecánico / Zaldivar Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Electromecánico / Zaldivar ID 3951769 Buscado EMPRESA DE SERVICIO A LA Fecha 2026-12-18 11:51:12 Expira 2027-03-03 (en 75 días) Ubicación Antofagasta CL Categoría Otros Duración Plazo Fijo luego Indefinido Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 23 veces Interesados: 1 PUBLICIDAD Electromecánico / Zaldivar ED EMPRESA DE SERVICIO A LA MINERIA , Antofagasta 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Empresa del rubro minero, dedicada al arriendo de maquinaria pesada, busca Electromecánicos para un nuevo proyecto en Faena Zaldívar. Vacantes: 4 Turno: 7x7 día Lugar de trabajo: Faena Zaldívar Funciones principales: - Ejecutar mantenciones preventivas y correctivas de equipos eléctricos y mecánicos. - Diagnosticar fallas y realizar reparaciones en terreno. - Realizar la mantención y puesta en marcha de generadores. - Cumplir con los procedimientos y estándares de seguridad de la faena. Requisitos: - Estudios técnicos en electromecánica, electricidad o carreras afines. - Experiencia en generadores. - Disponibilidad para trabajar en régimen 7x7 día. - Residencia en Antofagasta o Calama (deseable). Ofrecemos: incorporación a un proyecto minero con un equipo técnico de trabajo en terreno. Beneficios Seguro de salud La empresa paga o copaga una cobertura de salud adicional. Bus acercamiento La empresa provee un bus de acercamiento Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Seguro dental Paga o copaga un seguro dental. Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Otros Antofagasta faena Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 23 veces Interesados: 1 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados ED Electromecánico SEC A, B o C Empresa de minería, Santiago 16 de Diciembre de 2026 Buscamos un electromecánico titulado en ingeniería eléctrica o técnico en electricidad y electrónica… Ver más 100% Similar Técnico Mantenimiento Equipos PU Optime, Santiago 24 de Noviembre de 2026 Técnico en mantenimiento equipos quilicura ejecutar las labores de mantenimiento preventivas y correctivas… Ver más 100% Similar CP Técnico en Mantención Clínica privada, Puerto montt 10 de Diciembre de 2026 Clínica ubicado en puerto montt, se encuentra en búsqueda de técnico de mantención… Ver más 100% Similar Técnicos/as Electromecánicos/as (Antofagasta) Fluitek, Antofagasta 17 de Diciembre de 2026 En fluitek nos especializamos en el suministro, instalación y mantención de productos de… Ver más 100% Similar ED Electro-Vulcanizador (Calama) Empresa de correas transportadoras, Calama 17 de Diciembre de 2026 Importante empresa del rubro industrial–minero se encuentra en búsqueda de un eléctrico mantenedor… Ver más 100% Similar F MASTRO MANTENCIÓN GENERAL FundaciÓn, Santiago 13 de Diciembre de 2026 Maestro mantención general fundación que atiende a personas mayores busca maestro de mantención… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Antofagasta Trabajos de Otros Full-time en Antofagasta Trabajos de Otros Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-zaldivar-3951769",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "electromecanico",
+      "fecha_recoleccion": "2026-12-18T17:03:14.151552",
+      "terminos_tecnicos_detectados": 3,
+      "analisis": {
+        "competencias_detectadas": [
+          "electromecánica",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "ELECTROMECÁNICO EQUIPOS MÓVILES",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "ELECTROMECÁNICO EQUIPOS MÓVILES - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos ELECTROMECÁNICO EQUIPOS MÓVILES Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas ELECTROMECÁNICO EQUIPOS MÓVILES ID 3951581 Buscado ACCIO CONSULTORES Fecha 2026-12-18 08:52:21 Expira 2027-03-03 (en 75 días) Ubicación Antofagasta CL Categoría Profesionales y Técnicos Salario 900.000 - 1.200.000 Duración 2 Plazos fijos. 3 mes indefinido Tipo Full-time Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 33 veces Interesados: 0 PUBLICIDAD ELECTROMECÁNICO EQUIPOS MÓVILES AC ACCIO CONSULTORES , Antofagasta 18 de Diciembre de 2026 Descripción oferta de trabajo hoy 900.000 - 1.200.000 Full-time Objetivo del cargo Diagnosticar y reparar los sistemas eléctricos y electrónicos de camiones de mediano tonelaje, vehículos y equipos móviles, como especialista eléctrico del equipo de mantenimiento. Para ello aplica troubleshooting y las lógicas de diagnóstico del manual del fabricante, con tester, osciloscopio y escáner (Mercedes-Benz, Volvo, Scania y Jaltest), y apoya la mantención mecánica de motores diésel, frenos e hidráulica, para asegurar la disponibilidad y confiabilidad de la flota con seguridad y calidad. El cargo es fundamentalmente eléctrico y electrónico; la mecánica es un conocimiento complementario. Funciones y responsabilidades Sistemas eléctricos y electrónicos (función principal) 1. Diagnosticar y reparar fallas eléctricas y electrónicas en camiones, vehículos y equipos móviles. 2. Medir y analizar señales con multímetro (tester) y osciloscopio: sensores, actuadores, inyectores, redes CAN/J1939 y circuitos de carga y arranque. 3. Realizar diagnóstico computarizado con escáner y software de fabricante para Mercedes-Benz, Volvo y Scania: lectura e interpretación de códigos, parámetros en vivo, pruebas de actuadores y calibraciones. También con equipos multimarca como Jaltest Diagnostics CV: calibraciones, modificación de parámetros, chequeos del sistema, actuación de componentes, visualización en tiempo real (System Display) y grabador de datos en ruta. 4. Reparar y reemplazar arneses, conectores, módulos electrónicos (ECU), alternadores, motores de arranque, baterías y sistemas de iluminación. Sistemas mecánicos (función complementaria) 5. Mantener y reparar motores diésel: inyección, admisión, escape, refrigeración y lubricación. 6. Mantener y reparar sistemas de frenos (neumáticos, hidráulicos, ABS/EBS y retardadores). 7. Diagnosticar y reparar sistemas hidráulicos: bombas, válvulas, cilindros, mangueras y control de presiones. 8. Apoyar en reparaciones de transmisión, suspensión y dirección. Profesionales y Técnicos Antofagasta reparar sistemas equipos Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 33 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados ED Administrador de Contrato Empresa del rubro transporte.., Antofagasta 18 de Diciembre de 2026 Buscamos un administrador de contrato para liderar, coordinar y asegurar la continuidad operacional… Ver más Oferta cercana AC ELECTROMECÁNICO EQUIPOS MÓVILES Accio consultores, Antofagasta 18 de Diciembre de 2026 Excluyente vivir en antofagasta- trabajo en ciudad. objetivo del cargo diagnosticar y reparar… Ver más Oferta cercana DD Prevencionista de riesgos-Ingeniero o Técnico con… Disch diseño e ingeniería.., Antofagasta 16 de Diciembre de 2026 Necesitamos un técnico o ingeniero en prevención de riesgos con categoría sns ,… Ver más Oferta cercana DI Maestro montajista para trabajo en altura-Paneles… Diseño ingeniería solar chile, Antofagasta 16 de Diciembre de 2026 Necesitamos maestros montajistas para instalación de paneles solares sobre techo de galpones en… Ver más Oferta cercana SL Tecnico Junior GPS ANTOFAGASTA Solverti limitada, Antofagasta 16 de Diciembre de 2026 Empresa familiar con más de 12 años de trayectoria en la implementación, instalación… Ver más Oferta cercana GL Se requieren 2 Técnicos Eléctricos, automatización Geautomatizacion ltda, Antofagasta 15 de Diciembre de 2026 Oferta laboral: se requieren 2 técnicos eléctricos empresa: geautomatizacion ltda. ubicación: antofagasta, región… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Antofagasta Trabajos de Profesionales y Técnicos Full-time en Antofagasta Trabajos de Profesionales y Técnicos Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-equipos-moviles-3951581",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "electromecanico",
+      "fecha_recoleccion": "2026-12-18T17:03:14.402675",
+      "terminos_tecnicos_detectados": 6,
+      "analisis": {
+        "competencias_detectadas": [
+          "electromecánica",
+          "diagnóstico de fallas",
+          "sensores",
+          "hidráulica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica",
+            "diagnóstico de fallas",
+            "sensores",
+            "hidráulica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Maestro de Primera Instrumentista (M1) (Conexionado…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) ID 3951661 Buscado PS Grupo Fecha 2026-12-18 10:18:23 Expira 2027-03-03 (en 75 días) Ubicación Antofagasta CL Categoría Profesionales y Técnicos Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 35 veces Interesados: 0 PUBLICIDAD Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) PS Grupo , Antofagasta 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) En PS Grupo Hunting buscamos un/a Maestro/a de Primera Instrumentista (M1), con formación en instrumentación o electricidad industrial y foco en ejecutar el conexionado y terminaciones con altos estándares de calidad. Buscamos un/a profesional senior, con experiencia en conexionado, ferruleado, rotulación, terminación de tableros, conexionado PROFINET y montaje de gabinetes. Valoramos especialmente la autonomía, prolijidad, responsabilidad, rigurosidad técnica y apego a la seguridad en terreno. Objetivo del cargo Ejecutar el conexionado y terminaciones con altos estándares de calidad. Principales funciones Realizar conexionado. Ejecutar ferruleado. Realizar rotulación. Efectuar terminación de tableros. Realizar conexionado PROFINET. Ejecutar montaje de gabinetes. Requisitos Título de Técnico en Instrumentación o Electricidad Industrial. Experiencia comprobable en conexionado, ferruleado, rotulación, terminación de tableros, conexionado PROFINET y montaje de gabinetes. Capacidad para trabajar en terreno con prolijidad, orden y cumplimiento de los estándares técnicos y de seguridad. Se valorará Contar con certificación SEC. Trayectoria previa en proyectos industriales, mineros, eléctricos, de instrumentación y control o automatización. Experiencia trabajando bajo régimen de turno (14x14) en terreno y coordinando con jefaturas de cuadrilla, supervisión y obra. Manejo ordenado en montaje de gabinetes, terminación de tableros y redes industriales como PROFINET. Postulantes que vivan fuera de la Región de Antofagasta (abierto a regiones en régimen 14x14). Condiciones laborales Renta líquida referencial: $1.350.000 CLP mensuales. Tipo de contrato: jornada completa. Jornada: 14x14 (abierto a postulantes fuera de la Región de Antofagasta). Modalidad: presencial. Ubicación: Proyecto ubicado en la Región Antofagasta. Fecha estimada de ingreso: 1 de marzo. Profesionales y Técnicos Antofagasta conexionado profinet antofagasta Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 35 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados ED Administrador de Contrato Empresa del rubro transporte.., Antofagasta 18 de Diciembre de 2026 Buscamos un administrador de contrato para liderar, coordinar y asegurar la continuidad operacional… Ver más Oferta cercana AC ELECTROMECÁNICO EQUIPOS MÓVILES Accio consultores, Antofagasta 18 de Diciembre de 2026 Excluyente vivir en antofagasta- trabajo en ciudad. objetivo del cargo diagnosticar y reparar… Ver más Oferta cercana DD Prevencionista de riesgos-Ingeniero o Técnico con… Disch diseño e ingeniería.., Antofagasta 16 de Diciembre de 2026 Necesitamos un técnico o ingeniero en prevención de riesgos con categoría sns ,… Ver más Oferta cercana DI Maestro montajista para trabajo en altura-Paneles… Diseño ingeniería solar chile, Antofagasta 16 de Diciembre de 2026 Necesitamos maestros montajistas para instalación de paneles solares sobre techo de galpones en… Ver más Oferta cercana SL Tecnico Junior GPS ANTOFAGASTA Solverti limitada, Antofagasta 16 de Diciembre de 2026 Empresa familiar con más de 12 años de trayectoria en la implementación, instalación… Ver más Oferta cercana GL Se requieren 2 Técnicos Eléctricos, automatización Geautomatizacion ltda, Antofagasta 15 de Diciembre de 2026 Oferta laboral: se requieren 2 técnicos eléctricos empresa: geautomatizacion ltda. ubicación: antofagasta, región… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Antofagasta Trabajos de Profesionales y Técnicos Full-time en Antofagasta Trabajos de Profesionales y Técnicos Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/maestro-de-primera-instrumentista-m1-conexionado-y-pruebas-sec-deseable-3951661",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "instrumentacion industrial",
+      "fecha_recoleccion": "2026-12-18T17:03:15.006190",
+      "terminos_tecnicos_detectados": 5,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "instrumentación industrial"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "instrumentista"
+        ],
+        "compatibilidad": {
+          "puntaje": 40,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "instrumentación industrial"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico en Electricidad (SEC)",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico en Electricidad (SEC) - Los Andes | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Operarios Técnico en Electricidad (SEC) Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico en Electricidad (SEC) ID 3951282 Buscado Confidencial Fecha 2026-12-17 15:24:43 Expira 2027-03-02 (en 74 días) Ubicación Los Andes CL Categoría Operarios Salario $800.000 - $ 1.000.000 Duración Plazo fijo, luego 3 meses e indefinido Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 93 veces Interesados: 1 PUBLICIDAD Técnico en Electricidad (SEC) C Confidencial , Los Andes 17 de Diciembre de 2026 Descripción oferta de trabajo hoy $800.000 - $ 1.000.000 Full-time Somos una empresa chilena con años de trayectoria en ingeniería, montaje, pruebas y mantenimiento eléctrico en BT, MT y AT, y tenemos un sistema de gestión integrado certificado. Para 2027 vamos a ampliar los equipos de terreno y taller, y buscamos técnicos que quieran sumarse a proyectos industriales, de energía y de obra pública en distintas regiones del país. ¿En qué proyectos vas a trabajar? Respaldo de energía e infraestructura de gas: respaldo eléctrico y solar de estaciones y nodos, redundancia eléctrica, cambio de RTU y normalización de telemetría. Energía renovable y BESS: conexión de RMU, mallas de puesta a tierra y apoyo en pruebas de transformadores y cables MT en plantas solares y de almacenamiento. Pruebas eléctricas y puesta en servicio: pruebas de aislación, continuidad, VLF y de transformadores, más el registro en protocolos. Fabricación de tableros en taller: armado, cableado y pruebas FAT de tableros de fuerza, control y distribución. Obra pública: instalaciones eléctricas en edificios públicos y de salud, según el RIC. Funciones principales Montar tableros, canalizaciones, bandejas, cableado y conexionado. Armar y conexionar tableros BT en taller. Hacer pruebas eléctricas básicas (megger, continuidad, puesta a tierra) y llenar protocolos. Leer planos unilineales, trifilares y de control, y marcar los cambios para el as-built. Trabajar siempre con bloqueo LOTO, verificación de ausencia de tensión y permiso de trabajo vigente. Requisitos excluyentes Licencia SEC vigente (clase D o superior). Título de Técnico de Nivel Medio o Superior en Electricidad o Electromecánica. Disponibilidad para viajar y trabajar en sistema de turnos en distintas regiones. Experiencia comprobable en montaje eléctrico industrial, tableros o pruebas eléctricas. Deseable Manejo de instrumentos: megger, telurómetro, multímetro y pinza amperimétrica. Experiencia en energía renovable, BESS, subestaciones o instalaciones en zonas clasificadas (gas). Conocimientos de PLC, telemetría o comunicaciones industriales. Licencia de conducir clase B. Habilidades que valoramos Autocuidado: respeta sin excepciones el bloqueo LOTO y las Reglas de Oro, y detiene un trabajo si el riesgo no está controlado. Trabajo en equipo: se coordina bien con la cuadrilla, la supervisión y el cliente. Comunicación oportuna: avisa a tiempo los problemas, cambios o atrasos. Calidad y detalle: deja conexiones, registros y protocolos completos y ordenados. Adaptabilidad: se acomoda a trabajar en taller, en terreno, en altura y en distintas faenas. Responsabilidad y compromiso: cumple horarios, turnos y compromisos con el cliente. Disposición a aprender: tiene interés por capacitarse y crecer técnicamente. ¿Qué te ofrecemos? Estabilidad y proyección: contrato estable y posibilidad de crecer dentro de la empresa. Desarrollo profesional: proyectos variados y desafiantes en una empresa sólida y en crecimiento. Capacitación continua: formación técnica y en seguridad, con plataforma de cursos propia. Trabajo seguro: empresa con sistema de seguridad y salud certificado, EPP y equipos de prueba certificados. ¿Cómo postular? Envía tu CV actualizado, una copia de tu licencia SEC y tu pretensión de renta líquida a postulaciones@voltta.cl, con el asunto \"Técnico Electricista SEC \". Beneficios Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Uniforme La empresa provee el uniforme de trabajo Operarios Los Andes pruebas tableros sec Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 93 veces Interesados: 1 Publicado: hoy Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados ED Electromecánico SEC A, B o C Empresa de minería, Santiago 16 de Diciembre de 2026 Buscamos un electromecánico titulado en ingeniería eléctrica o técnico en electricidad y electrónica… Ver más 100% Similar Técnico Mantenimiento Equipos PU Optime, Santiago 24 de Noviembre de 2026 Técnico en mantenimiento equipos quilicura ejecutar las labores de mantenimiento preventivas y correctivas… Ver más 100% Similar CP Técnico en Mantención Clínica privada, Puerto montt 10 de Diciembre de 2026 Clínica ubicado en puerto montt, se encuentra en búsqueda de técnico de mantención… Ver más 100% Similar Técnicos/as Electromecánicos/as (Antofagasta) Fluitek, Antofagasta 17 de Diciembre de 2026 En fluitek nos especializamos en el suministro, instalación y mantención de productos de… Ver más 100% Similar ED Electro-Vulcanizador (Calama) Empresa de correas transportadoras, Calama 17 de Diciembre de 2026 Importante empresa del rubro industrial–minero se encuentra en búsqueda de un eléctrico mantenedor… Ver más 100% Similar F MASTRO MANTENCIÓN GENERAL FundaciÓn, Santiago 13 de Diciembre de 2026 Maestro mantención general fundación que atiende a personas mayores busca maestro de mantención… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Operarios Trabajos de Operarios en Los Andes Trabajos de Operarios Full-time en Los Andes Trabajos de Operarios Full-time Trabajos en Los Andes Trabajos Full-time en Los Andes Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-en-electricidad-sec-3951282",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "PLC",
+      "fecha_recoleccion": "2026-12-18T17:03:15.722143",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "PLC",
+          "electromecánica",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 25,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, PLC",
+            "Se detectó requerimiento relacionado con PLC.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "electromecánica",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Electromecánico / Técnico Sistema de Alimentación",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Electromecánico / Técnico Sistema de Alimentación - Puerto Montt | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Electromecánico / Técnico Sistema de Alimentación Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Electromecánico / Técnico Sistema de Alimentación ID 3951726 Buscado Empresa Salmonera Fecha 2026-12-18 11:17:49 Expira 2027-03-03 (en 75 días) Ubicación Puerto Montt CL Categoría Profesionales y Técnicos Duración Fijo Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 38 veces Interesados: 0 PUBLICIDAD Electromecánico / Técnico Sistema de Alimentación ES Empresa Salmonera , Puerto Montt 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Empresa Salmonera se encuentra en búsqueda de un Técnico en Sistemas de Alimentación para realizar instalación, mantención y reparación de equipos de alimentación automática en nuestros centros de cultivo, asegurando la continuidad operacional. Responsabilidades • Mantención, instalación y reparación de sistemas de alimentación. • Apoyo técnico presencial y remoto ante fallas o incidentes. • Implementación de proyectos eléctricos junto a jefatura. • Asegurar disponibilidad de repuestos y herramientas. • Cumplir normativas de seguridad y procesos internos. Requisitos • Técnico en Electricidad, Electrónica, Electromecánica o afín • 3 a 5 años de experiencia en cargos similares. • Conocimiento en: • o Akva Control o Akva Connect 2 y 4 o ScaleAQ NG Feeder Station y componentes asociados • Sistemas de control automático y procesos industriales. • Office básico • Licencia clase B. Condiciones • Base: Puerto Montt. • Disponibilidad para viajar, volar en avión/avioneta y permanecer fuera de Puerto Montt aprox. 1 semana al mes. • Horario: lunes a viernes, artículo 22 Beneficios • Caja Compensación Los Andes • Seguro Salud Complementario (con indefinido) • Convenios con ópticas, clínicas, bancos (con indefinido) • Beneficios estudiantiles (con indefinido) Beneficios Seguro de salud La empresa paga o copaga una cobertura de salud adicional. Bus acercamiento La empresa provee un bus de acercamiento Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Profesionales y Técnicos Puerto Montt alimentación técnico puerto Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 38 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados SS ELECTROMECANICO CLASE A O B POR… Sermarin spa, Puerto montt 17 de Diciembre de 2026 Se busca electromecánico clase a o b para trabajar en sistema de turno… Ver más Oferta cercana ASISTENTE DE PREVENCION DE RIEGOS (TECNICO… Tresol ltda., Puerto montt 15 de Diciembre de 2026 Empresa del rubro de transporte de residuos requiere contratar para su departamento de… Ver más Oferta cercana Asesor/a Empresa - Prevención de Riesgos… Mutual de seguridad, Puerto montt 10 de Diciembre de 2026 Mutual de seguridad se encuentra en búsqueda de asesor/a en empresa prevención de… Ver más Oferta cercana I Asistente de bodega (con licencia D) Invermar, Puerto montt 18 de Diciembre de 2026 ¡buscamos asistente de bodega! invermar busca incorporar a un/a asistente de bodega para… Ver más Oferta cercana C Asistente de Trazabilidad Confidencial, Puerto montt 18 de Diciembre de 2026 Asistente de trazabilidad – puerto montt la portada requiere incorporar un asistente de… Ver más Oferta cercana K Técnico Mecánico/Soldador Keiso, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa, empresa especializada en ingeniería y servicios industriales, se… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Puerto Montt Trabajos de Profesionales y Técnicos Full-time en Puerto Montt Trabajos de Profesionales y Técnicos Full-time Trabajos en Puerto Montt Trabajos Full-time en Puerto Montt Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-tecnico-sistema-de-alimentacion-3951726",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "control industrial",
+      "fecha_recoleccion": "2026-12-18T17:03:16.702170",
+      "terminos_tecnicos_detectados": 3,
+      "analisis": {
+        "competencias_detectadas": [
+          "control industrial",
+          "electromecánica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 5.0,
+          "meses": 60.0,
+          "tipo": "rango"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico electromecánico junior",
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 25,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: control industrial",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 60 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Técnico Electricista Industrial",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Técnico Electricista Industrial - Puerto Montt | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Técnico Electricista Industrial Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Técnico Electricista Industrial ID 3951850 Buscado KEISO SPA Fecha 2026-12-18 13:04:14 Expira 2027-03-03 (en 75 días) Ubicación Puerto Montt CL Categoría Otros Duración Plazo Fijo Tipo Full-time Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 19 veces Interesados: 0 PUBLICIDAD Técnico Electricista Industrial KS KEISO SPA , Puerto Montt 18 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Descripción del cargo KEISO SpA busca un Técnico Electricista Industrial para incorporarse a su equipo de mantenimiento en planta de procesos ubicada en el sector Panitao, Puerto Montt. El profesional será responsable de ejecutar trabajos de mantenimiento eléctrico, diagnóstico de fallas y reparación de equipos, contribuyendo a la continuidad operacional de las instalaciones. Principales funciones: - Ejecutar mantenimiento preventivo y correctivo de instalaciones eléctricas industriales. - Diagnosticar fallas en circuitos de fuerza y control. - Inspeccionar tableros eléctricos y centros de control de motores. - Realizar conexión, desconexión y revisión de motores eléctricos. - Revisar variadores de frecuencia, partidores suaves y protecciones eléctricas. - Ejecutar mediciones eléctricas, pruebas funcionales y trabajos de canalización. - Registrar intervenciones y cumplir los procedimientos de seguridad eléctrica. Requisitos: - Título de Técnico de Nivel Superior en Electricidad. - Experiencia de 1 a 2 años en mantenimiento eléctrico industrial. - Conocimientos en interpretación de planos eléctricos, fuerza y control. - Licencia SEC Clase B vigente, deseable y no excluyente. - Deseable experiencia en mantenimiento de plantas de procesos. - Residencia en Puerto Montt. - Disponibilidad para trabajar en turnos rotativos. Condiciones laborales: - Proyecto de 90 días. - Jornada de 42 horas semanales. - Inicio durante la primera o segunda semana de enero de 2027. - Transporte proporcionado por la empresa. - Alimentación en planta. - Lugar de trabajo: Panitao, Puerto Montt. Postulación: enviar CV actualizado, certificados de experiencia disponibles, pretensiones de renta y disponibilidad a administracion@keiso.cl, indicando en el asunto: Técnico Electricista Industrial – Puerto Montt. Beneficios Bus acercamiento La empresa provee un bus de acercamiento Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Otros Puerto Montt montt técnico puerto Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 19 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados Electromecánico - Puerto varas Singulares spa, Puerto montt 10 de Diciembre de 2026 En singulares estamos en búsqueda de un/a electromecánico para integrarse al equipo de… Ver más Oferta cercana EC CONDUCTOR A4-PUERTO MONTT Empresa confidencial, Puerto montt 09 de Diciembre de 2026 Importante y destacada empresa del área industrial busca conductor a4 para empresa ubicada… Ver más Oferta cercana EA Operario de Sala Smolt Empresa acuícola, Puerto montt 18 de Diciembre de 2026 Buscamos operario de sala para integrarse a una piscicultura ras, ubicada en el… Ver más Oferta cercana KS Técnico Instrumentista Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa se encuentra en búsqueda de un técnico instrumentista… Ver más Oferta cercana KS Supervisor/Planificador de Mantenimiento Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa busca dos supervisores/planificadores de mantenimiento para liderar y… Ver más Oferta cercana KS Ayudante de Mantenimiento Industrial Keiso spa, Puerto montt 18 de Diciembre de 2026 Descripción del cargo keiso spa busca un ayudante de mantenimiento industrial para apoyar… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Puerto Montt Trabajos de Otros Full-time en Puerto Montt Trabajos de Otros Full-time Trabajos en Puerto Montt Trabajos Full-time en Puerto Montt Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electricista-industrial-3951850",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "electricista industrial",
+      "fecha_recoleccion": "2026-12-18T17:03:17.339938",
+      "terminos_tecnicos_detectados": 11,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "mantenimiento preventivo",
+          "tableros eléctricos",
+          "variadores de frecuencia",
+          "motores eléctricos",
+          "lectura de planos",
+          "diagnóstico de fallas",
+          "seguridad eléctrica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "rango"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 30,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, mantenimiento preventivo, tableros eléctricos, variadores de frecuencia, motores eléctricos, lectura de planos",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "diagnóstico de fallas",
+            "seguridad eléctrica"
+          ]
+        }
+      }
     }
   ],
   "tendencias": {
@@ -66089,32 +67079,32 @@
     }
   },
   "resumen_mercado": {
-    "ofertas_analizadas": 1094,
+    "ofertas_analizadas": 1110,
     "competencias_mas_solicitadas": {
-      "electromecánica": 543,
-      "mantenimiento preventivo": 498,
-      "mantenimiento industrial": 354,
-      "lectura de planos": 284,
-      "electricidad industrial": 256,
-      "instrumentación industrial": 235,
-      "tableros eléctricos": 193,
-      "puesta en marcha": 185,
-      "PLC": 177,
-      "sensores": 140,
-      "diagnóstico de fallas": 133,
-      "automatización industrial": 116,
-      "control industrial": 112,
-      "variadores de frecuencia": 101,
-      "motores eléctricos": 78,
+      "electromecánica": 549,
+      "mantenimiento preventivo": 506,
+      "mantenimiento industrial": 359,
+      "lectura de planos": 287,
+      "electricidad industrial": 260,
+      "instrumentación industrial": 243,
+      "tableros eléctricos": 195,
+      "puesta en marcha": 189,
+      "PLC": 180,
+      "sensores": 143,
+      "diagnóstico de fallas": 137,
+      "automatización industrial": 117,
+      "control industrial": 116,
+      "variadores de frecuencia": 104,
+      "motores eléctricos": 80,
       "neumática": 69,
-      "SCADA": 65,
-      "hidráulica": 57,
-      "seguridad eléctrica": 50,
+      "SCADA": 66,
+      "hidráulica": 59,
+      "seguridad eléctrica": 51,
       "mantenimiento correctivo": 38,
-      "HMI": 35
+      "HMI": 36
     },
     "tecnologias_especificas": {
-      "SCADA": 65,
+      "SCADA": 66,
       "PLC Allen-Bradley": 38,
       "AutoCAD": 38,
       "TIA Portal": 6,
@@ -66133,9 +67123,9 @@
       "Schneider": 2
     },
     "analisis_PLC": {
-      "ofertas_con_PLC": 177,
+      "ofertas_con_PLC": 180,
       "ofertas_con_marca_PLC": 45,
-      "ofertas_PLC_sin_marca": 132,
+      "ofertas_PLC_sin_marca": 135,
       "marcas_PLC": {
         "Allen-Bradley": 34,
         "Siemens": 9,
@@ -66154,75 +67144,75 @@
       }
     },
     "electromecanica": {
-      "ofertas_electromecanica": 543,
+      "ofertas_electromecanica": 549,
       "competencias_dentro_electromecanica": {
         "mantenimiento preventivo": {
-          "ofertas": 309,
-          "porcentaje": 56.9
+          "ofertas": 310,
+          "porcentaje": 56.5
         },
         "mantenimiento industrial": {
           "ofertas": 251,
-          "porcentaje": 46.2
+          "porcentaje": 45.7
         },
         "electricidad industrial": {
-          "ofertas": 189,
+          "ofertas": 191,
           "porcentaje": 34.8
         },
         "lectura de planos": {
-          "ofertas": 139,
-          "porcentaje": 25.6
+          "ofertas": 140,
+          "porcentaje": 25.5
         },
         "tableros eléctricos": {
           "ofertas": 110,
-          "porcentaje": 20.3
+          "porcentaje": 20.0
         },
         "diagnóstico de fallas": {
-          "ofertas": 86,
-          "porcentaje": 15.8
+          "ofertas": 88,
+          "porcentaje": 16.0
         },
         "sensores": {
-          "ofertas": 78,
-          "porcentaje": 14.4
+          "ofertas": 80,
+          "porcentaje": 14.6
         },
         "puesta en marcha": {
-          "ofertas": 77,
-          "porcentaje": 14.2
+          "ofertas": 79,
+          "porcentaje": 14.4
         },
         "motores eléctricos": {
-          "ofertas": 68,
-          "porcentaje": 12.5
-        },
-        "variadores de frecuencia": {
-          "ofertas": 66,
-          "porcentaje": 12.2
+          "ofertas": 69,
+          "porcentaje": 12.6
         },
         "PLC": {
-          "ofertas": 66,
+          "ofertas": 67,
+          "porcentaje": 12.2
+        },
+        "variadores de frecuencia": {
+          "ofertas": 67,
           "porcentaje": 12.2
         },
         "neumática": {
           "ofertas": 52,
-          "porcentaje": 9.6
+          "porcentaje": 9.5
         },
         "automatización industrial": {
-          "ofertas": 47,
+          "ofertas": 48,
           "porcentaje": 8.7
         },
         "hidráulica": {
-          "ofertas": 44,
-          "porcentaje": 8.1
+          "ofertas": 46,
+          "porcentaje": 8.4
         },
         "mantenimiento correctivo": {
           "ofertas": 22,
-          "porcentaje": 4.1
+          "porcentaje": 4.0
         },
         "instrumentación industrial": {
-          "ofertas": 15,
-          "porcentaje": 2.8
+          "ofertas": 16,
+          "porcentaje": 2.9
         },
         "SCADA": {
           "ofertas": 9,
-          "porcentaje": 1.7
+          "porcentaje": 1.6
         },
         "HMI": {
           "ofertas": 5,
@@ -66231,11 +67221,11 @@
       }
     },
     "experiencia_requerida": {
-      "no especificada": 458,
-      "2 años": 207,
-      "3 años": 176,
-      "más de 3 años": 164,
-      "1 año": 75,
+      "no especificada": 465,
+      "2 años": 209,
+      "3 años": 178,
+      "más de 3 años": 168,
+      "1 año": 76,
       "sin experiencia": 14
     },
     "experiencia_promedio_anos": 3.4,
@@ -66266,7 +67256,7 @@
       {
         "tipo": "competencia",
         "competencia": "instrumentación industrial",
-        "ofertas": 235,
+        "ofertas": 243,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -66274,7 +67264,7 @@
       {
         "tipo": "competencia",
         "competencia": "sensores",
-        "ofertas": 140,
+        "ofertas": 143,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -66282,7 +67272,7 @@
       {
         "tipo": "competencia",
         "competencia": "diagnóstico de fallas",
-        "ofertas": 133,
+        "ofertas": 137,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -66298,7 +67288,7 @@
       {
         "tipo": "competencia",
         "competencia": "SCADA",
-        "ofertas": 65,
+        "ofertas": 66,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -66306,7 +67296,7 @@
       {
         "tipo": "competencia",
         "competencia": "hidráulica",
-        "ofertas": 57,
+        "ofertas": 59,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -66330,7 +67320,7 @@
       {
         "tipo": "competencia",
         "competencia": "electromecánica",
-        "ofertas": 543,
+        "ofertas": 549,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -66338,7 +67328,7 @@
       {
         "tipo": "competencia",
         "competencia": "puesta en marcha",
-        "ofertas": 185,
+        "ofertas": 189,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -66346,7 +67336,7 @@
       {
         "tipo": "competencia",
         "competencia": "seguridad eléctrica",
-        "ofertas": 50,
+        "ofertas": 51,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -66394,7 +67384,7 @@
       {
         "tipo": "competencia",
         "competencia": "mantenimiento preventivo",
-        "ofertas": 498,
+        "ofertas": 506,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66402,7 +67392,7 @@
       {
         "tipo": "competencia",
         "competencia": "mantenimiento industrial",
-        "ofertas": 354,
+        "ofertas": 359,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66410,7 +67400,7 @@
       {
         "tipo": "competencia",
         "competencia": "lectura de planos",
-        "ofertas": 284,
+        "ofertas": 287,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66418,7 +67408,7 @@
       {
         "tipo": "competencia",
         "competencia": "electricidad industrial",
-        "ofertas": 256,
+        "ofertas": 260,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66426,7 +67416,7 @@
       {
         "tipo": "competencia",
         "competencia": "tableros eléctricos",
-        "ofertas": 193,
+        "ofertas": 195,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66434,7 +67424,7 @@
       {
         "tipo": "competencia",
         "competencia": "PLC",
-        "ofertas": 177,
+        "ofertas": 180,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66442,7 +67432,7 @@
       {
         "tipo": "competencia",
         "competencia": "automatización industrial",
-        "ofertas": 116,
+        "ofertas": 117,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66450,7 +67440,7 @@
       {
         "tipo": "competencia",
         "competencia": "control industrial",
-        "ofertas": 112,
+        "ofertas": 116,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66458,7 +67448,7 @@
       {
         "tipo": "competencia",
         "competencia": "variadores de frecuencia",
-        "ofertas": 101,
+        "ofertas": 104,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66466,7 +67456,7 @@
       {
         "tipo": "competencia",
         "competencia": "motores eléctricos",
-        "ofertas": 78,
+        "ofertas": 80,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -66474,7 +67464,7 @@
       {
         "tipo": "competencia",
         "competencia": "HMI",
-        "ofertas": 35,
+        "ofertas": 36,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 4
@@ -66482,8 +67472,8 @@
     ],
     "recomendaciones": [
       "Priorizar formación práctica en PLC. Las marcas detectadas con mayor frecuencia son: Allen-Bradley, Siemens, Schneider.",
-      "Hay 132 ofertas que solicitan PLC pero no especifican una marca; no deben descartarse por no identificar fabricante.",
-      "Considerar electromecánica como línea importante de búsqueda: 543 ofertas (49.6% del conjunto analizado).",
+      "Hay 135 ofertas que solicitan PLC pero no especifican una marca; no deben descartarse por no identificar fabricante.",
+      "Considerar electromecánica como línea importante de búsqueda: 549 ofertas (49.5% del conjunto analizado).",
       "Mantener como núcleo profesional: electromecánica, mantenimiento preventivo, mantenimiento industrial, lectura de planos, electricidad industrial.",
       "Buscar especialmente cargos que combinen mantenimiento industrial + electricidad industrial + PLC/automatización.",
       "No limitar la búsqueda a cargos que exijan experiencia: también seguir las ofertas que aceptan candidatos sin experiencia.",
