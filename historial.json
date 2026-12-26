@@ -69868,8 +69868,8 @@
       "Studio 5000": 2,
       "EcoStruxure": 1,
       "EPLAN": 1,
-      "Step 7": 1,
-      "PLC Schneider": 1
+      "PLC Schneider": 1,
+      "Step 7": 1
     },
     "plc_por_marca": {
       "Allen-Bradley": 38,
@@ -69893,8 +69893,8 @@
         "FactoryTalk": 3,
         "Studio 5000": 2,
         "EcoStruxure": 1,
-        "Step 7": 1,
-        "PLC Schneider": 1
+        "PLC Schneider": 1,
+        "Step 7": 1
       }
     },
     "electromecanica": {
