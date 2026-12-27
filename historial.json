@@ -69764,6 +69764,59 @@
           ]
         }
       }
+    },
+    {
+      "titulo": "maestro eléctrico y técnico eléctrico",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "maestro eléctrico y técnico eléctrico - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros maestro eléctrico y técnico eléctrico Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada maestro eléctrico y técnico eléctrico ID 3955082 Buscado 76076282-2 Fecha 2026-12-26 14:07:29 Expira 2027-03-11 (en 74 días) Ubicación Santiago CL Categoría Otros Salario 850000 Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 442 veces Interesados: 2 PUBLICIDAD maestro eléctrico y técnico eléctrico 76076282-2 , Santiago 26 de Diciembre de 2026 Descripción oferta de trabajo ayer 850000 Full-time CDEI EIRL busca Maestros en Terminaciones y Tabiqueros Importante empresa del rubro requiere incorporar a su equipo maestros especialistas en terminaciones finas y tabiquería para proyectos en la Región Metropolitana. Funciones y especialidades requeridas: • Tabiquería en general. • Terminaciones finas (instalación de puertas, pilastras y guardapolvos). • Pintura e instalación de cerámica. Lugar de trabajo: Obras ubicadas en centros médicos, clínicas, hospitales, instituciones públicas y empresas privadas dentro de la Región Metropolitana. Ofrecemos: • Sueldo acorde al mercado. • Bono por productividad. • Bono por puntualidad. • Bono de movilización. Postulación: Interesados enviar su currículum vitae o contactar al [WATSAPP 996429119 / ventas@cdei.cl Otros Santiago eléctrico terminaciones bono Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 442 veces Interesados: 2 Publicado: ayer Expiración: En 74 días Compartir enlace Denunciar oferta Trabajos Relacionados Técnico en Mantención de Ascensores Automatización y control industrial.., Santiago 24 de Diciembre de 2026 Buscamos personal tÉcnico! ¿tienes conocimientos o experiencia en mecánica o electricidad? ¡esta oportunidad… Ver más 100% Similar EE SE NECESITAN MAESTROS ELECTRICOS M1-M2 Empresa electrica, Santiago 07 de Diciembre de 2026 Se necesita maestros electricos m1 para obras de habilitacion en santiago y valpo… Ver más 100% Similar FO Auxiliar Mantención Fundación oftalmologica los andes, Santiago 04 de Diciembre de 2026 Institución de salud, requiere contratar auxiliar de mantenimiento, para su área de mantención.… Ver más 100% Similar CP Técnico en Mantención Clínica privada, Puerto montt 10 de Diciembre de 2026 Clínica ubicado en puerto montt, se encuentra en búsqueda de técnico de mantención… Ver más 100% Similar I Maestro Electrico de 1ra I, Santiago 03 de Diciembre de 2026 Buscamos maestro eléctrico o maestro eléctrico de 1ª con sólida experiencia en el… Ver más 100% Similar EC Electricista Empresa confidencial, Coquimbo 03 de Diciembre de 2026 Importante empresa especialista en obras civiles, ubicada en la región de coquimbo, busca… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Santiago Trabajos de Otros Full-time en Santiago Trabajos de Otros Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/maestro-electrico-y-tecnico-electrico-3955082",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico electrico",
+      "fecha_recoleccion": "2026-12-27T17:36:38.195908",
+      "terminos_tecnicos_detectados": 3,
+      "analisis": {
+        "competencias_detectadas": [],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico"
+        ],
+        "compatibilidad": {
+          "puntaje": 35,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": []
+        }
+      }
     }
   ],
   "tendencias": {
@@ -69833,7 +69886,7 @@
     }
   },
   "resumen_mercado": {
-    "ofertas_analizadas": 1155,
+    "ofertas_analizadas": 1156,
     "competencias_mas_solicitadas": {
       "electromecánica": 567,
       "mantenimiento preventivo": 529,
@@ -69936,11 +69989,11 @@
           "ofertas": 71,
           "porcentaje": 12.5
         },
-        "variadores de frecuencia": {
+        "PLC": {
           "ofertas": 70,
           "porcentaje": 12.3
         },
-        "PLC": {
+        "variadores de frecuencia": {
           "ofertas": 70,
           "porcentaje": 12.3
         },
@@ -69975,7 +70028,7 @@
       }
     },
     "experiencia_requerida": {
-      "no especificada": 489,
+      "no especificada": 490,
       "2 años": 218,
       "3 años": 184,
       "más de 3 años": 172,
@@ -70228,7 +70281,7 @@
     "recomendaciones": [
       "Priorizar formación práctica en PLC. Las marcas detectadas con mayor frecuencia son: Allen-Bradley, Siemens, Schneider.",
       "Hay 139 ofertas que solicitan PLC pero no especifican una marca; no deben descartarse por no identificar fabricante.",
-      "Considerar electromecánica como línea importante de búsqueda: 567 ofertas (49.1% del conjunto analizado).",
+      "Considerar electromecánica como línea importante de búsqueda: 567 ofertas (49.0% del conjunto analizado).",
       "Mantener como núcleo profesional: electromecánica, mantenimiento preventivo, mantenimiento industrial, lectura de planos, electricidad industrial.",
       "Buscar especialmente cargos que combinen mantenimiento industrial + electricidad industrial + PLC/automatización.",
       "No limitar la búsqueda a cargos que exijan experiencia: también seguir las ofertas que aceptan candidatos sin experiencia.",
