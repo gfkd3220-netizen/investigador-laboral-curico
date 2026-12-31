@@ -72165,6 +72165,599 @@
           ]
         }
       }
+    },
+    {
+      "titulo": "TÉCNICO EN AUTOMATIZACIÓN INDUSTRIAL",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "TÉCNICO EN AUTOMATIZACIÓN INDUSTRIAL - Osorno | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Informática / Telecomunicaciones TÉCNICO EN AUTOMATIZACIÓN INDUSTRIAL Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Oferta destacada TÉCNICO EN AUTOMATIZACIÓN INDUSTRIAL ID 3957955 Buscado Empresa de Automatizacion Fecha 2026-12-31 12:36:40 Expira 2027-03-16 (en 75 días) Ubicación Osorno CL Categoría Informática / Telecomunicaciones Duración Plazo fijo Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 102 veces Interesados: 0 PUBLICIDAD TÉCNICO EN AUTOMATIZACIÓN INDUSTRIAL ED Empresa de Automatizacion , Osorno 31 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Empresa dedicada al desarrollo e integración de proyectos de automatización industrial busca incorporar a su equipo de trabajo un Técnico de Nivel Superior en Automatización y Control Industrial, para participar en proyectos de programación, integración y puesta en marcha de sistemas de control en plantas industriales. Importante: esta convocatoria está dirigida exclusivamente a profesionales con formación técnica de nivel superior. No se considerarán postulaciones de ingenieros. Principales funciones: Programación y modificación de PLC. Desarrollo y configuración de aplicaciones HMI y SCADA. Diagnóstico y resolución de fallas eléctricas y de automatización. Configuración de variadores de frecuencia e instrumentación industrial. Interpretación de planos eléctricos y diagramas de procesos P&ID. Pruebas de señales y puesta en marcha de equipos en terreno. Elaboración de documentación técnica. Requisitos excluyentes: Título de Técnico de Nivel Superior en Automatización y Control Industrial, Electrónica, Electricidad Industrial o carrera técnica afín. Experiencia laboral mínima de 2 años en automatización industrial. Conocimientos en programación de PLC y sistemas HMI. Residencia en Osorno o localidades cercanas, a un máximo de una hora de traslado. Disponibilidad para realizar trabajos en terreno. Conocimientos deseables: Siemens STEP 7 y TIA Portal. Allen-Bradley RSLogix 5000 y Studio 5000. Wonderware InTouch (AVEVA) y Siemens WinCC. Redes de comunicación industrial PROFINET, PROFIBUS, Modbus TCP y EtherNet/IP. Instrumentación y control de procesos industriales. Licencia de conducir clase B. Perfil del postulante: Buscamos una persona responsable, proactiva, con capacidad de análisis y resolución de problemas técnicos, autonomía, disposición para aprender nuevas tecnologías y capacidad de trabajo en equipo. Condiciones laborales: Jornada completa. Modalidad presencial. Renta acorde a experiencia y conocimientos técnicos. Postulación: Los interesados deberán enviar su currículum actualizado, indicando: Pretensiones de renta líquida. Disponibilidad de incorporación. Ciudad de residencia. Años de experiencia laboral. Marcas de PLC, HMI y SCADA que hayan programado. Informática / Telecomunicaciones Osorno industrial automatización control Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 102 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados EE Técnico Telecomunicaciones con Residencia Osorno Empresa en crecimiento, Osorno 19 de Diciembre de 2026 Se busca para el área de servicios de telecomunicaciones, tecnicos de terreno para… Ver más Oferta cercana C TECNICO EN TELECOMUNICACIONES OSORNO (MOVISTAR) Confidencial, Osorno 29 de Diciembre de 2026 Ejecutar actividades de telecomunicaciones bajo el nombre de las empresas mandantes y donde… Ver más Oferta cercana MC Maestros en Telecomunicaciones Marsur chile, Osorno 14 de Diciembre de 2026 Maestros en telecomunicaciones (fusion y linea) telecomunicaciones full-time osorno-chiloe ¡Únete a nuestro equipo!… Ver más Oferta cercana MC Técnicos Instaladores FTTH en Red Neutra Marsur chile, Osorno 14 de Diciembre de 2026 Técnicos instaladores ftth en red neutra informática / telecomunicaciones full-time temuco-osorno-puerto montt ¡Únete… Ver más Oferta cercana TD BUSCAMOS TALENTO INFORMATICO Truequebank de mi gran.., Osorno 13 de Diciembre de 2026 ¡buscamos talento informático! empresa del rubro de la economía circular busca incorporar a… Ver más Oferta cercana EA Técnico en Informática – Desarrollo Web,… Empresa automatizacion, Osorno 08 de Diciembre de 2026 En addall buscamos un técnico de nivel superior en informática, programación o carrera… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Informática / Telecomunicaciones Trabajos de Informática / Telecomunicaciones en Osorno Trabajos de Informática / Telecomunicaciones Full-time en Osorno Trabajos de Informática / Telecomunicaciones Full-time Trabajos en Osorno Trabajos Full-time en Osorno Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-en-automatizacion-industrial-3957955",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-12-31T19:12:51.313088",
+      "terminos_tecnicos_detectados": 12,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "PLC",
+          "automatización industrial",
+          "control industrial",
+          "variadores de frecuencia",
+          "HMI",
+          "SCADA",
+          "instrumentación industrial",
+          "lectura de planos",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [
+          "PLC Allen-Bradley",
+          "TIA Portal",
+          "Step 7",
+          "Studio 5000",
+          "WinCC",
+          "SCADA"
+        ],
+        "tecnologias_plc_detectadas": [
+          "PLC Allen-Bradley",
+          "TIA Portal",
+          "Step 7",
+          "Studio 5000",
+          "WinCC"
+        ],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc",
+            "programacion de plc",
+            "programación de plc"
+          ],
+          "tecnologias_identificadoras": [
+            "allen-bradley",
+            "rslogix",
+            "step 7",
+            "studio 5000",
+            "tia portal",
+            "wincc"
+          ]
+        },
+        "plc_marcas_detectadas": [
+          "Siemens",
+          "Allen-Bradley"
+        ],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico en automatización junior",
+          "técnico en automatización"
+        ],
+        "compatibilidad": {
+          "puntaje": 55,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, PLC, automatización industrial, control industrial, variadores de frecuencia, HMI, lectura de planos",
+            "PLC detectado: Siemens, Allen-Bradley",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "SCADA",
+            "instrumentación industrial",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "ELECTROMECÁNICO/A MANTENIMIENTO MINA EQUIPOS PESADOS Y…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "ELECTROMECÁNICO/A MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS APOYO 3Y4 REGION - Copiapó | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros ELECTROMECÁNICO/A MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS APOYO 3Y4 REGION Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas ELECTROMECÁNICO/A MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS APOYO 3Y4 REGION ID 3958001 Buscado soledad garrido Fecha 2026-12-31 13:27:32 Expira 2027-03-16 (en 75 días) Ubicación Copiapó CL Categoría Otros Salario 1670000 LIQUIDOS APROXIMADO Duración plazo fijo Tipo Full-time Email Inicia sesión para ver mail Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 46 veces Interesados: 0 PUBLICIDAD ELECTROMECÁNICO/A MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS APOYO 3Y4 REGION SG soledad garrido , Copiapó 31 de Diciembre de 2026 Descripción oferta de trabajo hoy 1670000 LIQUIDOS APROXIMADO Full-time ELECTROMECÁNICO/A DE MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS DE APOYO. SOLO DOMICILIO EN 3º REGION ATACAMA Y 4º REGION COQUIMBO (REQUISITO EXCLUYENTE). Propósito del Cargo: Ejecutar el mantenimiento preventivo, correctivo y diagnóstico integral de fallas en sistemas eléctricos, electrónicos, mecánicos e hidráulicos de equipos móviles, maquinaria pesada e infraestructura de operación mina, asegurando la máxima disponibilidad, confiabilidad operacional y seguridad de los activos conforme a las pautas de los fabricantes y la normativa vigente en faena. Funciones Principales: • Mantenimiento integral: Realizar pautas de mantención programadas (PM), reparaciones y reemplazo de componentes en sistemas de potencia, control eléctrico, arranque, iluminación, hidráulica y mecánica general de equipos mina. • Diagnóstico electromecánico: Identificar y resolver fallas complejas utilizando instrumentos de medición (multímetro, pinza amperimétrica, megóhmetro), escáneres de diagnóstico electrónico e interpretación de planos eléctricos, electrónicos e hidráulicos. • Atención en terreno y taller: Responder a emergencias, fallas críticas o detenciones imprevistas en frentes de trabajo mina, restableciendo la operatividad del equipo en el menor tiempo posible. • Seguridad y control de energías: Aplicar estrictamente los protocolos de aislamiento, bloqueo y etiquetado (LOTO), verificación de energía cero, análisis de riesgo de la tarea (ART/AST) y estándares de seguridad eléctrica (baja/media tensión según corresponda). • Trazabilidad: Documentar las intervenciones técnicas, repuestos utilizados, hallazgos y horas hombre en las Órdenes de Trabajo (OT) del sistema de gestión de mantenimiento (SAP PM, Ellipse u otro). Requisitos excluyentes: • Educación: Título Técnico de Nivel Medio o Superior en Electromecánica, Electricidad Industrial, Automatización, Mantenimiento Industrial o carrera afín. • Experiencia: Mínimo 4 años de experiencia comprobable como Electromecánico/a en mantenimiento de equipos pesados de minería o proyectos industriales afines. • Conocimientos técnicos: Lectura e interpretación de planos eléctricos e hidráulicos; manejo de instrumentos de medición y sistemas de control/arranque en equipos de 12V/24V (y deseable media/baja tensión según faena). • Licencia de conducir clase B vigente. (Sin anotaciones los últimos 2 años) • Salud compatible con trabajo en faena y disponibilidad para sistema de turnos. Requisitos deseables: • Experiencia en flotas específicas (Caterpillar, Komatsu, Sandvik, Epiroc, Liebherr, etc. o todos). • Licencia SEC (Clase D, B o A) según los requerimientos del proyecto. • Manejo de sistemas de gestión de mantenimiento (SAP PM u otro ERP). • Experiencia trabajando en proyectos de gran altura geográfica y residencia en la zona norte del país. ¿Qué ofrecemos? • Integrarse a una compañía sólida con altos estándares de seguridad y bienestar laboral. • Renta acorde al mercado y beneficios corporativos. (SUELDO APROXIMADO LIQUIDO $ 1.670.000). • Oportunidades de desarrollo y capacitación técnica continua. ¿Cómo postular? Envía tu currículum vitae actualizado (indicando fecha de nacimiento, RUT, domicilio completo con comuna, ciudad, región, estado civil, nacionalidad, pretensiones de renta y renta actual y disponibilidad) a ggarrido.ssoledad@gmail.com o al WhatsApp +56 9 73637379 - En asunto : \"POSTULACION: ELECTROMECÁNICO/A DE MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS DE APOYO. Beneficios Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Seguro dental Paga o copaga un seguro dental. Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Otros Copiapó equipos mantenimiento mina Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 46 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados US Oferta Laboral_ RIGGER MEDIA/ ALTA Y… Ultrapoly sa, Copiapó 30 de Diciembre de 2026 ¡oportunidad laboral en minerÍa! – faena caserones importante empresa de servicios a la… Ver más Oferta cercana Electromecanico/a Transmac, Copiapó 30 de Diciembre de 2026 ElectromecÁnico – copiapo importante empresa del rubro de transporte, izaje y maquinaria pesada… Ver más Oferta cercana Tecnico Instalador en la zona de… Tecnologia y seguridad sbs.., Copiapó 29 de Diciembre de 2026 Empresa de cámaras de seguridad y gps, solicita técnico en terreno para trabajar… Ver más Oferta cercana US Oferta Laboral_ TECNICO ELECTRICO/INSTRUMENTISTA Ultrapoly sa, Copiapó 17 de Diciembre de 2026 En ultrapoly, buscamos incorporar a nuestro equipo de mantenimiento a un/a técnico eléctrico… Ver más Oferta cercana CS ID 3745 SERPAJ ATACAMA BUSCA AUXILIAR… Corporacion serpaj chile, Copiapó 31 de Diciembre de 2026 IdentificaciÓn de la oferta laboral: nombre centro de trabajo: sa andre jarlan lugar:… Ver más Oferta cercana SG MECÁNICO/A DE MANTENIMIENTO MINA EQUIPOS PESADOS… Soledad garrido, Copiapó 31 de Diciembre de 2026 Importante empresa del sector minero busca incorporar a su equipo de mantenimiento a… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Copiapó Trabajos de Otros Full-time en Copiapó Trabajos de Otros Full-time Trabajos en Copiapó Trabajos Full-time en Copiapó Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-a-mantenimiento-mina-equipos-pesados-y-equipos-apoyo-3y4-region-3958001",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-12-31T19:12:51.583133",
+      "terminos_tecnicos_detectados": 9,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "electromecánica",
+          "lectura de planos",
+          "hidráulica",
+          "seguridad eléctrica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 4.0,
+          "meses": 48.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 40,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, mantenimiento industrial, mantenimiento preventivo, lectura de planos",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 48 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica",
+            "hidráulica",
+            "seguridad eléctrica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Especialista Senior de Automatización y Control…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Especialista Senior de Automatización y Control de Procesos - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Especialista Senior de Automatización y Control de Procesos Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Especialista Senior de Automatización y Control de Procesos ID 3957899 Buscado PS Grupo Fecha 2026-12-31 11:45:43 Expira 2027-03-16 (en 75 días) Ubicación Santiago CL Categoría Profesionales y Técnicos Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 53 veces Interesados: 0 PUBLICIDAD Especialista Senior de Automatización y Control de Procesos PS Grupo , Santiago 31 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Ingeniero/a Senior de Automatización y Control de Procesos – Plantas Industriales Santiago ¡Buscamos talento especializado en automatización y control de procesos industriales! En PS Grupo Hunting nos encontramos en búsqueda de un/a Ingeniero/a Senior o Semi Senior avanzado en Automatización y Control de Procesos, para participar en un importante proyecto industrial relacionado con plantas de tratamiento de agua, reúso y desalación. Buscamos profesionales con sólida experiencia práctica en procesos industriales, capaces de comprender el funcionamiento integral de una planta, sus etapas, secuencias y lógica operacional, y transformar estas necesidades en soluciones y requerimientos de automatización y control. Es fundamental contar con experiencia directa y comprobable en al menos uno de los siguientes tipos de plantas: PTAS, PTAR, plantas de reúso de agua o desaladoras. Principales funciones Analizar procesos industriales, identificando sus etapas, secuencias y lógica de funcionamiento. Traducir necesidades operacionales en requerimientos técnicos para el desarrollo de soluciones de automatización y control. Participar en la elaboración y revisión de propuestas técnicas para proyectos industriales. Revisar P&ID, memorias de proceso, filosofías de operación y matrices causa-efecto. Apoyar la definición de secuencias de operación, interlocks, permisivos y estrategias de control. Coordinarse con equipos de automatización, instrumentación, electricidad y otras especialidades. Participar en etapas posteriores de ingeniería, integración, pruebas FAT/SAT, comisionamiento y puesta en marcha, según el desarrollo del proyecto. Requisitos del cargo Formación en Ingeniería en Automatización y Control, Electricidad, Electrónica, Instrumentación, Procesos o carrera afín. Experiencia comprobable en PTAS, PTAR, plantas de reúso o desalación (excluyente). Conocimiento práctico del funcionamiento de procesos industriales, sus principales etapas, secuencias y lógica operacional. Experiencia en automatización y control de procesos industriales. Capacidad para interpretar documentación técnica y transmitir requerimientos de proceso a equipos de automatización. Experiencia en proyectos industriales y/o elaboración de propuestas técnicas. Autonomía técnica y capacidad de análisis acorde con un perfil Senior o Semi Senior avanzado. Disponibilidad para viajar y permanecer temporalmente en Antofagasta (excluyente). Conocimientos deseables Experiencia con plataformas Schneider Electric, Rockwell Automation o similares. Conocimientos de PLC/PAC, DCS y SCADA. Diseño de arquitecturas de automatización y control. Instrumentación, redes industriales y sistemas de alta disponibilidad. Participación en pruebas FAT/SAT, comisionamiento y puesta en marcha. Certificaciones o especializaciones relacionadas con automatización y control industrial. Importante: No buscamos perfiles enfocados exclusivamente en programación de PLC o SCADA. Se priorizará la experiencia real en procesos industriales y el conocimiento operacional de plantas. Las plataformas y certificaciones mencionadas son deseables, no excluyentes. Condiciones laborales Ubicación inicial: Santiago, modalidad 100% presencial. Etapa posterior: viajes y posibles permanencias temporales en Antofagasta, según adjudicación y desarrollo del proyecto. Contratación: directa por la empresa cliente, inicialmente asociada al proyecto. Renta líquida referencial: $2.000.000 a $3.000.000 mensuales, conversable según experiencia y conocimientos. Ingreso: lo antes posible. Proyección: posibilidad de continuidad en futuros proyectos. Profesionales y Técnicos Santiago automatización control procesos Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 53 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados EI Encargado de Selección y Desarrollo Organizacional Empresa industrial- manufactura, Santiago 31 de Diciembre de 2026 Nuestro cliente , empresa industrial con sólida presencia en el mercado nacional, se… Ver más Oferta cercana VS Técnico Eléctrico de Montaje Varitec spa, Santiago 31 de Diciembre de 2026 ¡Únete a nuestro equipo! buscamos tÉcnico de montaje varitec spa inprint spa ¿quiénes… Ver más Oferta cercana Maestro venecianas madera 77.647.740-0, Santiago 31 de Diciembre de 2026 Se necesita un maestro con solidos conocimientos de armado de cortinas venecianas de… Ver más Oferta cercana SG DIBUJANTE TECNICO Sli group chile spa, Santiago 30 de Diciembre de 2026 Se requiere dibujante técnico con conocimientos en dibujo y estructurales metálicas. con experiencia… Ver más Oferta cercana C Técnico/a en Prevención de Riesgos Confidencial, Santiago 30 de Diciembre de 2026 Técnico/a en prevención de riesgos empresa dedicada a la comercialización de maquinaria y… Ver más Oferta cercana AC Técnico / Ingeniero de mantenimiento Adapt consultores, Santiago 30 de Diciembre de 2026 Importante empresa multinacional relacionada a la venta de maquinaria/equipamiento industrial para el rubro… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Santiago Trabajos de Profesionales y Técnicos Full-time en Santiago Trabajos de Profesionales y Técnicos Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/especialista-senior-de-automatizacion-y-control-de-procesos-3957899",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "automatizacion industrial",
+      "fecha_recoleccion": "2026-12-31T19:12:51.910000",
+      "terminos_tecnicos_detectados": 7,
+      "analisis": {
+        "competencias_detectadas": [
+          "PLC",
+          "control industrial",
+          "SCADA",
+          "instrumentación industrial",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [
+          "PLC Allen-Bradley",
+          "SCADA"
+        ],
+        "tecnologias_plc_detectadas": [
+          "PLC Allen-Bradley"
+        ],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc",
+            "programacion de plc",
+            "programación de plc"
+          ],
+          "tecnologias_identificadoras": [
+            "rockwell automation"
+          ]
+        },
+        "plc_marcas_detectadas": [
+          "Allen-Bradley"
+        ],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 25,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: PLC, control industrial",
+            "PLC detectado: Allen-Bradley",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "SCADA",
+            "instrumentación industrial",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "MECÁNICO/A DE MANTENIMIENTO MINA EQUIPOS PESADOS…",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "MECÁNICO/A DE MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS APOYO-3º y 4º REGION - Copiapó | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros MECÁNICO/A DE MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS APOYO-3º y 4º REGION Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas MECÁNICO/A DE MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS APOYO-3º y 4º REGION ID 3957996 Buscado soledad garrido Fecha 2026-12-31 13:16:16 Expira 2027-03-16 (en 75 días) Ubicación Copiapó CL Categoría Otros Salario 1560000 liquidos aproximados Duración plazo fijo Tipo Full-time Email Inicia sesión para ver mail Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 63 veces Interesados: 0 PUBLICIDAD MECÁNICO/A DE MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS APOYO-3º y 4º REGION SG soledad garrido , Copiapó 31 de Diciembre de 2026 Descripción oferta de trabajo hoy 1560000 liquidos aproximados Full-time Importante empresa del sector minero busca incorporar a su equipo de mantenimiento a Mecánicos/as de Mantenimiento Mina EQUIPOS PESADOS Y EQUIPO DE APOYO con sólida experiencia en maquinaria pesada y equipos de apoyo, alto compromiso con la seguridad, para asegurar la continuidad operacional de la flota en faena. RESIDIR EN 3º region ATACAMA Y/O 4º region COQUIMBO. (requisito excluyente). Principales funciones: • Ejecutar mantenciones preventivas, correctivas y reparaciones de sistemas mecánicos, hidráulicos y neumáticos en equipos mina. • Diagnosticar fallas en taller y en terreno utilizando manuales técnicos, planos y herramientas de diagnóstico. • Aplicar estrictamente los procedimientos de seguridad, aislamiento, bloqueo y control de riesgos críticos. • Reportar y registrar oportunamente los trabajos ejecutados y el consumo de repuestos en las Órdenes de Trabajo (OT). Requisitos excluyentes: • Educación: Título Técnico de Nivel Medio o Superior en Mecánica Automotriz, Mecánica de Maquinaria Pesada, Mantenimiento Industrial o carrera afín. • Experiencia: Mínimo 4 años de experiencia comprobable en mantenimiento de equipos pesados de minería (CAEX, cargadores frontales, excavadoras, bulldozers, perforadoras y/o equipos de apoyo). • Conocimientos técnicos: Lectura e interpretación de planos hidráulicos y mecánicos; dominio de herramientas de medición y diagnóstico. • Licencia de conducir clase B vigente (deseable clase D, hoja de vida del conductor sin anotaciones los últimos 2 años). • Salud compatible con trabajo en faena y disponibilidad para sistema de turnos. Requisitos deseables: • Experiencia en flotas específicas (Caterpillar, Komatsu, Sandvik, Epiroc, Liebherr, etc. o todas ). • Manejo de sistemas de gestión de mantenimiento (SAP PM u otro ERP). • Experiencia trabajando en proyectos de gran altura geográfica. • Residencia en la zona norte del país (indicar comuna ciudad y región específica). ¿Qué ofrecemos? • Integrarse a una compañía sólida con altos estándares de seguridad y bienestar. • Renta acorde al mercado y beneficios corporativos. (SUELDO APROXIMADO LIQUIDO $ 1.560.000). • Oportunidades de desarrollo y capacitación técnica continua. ¿Cómo postular? Envía tu currículum vitae actualizado (indicando fecha de nacimiento, RUT, domicilio completo con comuna, ciudad, región, estado civil, nacionalidad, pretensiones de renta y renta actual y disponibilidad) a ggarrido.ssoledad@gmail.com o al WhatsApp +56 9 73637379 - En asunto : \"POSTULACION: MECÁNICO/A DE MANTENIMIENTO MINA EQUIPOS PESADOS Y EQUIPOS DE APOYO “. 3º region ATACAMA Y/O 4º region COQUIMBO. Beneficios Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Seguro dental Paga o copaga un seguro dental. Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Casino La empresa incluye casino para la alimentación Uniforme La empresa provee el uniforme de trabajo Otros Copiapó equipos mantenimiento apoyo Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 63 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados US Oferta Laboral_ RIGGER MEDIA/ ALTA Y… Ultrapoly sa, Copiapó 30 de Diciembre de 2026 ¡oportunidad laboral en minerÍa! – faena caserones importante empresa de servicios a la… Ver más Oferta cercana Electromecanico/a Transmac, Copiapó 30 de Diciembre de 2026 ElectromecÁnico – copiapo importante empresa del rubro de transporte, izaje y maquinaria pesada… Ver más Oferta cercana Tecnico Instalador en la zona de… Tecnologia y seguridad sbs.., Copiapó 29 de Diciembre de 2026 Empresa de cámaras de seguridad y gps, solicita técnico en terreno para trabajar… Ver más Oferta cercana US Oferta Laboral_ TECNICO ELECTRICO/INSTRUMENTISTA Ultrapoly sa, Copiapó 17 de Diciembre de 2026 En ultrapoly, buscamos incorporar a nuestro equipo de mantenimiento a un/a técnico eléctrico… Ver más Oferta cercana CS ID 3745 SERPAJ ATACAMA BUSCA AUXILIAR… Corporacion serpaj chile, Copiapó 31 de Diciembre de 2026 IdentificaciÓn de la oferta laboral: nombre centro de trabajo: sa andre jarlan lugar:… Ver más Oferta cercana SG ELECTROMECÁNICO/A MANTENIMIENTO MINA EQUIPOS PESADOS Y… Soledad garrido, Copiapó 31 de Diciembre de 2026 ElectromecÁnico/a de mantenimiento mina equipos pesados y equipos de apoyo. solo domicilio en… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Copiapó Trabajos de Otros Full-time en Copiapó Trabajos de Otros Full-time Trabajos en Copiapó Trabajos Full-time en Copiapó Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/mecanico-a-de-mantenimiento-mina-equipos-pesados-y-equipos-apoyo-3o-y-4o-region-3957996",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento industrial",
+      "fecha_recoleccion": "2026-12-31T19:12:52.440932",
+      "terminos_tecnicos_detectados": 3,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "lectura de planos"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 4.0,
+          "meses": 48.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 10,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, lectura de planos",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 48 meses de experiencia y el perfil tiene 6 meses."
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Jefe/a de Mantenimiento - Importante Hotel",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Jefe/a de Mantenimiento - Importante Hotel - Puerto Montt | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Hotelería Turismo y Gastronomía Jefe/a de Mantenimiento - Importante Hotel Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Jefe/a de Mantenimiento - Importante Hotel ID 3958057 Buscado Talentos del Turismo - Importante Fecha 2026-12-31 15:30:09 Expira 2027-03-16 (en 75 días) Ubicación Puerto Montt CL Categoría Hotelería Turismo y Gastronomía Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 21 veces Interesados: 0 PUBLICIDAD Jefe/a de Mantenimiento - Importante Hotel Talentos del Turismo - Importante Hotel , Puerto Montt 31 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time **Para considerarte en esta oportunidad laboral DEBES postular en https://v2.talentosdelturismo.cl/ o en este link https://v2.talentosdelturismo.cl/ofertas/**+ Empresa del rubro hotelero, orientada a la excelencia operacional y a la entrega de un servicio de alto estándar, busca incorporar un/a Jefe/a de Mantenimiento con sólidos conocimientos técnicos, alta proactividad e iniciativa, capacidad resolutiva y liderazgo activo en terreno. Buscamos una jefatura presente, dinámica e involucrada en el quehacer diario del área, que lidere desde el ejemplo, trabaje junto a su equipo y participe habitualmente en la ejecución de las labores de mantenimiento. Deberá combinar sus habilidades prácticas con capacidad de planificación, organización y seguimiento, impulsando una cultura de prevención y mejora continua. Objetivo del cargo Liderar integralmente la gestión técnica y operativa del área, asegurando la continuidad operacional, seguridad, eficiencia y óptimo estado de conservación de la infraestructura, instalaciones, sistemas y equipamiento del hotel. Anticiparse a fallas, riesgos y necesidades de intervención, movilizando al equipo y los recursos necesarios para resolverlas oportunamente. Algunas de sus funciones serán: – Planificar y supervisar el mantenimiento preventivo y correctivo del hotel. – Inspeccionar instalaciones, diagnosticar fallas y gestionar soluciones. – Supervisar los sistemas e instalaciones técnicas del hotel. – Liderar y coordinar al equipo de mantenimiento, promoviendo su desarrollo técnico. – Apoyar y trabajar junto al equipo en las mantenciones diarias. – Controlar presupuestos, inventarios, materiales y recursos del área. – Coordinar proveedores, contratistas y proyectos de mejora. – Velar por el cumplimiento de las normas de seguridad y estándares de calidad. – Gestionar contingencias y proponer mejoras en infraestructura y eficiencia energética. – Coordinar acciones con las distintas áreas del hotel, resguardando la experiencia de los huéspedes. Beneficios: Oportunidad de desarrollarte en un reconocido hotel de la región de Los Lagos. Colación. Transporte. Estabilidad laboral. Requisitos: Formación técnica o profesional en Mantenimiento Industrial, Electricidad, Electromecánica, Mecánica Industrial o carrera afín. Al menos 5 años de experiencia en mantenimiento de edificios y 2 años liderando equipos de mantenimiento. Experiencia en gestión de mantenimiento preventivo y correctivo, presupuestos, materiales y proveedores. Sólidos conocimientos en electricidad, gasfitería, sistemas hidráulicos, climatización y equipamiento electromecánico. Manejo de herramientas informáticas y Excel intermedio. Experiencia en hotelería o instalaciones de alta complejidad operacional. Conocimientos en tratamiento de aguas, eficiencia energética y energías renovables (deseable). Disponibilidad para trabajar presencialmente en la Región de Los Lagos. **Para considerarte en esta oportunidad laboral DEBES postular en https://v2.talentosdelturismo.cl/ o en este link https://v2.talentosdelturismo.cl/ofertas/**+ Hotelería Turismo y Gastronomía Puerto Montt mantenimiento hotel equipo Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 21 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados PR Camarera de Hotel Part-Time (Viernes y… Patagonia rrhh, Puerto montt 30 de Diciembre de 2026 ¡buscamos camarera de motel · viernes y sábado (24 hrs semanales)! importante motel… Ver más Oferta cercana TD Ayudante Salón y Barman - Termas… Termas del sol, Puerto montt 26 de Diciembre de 2026 Sobre nosotros termas del sol es un parque termal en el corazón de… Ver más Oferta cercana TD Ayudante Boleteria y Salón - Termas… Termas del sol, Puerto montt 26 de Diciembre de 2026 Sobre nosotros termas del sol es un parque termal en el corazón de… Ver más Oferta cercana TD Operador de Piscinas Termales y Baños… Termas del sol, Puerto montt 26 de Diciembre de 2026 Sobre nosotros termas del sol es un parque termal en el corazón de… Ver más Oferta cercana Cajera Cafetería y restaurante, Puerto montt 31 de Diciembre de 2026 Nos encontramos en búsqueda de cajera para integrarse a nuestro equipo de trabajo… Ver más Oferta cercana PIZZERO PUERTO VARAS Comercial gran colorado, Puerto montt 29 de Diciembre de 2026 ¡buscamos pizzero para unirse a nuestro equipo en puerto varas! si te apasiona… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Hotelería Turismo y Gastronomía Trabajos de Hotelería Turismo y Gastronomía en Puerto Montt Trabajos de Hotelería Turismo y Gastronomía Full-time en Puerto Montt Trabajos de Hotelería Turismo y Gastronomía Full-time Trabajos en Puerto Montt Trabajos Full-time en Puerto Montt Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/jefe-a-de-mantenimiento-importante-hotel-3958057",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "mantenimiento industrial",
+      "fecha_recoleccion": "2026-12-31T19:12:52.787231",
+      "terminos_tecnicos_detectados": 3,
+      "analisis": {
+        "competencias_detectadas": [
+          "mantenimiento industrial",
+          "mantenimiento preventivo",
+          "electromecánica"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 5.0,
+          "meses": 60.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 10,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: mantenimiento industrial, mantenimiento preventivo",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 60 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Tecnico Eléctrico/Gasfiter",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Tecnico Eléctrico/Gasfiter - Santiago | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Tecnico Eléctrico/Gasfiter Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Tecnico Eléctrico/Gasfiter ID 3957961 Buscado Central Bombas SPA Fecha 2026-12-31 12:36:09 Expira 2027-03-16 (en 75 días) Ubicación Santiago CL Categoría Otros Salario 600000 a 700000 Duración Plazo Indefinido Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 52 veces Interesados: 0 PUBLICIDAD Tecnico Eléctrico/Gasfiter CB Central Bombas SPA , Santiago 31 de Diciembre de 2026 Descripción oferta de trabajo hoy 600000 a 700000 Full-time Fecha de publicación: 31 de diciembre de 2026 Sueldo: $650.000 - $650.001 al mes Descripción del puesto: ¡Buscamos Técnico electromecánico en Terreno! ¿Tienes experiencia en mantenimiento de sistemas hidráulicos, electricidad industrial o equipos de impulsión? ¿Buscas estabilidad laboral, posibilidades de crecimiento y un equipo comprometido con la excelencia operacional? Entonces queremos conocerte. Somos una empresa especializada en mantenimiento de equipos hidráulicos y sistemas de impulsión de agua potable, aguas lluvias, aguas servidas y sentinas, y nos encontramos en búsqueda de un Técnico en Terreno para incorporarse a nuestro equipo de trabajo. Principales funciones: - Ejecutar mantenciones preventivas y correctivas de sistemas hidráulicos y equipos de impulsión. - Diagnosticar fallas y realizar reparaciones en bombas, motores y sistemas asociados. - Programar e instalar Variadores de Frecuencia (VDF) y PLC. - Realizar instalación, puesta en marcha y mantenimiento de equipos monofásicos y trifásicos. - Trabajar con instrumentos de control tales como transductores, sensores de nivel y sistemas de automatización. - Interpretar planos eléctricos, tableros de fuerza y control. - Elaborar informes técnicos por cada servicio, visita o asistencia realizada. - Generar solicitudes de materiales para trabajos adicionales detectados en terreno. - Realizar inducciones básicas de operación y seguridad al personal encargado de las instalaciones del cliente. - Verificar el estado y funcionamiento de herramientas, equipos y materiales antes de cada servicio. - Mantener el orden y limpieza de las áreas intervenidas. - Cumplir estrictamente con las normas de seguridad y el uso de Elementos de Protección Personal (EPP). - Mantener una atención profesional y cordial con clientes y usuarios. Requisitos: - Experiencia mínima de 2 años en cargos similares. - Licencia de conducir Clase B vigente (requisito excluyente). - Conocimientos y experiencia en Variadores de Frecuencia (VDF) y PLC. - Conocimiento en sistemas eléctricos, hidráulicos y equipos de bombeo. - Manejo de tableros eléctricos de fuerza y control. - Lectura e interpretación de planos eléctricos. - Educación Media Técnica o formación afín. - Edad mínima: 25 años. - Disponibilidad para realizar trabajos fuera de horario cuando la operación lo requiera. Te ofrecemos: Renta liquida a convenir según experiencia y conocimientos Bono trimestral de $210.000 bruto por cumplimiento de indicadores y evaluación de desempeño. Posibilidad permanente de realizar horas extras, incrementando significativamente tu renta mensual. Capacitación y aprendizaje continuo. Estabilidad laboral y proyección de crecimiento dentro de la empresa. Excelente ambiente de trabajo y apoyo permanente de supervisión. Si eres una persona responsable, comprometida con la seguridad, orientada a la calidad del servicio y con ganas de seguir desarrollándote profesionalmente, te invitamos a postular y formar parte de nuestro equipo tecnico Empresa dedicada a servicios de mantenimiento de equipos hidráulicos se encuentra en la búsqueda de técnico para realizar las siguientes actividades. Mantención y reparaciones hidráulicas. Requisitos: Experiencia 2 años mínimo. Licencia de conducir clase B (indispensable). Edad Mínima: 25 años. Educación mínima: Educación media C.H. / Técnica Pregunta(s) de postulación: Indicar pretenciones de renta Cuenta con certificación SEC en gas o electricidad? Indicar su experiencia en el rubro Lugar de trabajo: Empleo presencial Beneficios Seguro de vida ¡La salud es lo más importante! La empresa paga el seguro de vida Día de cumpleaños libre El día de tu cumpleaños es canjeable por un día completo de vacaciones. Mutual de Seguridad La empresa esta adscrita a la mutual de seguridad Caja de compensación La empresa esta adscrita a una caja de compensación Uniforme La empresa provee el uniforme de trabajo Otros Santiago equipos sistemas realizar Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 52 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados EV NOCHERO EDIFICIO EN PROVIDENCIA Edificio valenzuela castillo, Santiago 31 de Diciembre de 2026 Nochero os10 edificio residencial comuna providencia. excelente trato y presencia os10 entre 45… Ver más Oferta cercana EJ Ejecutivo de Cobranza Estudio jurídico recupero judicial, Santiago 31 de Diciembre de 2026 Ejecutivo/a de cobranza prejudicial – santiago centro importante estudio jurídico con amplia trayectoria… Ver más Oferta cercana C Ingeniero de Producto y Presupuestos Confidencial, Santiago 31 de Diciembre de 2026 Ingeniero de producto y presupuestos. empresa líder en venta y post venta de… Ver más Oferta cercana TI Piscineros y Piscineras Jovenes Thermas internacionasl, Santiago 31 de Diciembre de 2026 Empresa recreacional busca jóvenes, hombres y mujeres, desde 21 o 22 años en… Ver más Oferta cercana Gestor de Créditos Hipotecarios Inmobiliaria PAZ Bc global, Santiago 30 de Diciembre de 2026 Bc global para inmobiliaria paz busca: gestor de créditos hipotecarios con experiencia: descripción… Ver más Oferta cercana SS Encargado de Máquinas Servylog spa, Santiago 30 de Diciembre de 2026 Empresa metalmecánica se encuentra en búsqueda de un encargado de máquinas, con vasta… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Santiago Trabajos de Otros Full-time en Santiago Trabajos de Otros Full-time Trabajos en Santiago Trabajos Full-time en Santiago Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-electrico-gasfiter-3957961",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico electrico",
+      "fecha_recoleccion": "2026-12-31T19:12:53.567500",
+      "terminos_tecnicos_detectados": 12,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "tableros eléctricos",
+          "PLC",
+          "variadores de frecuencia",
+          "electromecánica",
+          "lectura de planos",
+          "sensores",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": true,
+        "plc_evidencia": {
+          "detectado": true,
+          "patrones_explicitos": [
+            "plc"
+          ],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 2.0,
+          "meses": 24.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "técnico eléctrico junior",
+          "técnico eléctrico"
+        ],
+        "compatibilidad": {
+          "puntaje": 45,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial, tableros eléctricos, PLC, variadores de frecuencia, lectura de planos",
+            "Se detectó requerimiento relacionado con PLC.",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 24 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica",
+            "sensores",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Electromecánico/a    Lomas Bayas",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Electromecánico/a Lomas Bayas - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Otros Electromecánico/a Lomas Bayas Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Electromecánico/a Lomas Bayas ID 3958004 Buscado Komatsu Cummins Fecha 2026-12-31 13:32:36 Expira 2027-03-16 (en 75 días) Ubicación Antofagasta CL Categoría Otros Tipo Full-time Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 29 veces Interesados: 1 PUBLICIDAD Electromecánico/a Lomas Bayas KC Komatsu Cummins , Antofagasta 31 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time El grupo KOMATSU CUMMINS es una empresa inclusiva, comprometida con la promoción de la diversidad, equidad e igualdad de oportunidades. Nuestra empresa incorpora al mercado experiencia, tecnología, soporte e innovación siendo uno de los líderes mundiales en su rubro. CARGO : ELECTROMECÁNICO/A - FAENA LOMAS BAYAS Liderar labores operativas de servicio de mantención, reparación, diagnóstico y/o cambio de componentes para los sistemas eléctricos de los equipos, ejecutando la puesta en servicio de componentes, tanto en taller como en terreno en la faena asignada, siguiendo los procedimientos y controles operacionales establecidos en los sistemas de gestión integrado (QPRO) y reportando todo incidente, no conformidad o sugerencia detectada durante la operación en ELAMP. FUNCIONES DEL CARGO: · Generar informes · Desarrollar y realizar los cambios de los diversos componentes mayores. · Desarrollar y realizar análisis de fallas. · Realizar mantenciones programadas e imprevistas. · Identificar y analizar los riesgos asociados a las labores que cumplir en el turno. ADJUNTAR CV ACTUALIZADO (REQUISITO EXCLUYENTE) Esta oferta se rige bajo la Ley N°21.015, que incentiva la inclusión de personas con discapacidad al mundo laboral. Buscamos a los mejores talentos para incorporarse a nuestra compañía independiente del género, orientación sexual, situación de discapacidad, nacionalidad, edad, cultura y/o origen. REQUISITOS MÍNIMOS: Técnico Nivel Superior Eléctrico, Mecanico, Electromecanco o carrera a fin. 5 años de experiencia en cargos similares. Deseable Licencia de conducir B, D Otros Antofagasta realizar componentes bayas Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 29 veces Interesados: 1 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados ED Conductor con licencia A3 / Antofagasta Empresa de servicio a.., Antofagasta 29 de Diciembre de 2026 Conductor con licencia a3 / antofagasta ¡buscamos un conductor para integrarse a nuestro… Ver más Oferta cercana Soldador Calificado 14.3, Reparación de Componentes… Prevetec, Antofagasta 29 de Diciembre de 2026 Empresa prevetec, líder en el rubro de minería en la ii región, se… Ver más Oferta cercana Mecánico montajista - faena minera (turno… Riegel spa, Antofagasta 22 de Diciembre de 2026 En empresa del rubro de ingeniería, automatización e instrumentación, nos encontramos en búsqueda… Ver más Oferta cercana Electromecánico de Tractocamiones Cultura asesorías, Antofagasta 22 de Diciembre de 2026 Importante empresa de transporte de carga convencional y especialistas en carga especial (sobrepeso… Ver más Oferta cercana ED Maestro General de Obras Civiles y… Empresa de servicio a.., Antofagasta 18 de Diciembre de 2026 Empresa del rubro de la construcción busca maestro general de obras civiles y… Ver más Oferta cercana ED Ayudantes Obras Civiles Empresa de servicio a.., Antofagasta 18 de Diciembre de 2026 Ayudantes – empresa de construcción importante empresa del rubro de la construcción se… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Otros Trabajos de Otros en Antofagasta Trabajos de Otros Full-time en Antofagasta Trabajos de Otros Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/electromecanico-a-lomas-bayas-3958004",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico electrico",
+      "fecha_recoleccion": "2026-12-31T19:12:53.728945",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "electromecánica",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": 5.0,
+          "meses": 60.0,
+          "tipo": "especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "brecha_alta",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "electromecánico"
+        ],
+        "compatibilidad": {
+          "puntaje": 20,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "Solicita 60 meses de experiencia y el perfil tiene 6 meses.",
+            "electromecánica",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Supervisor de Instrumentación y Control",
+      "empresa": "Postular Sé el primero en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Supervisor de Instrumentación y Control - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Supervisor de Instrumentación y Control Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Supervisor de Instrumentación y Control ID 3957756 Buscado PS Grupo Fecha 2026-12-31 09:12:37 Expira 2027-03-16 (en 75 días) Ubicación Antofagasta CL Categoría Profesionales y Técnicos Tipo Full-time Ley inclusión Postular Sé el primero en postular! Guardar Compartir El anuncio ha sido visto: 37 veces Interesados: 0 PUBLICIDAD Supervisor de Instrumentación y Control PS Grupo , Antofagasta 31 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Supervisor de Instrumentación y Control En PS Grupo Hunting buscamos un/a Supervisor/a de Instrumentación y Control, con experiencia en automatización o instrumentación y foco en asegurar calidad, seguridad y cumplimiento del programa de trabajo. Buscamos un/a profesional senior, con experiencia supervisando cuadrillas, coordinando frentes de trabajo, revisando calidad y coordinando pruebas de señales. Valoramos especialmente el liderazgo en terreno, la autonomía, la rigurosidad técnica y el compromiso con la seguridad operacional. Objetivo del cargo Asegurar calidad, seguridad y cumplimiento del programa de trabajo. Principales funciones Supervisar cuadrillas Coordinar frentes de trabajo Revisar calidad Coordinar pruebas de señales Requisitos Título de Ingeniero o Técnico Superior en Automatización o Instrumentación. Experiencia comprobable supervisando cuadrillas y coordinando frentes de trabajo en terreno Experiencia práctica en revisión de calidad y coordinación de pruebas de señales Capacidad de liderazgo, organización y apego a los estándares de seguridad y programa Se valorará Trayectoria previa en proyectos industriales, mineros, eléctricos o de instrumentación y control Experiencia trabajando en régimen de turno en terreno y coordinando con equipos de ingeniería, comisionamiento o contratistas Manejo riguroso del seguimiento de avance en frentes operativos y cierre de observaciones en terreno Postulantes que vivan fuera de la Región de Antofagasta (abierto a regiones en régimen 14x14) Condiciones laborales Renta líquida referencial: $1.900.000 CLP mensuales Tipo de contrato: jornada completa Jornada: 14x14 (abierto a postulantes fuera de la Región de Antofagasta) Modalidad: presencial Ubicación: Proyecto ubicado en la Región Antofagasta Fecha estimada de ingreso: 1 de marzo Profesionales y Técnicos Antofagasta instrumentación trabajo calidad Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 37 veces Interesados: 0 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados ANALISTA CONTABLE PARA COLINA RM Truckjob, Antofagasta 31 de Diciembre de 2026 Para una importante empresa de transportes estamos en búsqueda de un/a analista contable.… Ver más Oferta cercana Supervisor Mantenimiento Palas P&H / BUCYRUS Prevetec servicio a la.., Antofagasta 30 de Diciembre de 2026 Prevetec eirl se encuentra en búsqueda de un supervisor de mantenimiento con experiencia… Ver más Oferta cercana C PLANIFICADOR/A - FAENA ANTOFAGASTA Constructora, Antofagasta 30 de Diciembre de 2026 Importante empresa dedicada a la minería, requiere planificador/a para faena ubicada en la… Ver más Oferta cercana PSICOLOGO(A) AFT-PF TAL TAL Corporación prodel, Antofagasta 30 de Diciembre de 2026 Corporación prodel, se encuentra en la búsqueda de profesionales del área psicosocial psicólogo… Ver más Oferta cercana AL Bobinador con experiencia en motores electricos… Arpeoh llc, Antofagasta 29 de Diciembre de 2026 Bobinador a – motores elÉctricos industriales buscamos profesionales con experiencia especializada en bobinado… Ver más Oferta cercana Maestro Especialista en Torno Portatil, Mecanizados. Prevetec, Antofagasta 29 de Diciembre de 2026 Empresa del rubro minero industrial, necesita para trabajos en faena de la 2da.… Ver más Oferta cercana Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Antofagasta Trabajos de Profesionales y Técnicos Full-time en Antofagasta Trabajos de Profesionales y Técnicos Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-de-instrumentacion-y-control-3957756",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "tecnico automatizacion",
+      "fecha_recoleccion": "2026-12-31T19:12:54.516880",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "instrumentación industrial",
+          "puesta en marcha"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [],
+        "compatibilidad": {
+          "puntaje": 15,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "instrumentación industrial",
+            "puesta en marcha"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "Maestro de Primera Instrumentista (M1) (Conexionado…",
+      "empresa": "Postular Sé de los primeros en postular! Guardar Compartir",
+      "ubicacion": "",
+      "descripcion": "Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) - Antofagasta | Chiletrabajos × Home Buscar empleos Crear cuenta Ingresa a tu cuenta Empleadores PUBLICIDAD Home Profesionales y Técnicos Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) Volver Buscar Ofertas PUBLICIDAD Detalle oferta Ofertas relacionadas Más ofertas Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) ID 3957786 Buscado PS Grupo Fecha 2026-12-31 10:06:35 Expira 2027-03-16 (en 75 días) Ubicación Antofagasta CL Categoría Profesionales y Técnicos Tipo Full-time Ley inclusión Postular Sé de los primeros en postular! Guardar Compartir El anuncio ha sido visto: 35 veces Interesados: 1 PUBLICIDAD Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) PS Grupo , Antofagasta 31 de Diciembre de 2026 Descripción oferta de trabajo hoy Full-time Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) En PS Grupo Hunting buscamos un/a Maestro/a de Primera Instrumentista (M1), con formación en instrumentación o electricidad industrial y foco en ejecutar el conexionado y terminaciones con altos estándares de calidad. Buscamos un/a profesional senior, con experiencia en conexionado, ferruleado, rotulación, terminación de tableros, conexionado PROFINET y montaje de gabinetes. Valoramos especialmente la autonomía, prolijidad, responsabilidad, rigurosidad técnica y apego a la seguridad en terreno. Objetivo del cargo Ejecutar el conexionado y terminaciones con altos estándares de calidad. Principales funciones Realizar conexionado. Ejecutar ferruleado. Realizar rotulación. Efectuar terminación de tableros. Realizar conexionado PROFINET. Ejecutar montaje de gabinetes. Requisitos Título de Técnico en Instrumentación o Electricidad Industrial. Experiencia comprobable en conexionado, ferruleado, rotulación, terminación de tableros, conexionado PROFINET y montaje de gabinetes. Capacidad para trabajar en terreno con prolijidad, orden y cumplimiento de los estándares técnicos y de seguridad. Se valorará Contar con certificación SEC. Trayectoria previa en proyectos industriales, mineros, eléctricos, de instrumentación y control o automatización. Experiencia trabajando bajo régimen de turno (14x14) en terreno y coordinando con jefaturas de cuadrilla, supervisión y obra. Manejo ordenado en montaje de gabinetes, terminación de tableros y redes industriales como PROFINET. Postulantes que vivan fuera de la Región de Antofagasta (abierto a regiones en régimen 14x14). Condiciones laborales Renta líquida referencial: $1.350.000 CLP mensuales. Tipo de contrato: jornada completa. Jornada: 14x14 (abierto a postulantes fuera de la Región de Antofagasta). Modalidad: presencial. Ubicación: Proyecto ubicado en la Región Antofagasta. Fecha estimada de ingreso: 1 de marzo.Maestro de Primera Instrumentista (M1) (Conexionado y Pruebas - SEC deseable) En PS Grupo Hunting buscamos un/a Maestro/a de Primera Instrumentista (M1), con formación en instrumentación o electricidad industrial y foco en ejecutar el conexionado y terminaciones con altos estándares de calidad. Buscamos un/a profesional senior, con experiencia en conexionado, ferruleado, rotulación, terminación de tableros, conexionado PROFINET y montaje de gabinetes. Valoramos especialmente la autonomía, prolijidad, responsabilidad, rigurosidad técnica y apego a la seguridad en terreno. Objetivo del cargo Ejecutar el conexionado y terminaciones con altos estándares de calidad. Principales funciones Realizar conexionado. Ejecutar ferruleado. Realizar rotulación. Efectuar terminación de tableros. Realizar conexionado PROFINET. Ejecutar montaje de gabinetes. Requisitos Título de Técnico en Instrumentación o Electricidad Industrial. Experiencia comprobable en conexionado, ferruleado, rotulación, terminación de tableros, conexionado PROFINET y montaje de gabinetes. Capacidad para trabajar en terreno con prolijidad, orden y cumplimiento de los estándares técnicos y de seguridad. Se valorará Contar con certificación SEC. Trayectoria previa en proyectos industriales, mineros, eléctricos, de instrumentación y control o automatización. Experiencia trabajando bajo régimen de turno (14x14) en terreno y coordinando con jefaturas de cuadrilla, supervisión y obra. Manejo ordenado en montaje de gabinetes, terminación de tableros y redes industriales como PROFINET. Postulantes que vivan fuera de la Región de Antofagasta (abierto a regiones en régimen 14x14). Condiciones laborales Renta líquida referencial: $1.350.000 CLP mensuales. Tipo de contrato: jornada completa. Jornada: 14x14 (abierto a postulantes fuera de la Región de Antofagasta). Modalidad: presencial. Ubicación: Proyecto ubicado en la Región Antofagasta. Fecha estimada de ingreso: 1 de marzo. Profesionales y Técnicos Antofagasta conexionado terminación tableros Comparte por redes sociales Postular PUBLICIDAD Estadísticas del anuncio El anuncio ha sido visto: 35 veces Interesados: 1 Publicado: hoy Expiración: En 75 días Compartir enlace Denunciar oferta Trabajos Relacionados PD TÉCNICO ELÉCTRICO - PROYECTOS DE ENERGIA… Proyectos de ingeniería eléctrica, Valparaíso 18 de Diciembre de 2026 Empresa de ingeniería eléctrica en la v región se encuentra en la búsqueda… Ver más 100% Similar ED Electro-Vulcanizador (Calama) Empresa de correas transportadoras, Calama 17 de Diciembre de 2026 Importante empresa del rubro industrial–minero se encuentra en búsqueda de un eléctrico mantenedor… Ver más 100% Similar JI Técnico Eléctrico Nivel Superior Jash ingenieria, Quilpué 15 de Diciembre de 2026 Técnico nivel superior en electricidad (sec clase b) orientamos nuestra búsqueda a un… Ver más 100% Similar A Técnico en Terreno - V región Arrimaq, Santiago 30 de Diciembre de 2026 En arrimaq estamos en búsqueda de un técnico en terreno para la v… Ver más 100% Similar FS Técnico Instrumentista / experiencia portuaria Fesanco spa, Valparaíso 28 de Diciembre de 2026 Técnico instrumentista con experiencia portuaria – valparaíso en fesanco spa, empresa dedicada a… Ver más 100% Similar NI Instalador Electrico Nodaltria ingeniería, Valparaíso 14 de Diciembre de 2026 Empresa del rubro de ingeniería, mantención y ejecución de proyectos eléctricos busca incorporar… Ver más 100% Similar Ver más Ver mucho más PUBLICIDAD Encuentra más: Trabajos de Profesionales y Técnicos Trabajos de Profesionales y Técnicos en Antofagasta Trabajos de Profesionales y Técnicos Full-time en Antofagasta Trabajos de Profesionales y Técnicos Full-time Trabajos en Antofagasta Trabajos Full-time en Antofagasta Trabajos Full-time Para postular a esta oferta debes realizarlo desde www.chiletrabajos.cl Click aquí para ingresar",
+      "requisitos": "",
+      "url": "https://www.chiletrabajos.cl/trabajo/maestro-de-primera-instrumentista-m1-conexionado-y-pruebas-sec-deseable-3957786",
+      "fuente": "Chiletrabajos",
+      "busqueda_origen": "instrumentacion industrial",
+      "fecha_recoleccion": "2026-12-31T19:12:55.592481",
+      "terminos_tecnicos_detectados": 4,
+      "analisis": {
+        "competencias_detectadas": [
+          "electricidad industrial",
+          "instrumentación industrial"
+        ],
+        "tecnologias_detectadas": [],
+        "tecnologias_plc_detectadas": [],
+        "plc_detectado": false,
+        "plc_evidencia": {
+          "detectado": false,
+          "patrones_explicitos": [],
+          "tecnologias_identificadoras": []
+        },
+        "plc_marcas_detectadas": [],
+        "experiencia_solicitada": {
+          "anos": null,
+          "meses": null,
+          "tipo": "no_especificada"
+        },
+        "experiencia_perfil": {
+          "meses": 6,
+          "anos": 0.5
+        },
+        "ajuste_experiencia": "no_especificada",
+        "ubicacion": {
+          "zona_prioritaria": false,
+          "zona_coincidente": null
+        },
+        "cargos_coincidentes": [
+          "instrumentista"
+        ],
+        "compatibilidad": {
+          "puntaje": 40,
+          "nivel": "BAJA",
+          "prioridad": "BAJA",
+          "recomendacion": "PRIORIZAR OTRAS OFERTAS",
+          "fortalezas": [
+            "Coincide con: electricidad industrial",
+            "El cargo coincide con el perfil.",
+            "SEC Clase D en trámite."
+          ],
+          "brechas": [
+            "instrumentación industrial"
+          ]
+        }
+      }
     }
   ],
   "tendencias": {
@@ -72234,124 +72827,124 @@
     }
   },
   "resumen_mercado": {
-    "ofertas_analizadas": 1195,
+    "ofertas_analizadas": 1204,
     "competencias_mas_solicitadas": {
-      "electromecánica": 583,
-      "mantenimiento preventivo": 544,
-      "mantenimiento industrial": 382,
-      "lectura de planos": 302,
-      "electricidad industrial": 280,
-      "instrumentación industrial": 272,
-      "puesta en marcha": 208,
-      "tableros eléctricos": 201,
-      "PLC": 193,
-      "sensores": 153,
+      "electromecánica": 587,
+      "mantenimiento preventivo": 546,
+      "mantenimiento industrial": 385,
+      "lectura de planos": 306,
+      "electricidad industrial": 284,
+      "instrumentación industrial": 276,
+      "puesta en marcha": 213,
+      "tableros eléctricos": 202,
+      "PLC": 196,
+      "sensores": 154,
       "diagnóstico de fallas": 152,
-      "control industrial": 129,
-      "automatización industrial": 120,
-      "variadores de frecuencia": 110,
+      "control industrial": 131,
+      "automatización industrial": 121,
+      "variadores de frecuencia": 112,
       "motores eléctricos": 85,
       "neumática": 77,
-      "SCADA": 74,
-      "hidráulica": 63,
-      "seguridad eléctrica": 52,
+      "SCADA": 76,
+      "hidráulica": 64,
+      "seguridad eléctrica": 53,
       "mantenimiento correctivo": 40,
-      "HMI": 37
+      "HMI": 38
     },
     "tecnologias_especificas": {
-      "SCADA": 74,
-      "PLC Allen-Bradley": 45,
+      "SCADA": 76,
+      "PLC Allen-Bradley": 47,
       "AutoCAD": 38,
-      "TIA Portal": 6,
+      "TIA Portal": 7,
       "PLC Siemens": 5,
-      "WinCC": 3,
+      "WinCC": 4,
       "FactoryTalk": 3,
-      "Studio 5000": 2,
+      "Studio 5000": 3,
+      "Step 7": 2,
       "EcoStruxure": 1,
       "EPLAN": 1,
-      "PLC Schneider": 1,
-      "Step 7": 1
+      "PLC Schneider": 1
     },
     "plc_por_marca": {
-      "Allen-Bradley": 41,
-      "Siemens": 9,
+      "Allen-Bradley": 43,
+      "Siemens": 10,
       "Schneider": 2
     },
     "analisis_PLC": {
-      "ofertas_con_PLC": 193,
-      "ofertas_con_marca_PLC": 52,
+      "ofertas_con_PLC": 196,
+      "ofertas_con_marca_PLC": 55,
       "ofertas_PLC_sin_marca": 141,
       "marcas_PLC": {
-        "Allen-Bradley": 41,
-        "Siemens": 9,
+        "Allen-Bradley": 43,
+        "Siemens": 10,
         "Schneider": 2
       },
       "tecnologias_PLC": {
-        "PLC Allen-Bradley": 45,
-        "TIA Portal": 6,
+        "PLC Allen-Bradley": 47,
+        "TIA Portal": 7,
         "PLC Siemens": 5,
-        "WinCC": 3,
+        "WinCC": 4,
         "FactoryTalk": 3,
-        "Studio 5000": 2,
+        "Studio 5000": 3,
+        "Step 7": 2,
         "EcoStruxure": 1,
-        "PLC Schneider": 1,
-        "Step 7": 1
+        "PLC Schneider": 1
       }
     },
     "electromecanica": {
-      "ofertas_electromecanica": 583,
+      "ofertas_electromecanica": 587,
       "competencias_dentro_electromecanica": {
         "mantenimiento preventivo": {
-          "ofertas": 330,
+          "ofertas": 332,
           "porcentaje": 56.6
         },
         "mantenimiento industrial": {
-          "ofertas": 265,
+          "ofertas": 267,
           "porcentaje": 45.5
         },
         "electricidad industrial": {
-          "ofertas": 200,
-          "porcentaje": 34.3
+          "ofertas": 202,
+          "porcentaje": 34.4
         },
         "lectura de planos": {
-          "ofertas": 148,
-          "porcentaje": 25.4
+          "ofertas": 150,
+          "porcentaje": 25.6
         },
         "tableros eléctricos": {
-          "ofertas": 113,
+          "ofertas": 114,
           "porcentaje": 19.4
         },
         "diagnóstico de fallas": {
           "ofertas": 95,
-          "porcentaje": 16.3
+          "porcentaje": 16.2
         },
         "sensores": {
-          "ofertas": 88,
-          "porcentaje": 15.1
+          "ofertas": 89,
+          "porcentaje": 15.2
         },
         "puesta en marcha": {
-          "ofertas": 82,
-          "porcentaje": 14.1
+          "ofertas": 84,
+          "porcentaje": 14.3
         },
         "motores eléctricos": {
           "ofertas": 74,
-          "porcentaje": 12.7
+          "porcentaje": 12.6
         },
         "variadores de frecuencia": {
-          "ofertas": 72,
-          "porcentaje": 12.3
+          "ofertas": 73,
+          "porcentaje": 12.4
         },
         "PLC": {
-          "ofertas": 72,
-          "porcentaje": 12.3
+          "ofertas": 73,
+          "porcentaje": 12.4
         },
         "neumática": {
           "ofertas": 59,
           "porcentaje": 10.1
         },
         "hidráulica": {
-          "ofertas": 49,
-          "porcentaje": 8.4
+          "ofertas": 50,
+          "porcentaje": 8.5
         },
         "automatización industrial": {
           "ofertas": 48,
@@ -72376,10 +72969,10 @@
       }
     },
     "experiencia_requerida": {
-      "no especificada": 511,
-      "2 años": 223,
+      "no especificada": 514,
+      "2 años": 225,
       "3 años": 191,
-      "más de 3 años": 174,
+      "más de 3 años": 178,
       "1 año": 80,
       "sin experiencia": 14,
       "menos de 1 año": 2
@@ -72396,15 +72989,15 @@
       "Electromecánico": 27,
       "Técnico/a Eléctrico/a en Automatización Industrial": 18,
       "Electromecanico": 14,
-      "Especialista Senior de Automatización y Control…": 13,
+      "Especialista Senior de Automatización y Control…": 14,
       "Tecnico Electrico": 11,
       "Mantenedor/a Eléctrico/a Instrumentista": 10,
       "Técnico eléctrico": 9,
       "Ingeniero/a Senior de Automatización y Control…": 9,
       "Técnico Electromecánico": 8,
+      "Supervisor de Instrumentación y Control": 8,
+      "Maestro de Primera Instrumentista (M1) (Conexionado…": 8,
       "Técnico electrico": 7,
-      "Supervisor de Instrumentación y Control": 7,
-      "Maestro de Primera Instrumentista (M1) (Conexionado…": 7,
       "ELECTROMECÁNICO": 6,
       "TECNICO ELECTRICO": 6
     },
@@ -72412,7 +73005,7 @@
       {
         "tipo": "competencia",
         "competencia": "instrumentación industrial",
-        "ofertas": 272,
+        "ofertas": 276,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -72420,7 +73013,7 @@
       {
         "tipo": "competencia",
         "competencia": "sensores",
-        "ofertas": 153,
+        "ofertas": 154,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -72444,7 +73037,7 @@
       {
         "tipo": "competencia",
         "competencia": "SCADA",
-        "ofertas": 74,
+        "ofertas": 76,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -72452,7 +73045,7 @@
       {
         "tipo": "competencia",
         "competencia": "hidráulica",
-        "ofertas": 63,
+        "ofertas": 64,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 10
@@ -72460,7 +73053,7 @@
       {
         "tipo": "tecnologia",
         "competencia": "PLC Allen-Bradley",
-        "ofertas": 45,
+        "ofertas": 47,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 9
@@ -72476,7 +73069,7 @@
       {
         "tipo": "competencia",
         "competencia": "electromecánica",
-        "ofertas": 583,
+        "ofertas": 587,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -72484,7 +73077,7 @@
       {
         "tipo": "competencia",
         "competencia": "puesta en marcha",
-        "ofertas": 208,
+        "ofertas": 213,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -72492,7 +73085,7 @@
       {
         "tipo": "competencia",
         "competencia": "seguridad eléctrica",
-        "ofertas": 52,
+        "ofertas": 53,
         "estado": "BRECHA",
         "es_objetivo": false,
         "prioridad": 7
@@ -72508,7 +73101,7 @@
       {
         "tipo": "tecnologia",
         "competencia": "TIA Portal",
-        "ofertas": 6,
+        "ofertas": 7,
         "estado": "BRECHA",
         "es_objetivo": true,
         "prioridad": 6
@@ -72540,7 +73133,7 @@
       {
         "tipo": "competencia",
         "competencia": "mantenimiento preventivo",
-        "ofertas": 544,
+        "ofertas": 546,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -72548,7 +73141,7 @@
       {
         "tipo": "competencia",
         "competencia": "mantenimiento industrial",
-        "ofertas": 382,
+        "ofertas": 385,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -72556,7 +73149,7 @@
       {
         "tipo": "competencia",
         "competencia": "lectura de planos",
-        "ofertas": 302,
+        "ofertas": 306,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -72564,7 +73157,7 @@
       {
         "tipo": "competencia",
         "competencia": "electricidad industrial",
-        "ofertas": 280,
+        "ofertas": 284,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -72572,7 +73165,7 @@
       {
         "tipo": "competencia",
         "competencia": "tableros eléctricos",
-        "ofertas": 201,
+        "ofertas": 202,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -72580,7 +73173,7 @@
       {
         "tipo": "competencia",
         "competencia": "PLC",
-        "ofertas": 193,
+        "ofertas": 196,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -72588,7 +73181,7 @@
       {
         "tipo": "competencia",
         "competencia": "control industrial",
-        "ofertas": 129,
+        "ofertas": 131,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -72596,7 +73189,7 @@
       {
         "tipo": "competencia",
         "competencia": "automatización industrial",
-        "ofertas": 120,
+        "ofertas": 121,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -72604,7 +73197,7 @@
       {
         "tipo": "competencia",
         "competencia": "variadores de frecuencia",
-        "ofertas": 110,
+        "ofertas": 112,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 5
@@ -72620,7 +73213,7 @@
       {
         "tipo": "competencia",
         "competencia": "HMI",
-        "ofertas": 37,
+        "ofertas": 38,
         "estado": "YA_EN_PERFIL",
         "es_objetivo": false,
         "prioridad": 4
@@ -72629,7 +73222,7 @@
     "recomendaciones": [
       "Priorizar formación práctica en PLC. Las marcas detectadas con mayor frecuencia son: Allen-Bradley, Siemens, Schneider.",
       "Hay 141 ofertas que solicitan PLC pero no especifican una marca; no deben descartarse por no identificar fabricante.",
-      "Considerar electromecánica como línea importante de búsqueda: 583 ofertas (48.8% del conjunto analizado).",
+      "Considerar electromecánica como línea importante de búsqueda: 587 ofertas (48.8% del conjunto analizado).",
       "Mantener como núcleo profesional: electromecánica, mantenimiento preventivo, mantenimiento industrial, lectura de planos, electricidad industrial.",
       "Buscar especialmente cargos que combinen mantenimiento industrial + electricidad industrial + PLC/automatización.",
       "No limitar la búsqueda a cargos que exijan experiencia: también seguir las ofertas que aceptan candidatos sin experiencia.",
